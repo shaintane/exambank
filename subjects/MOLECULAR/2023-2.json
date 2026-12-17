@@ -672,7 +672,7 @@
     "A": "鱟（馬蹄蟹）溶解物試驗（Limulus lysate test）可以協助診斷是否為革蘭氏陰性菌感染",
     "B": "除了印度墨（India ink）染色法，acridine orange染色可以協助隱球菌（cryptococcus）的鑑定",
     "C": "抗酸性染色（acid-fast stain）的敏感度不足，可以採用聚合酶鏈反應（PCR）協助鑑定是否為結核分枝桿菌引起的結核性腦膜炎",
-    "D": "SF VDRL試驗的敏感度不高，但是專一性佳，陽性反應可以協助診斷神經性梅毒"
+    "D": "CSF VDRL試驗的敏感度不高，但是專一性佳，陽性反應可以協助診斷神經性梅毒"
    },
    "answer": {
     "accepted": [
@@ -696,7 +696,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "D",
+     "from": "SF",
+     "to": "CSF",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2023-2-MOLECULAR-020",
@@ -2579,7 +2586,7 @@
    "stem": "核苷酸序列變異是造成癌症的重要因素，腫瘤細胞許多異於正常細胞之特性也導因於這些變異；下列各種基因變異與腫瘤進程（progression）、用藥反應、預後具有相關性，何者除外？",
    "options": {
     "A": "K-RAS c.34G＞T（p.G12C）",
-    "B": "RAF c.1799T＞A（p.V600E）",
+    "B": "BRAF c.1799T＞A（p.V600E）",
     "C": "EGFR c.2361G＞A（p.Q787Q）",
     "D": "PIK3CA c.3140A＞T（p.H1047L）"
    },
@@ -2605,7 +2612,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "B",
+     "from": "RAF",
+     "to": "BRAF",
+     "reason": "轉檔掉字：字首 B 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2023-2-MOLECULAR-073",

@@ -1422,7 +1422,7 @@
    "options": {
     "A": "此反應nitrate reduction 陽性",
     "B": "加鋅粉是結合nitrite 使呈紅色",
-    "C": "acteroides fragilis 呈陽性反應",
+    "C": "Bacteroides fragilis 呈陽性反應",
     "D": "鋅粉為還原劑"
    },
    "answer": {
@@ -1447,7 +1447,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "C",
+     "from": "acteroides",
+     "to": "Bacteroides",
+     "reason": "轉檔掉字：字首 B 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2026-1-MICRO-041",
@@ -2367,10 +2374,10 @@
    "exclude_reason": null,
    "stem": "免疫缺陷患者被診斷感染腦膜炎，其腦脊髓液檢體進行乳膠凝集試驗顯示，莢膜多醣抗原陽性，下列何者是最可能的致病原？",
    "options": {
-    "A": "spergillus fumigatus",
-    "B": "ryptococcus gattii",
-    "C": "lastomyces dermatitidis",
-    "D": "occidioides immitis"
+    "A": "Aspergillus fumigatus",
+    "B": "Cryptococcus gattii",
+    "C": "Blastomyces dermatitidis",
+    "D": "Coccidioides immitis"
    },
    "answer": {
     "accepted": [
@@ -2394,7 +2401,32 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "spergillus",
+     "to": "Aspergillus",
+     "reason": "轉檔掉字：字首 A 遺失"
+    },
+    {
+     "field": "B",
+     "from": "ryptococcus",
+     "to": "Cryptococcus",
+     "reason": "轉檔掉字：字首 C 遺失"
+    },
+    {
+     "field": "C",
+     "from": "lastomyces",
+     "to": "Blastomyces",
+     "reason": "轉檔掉字：字首 B 遺失"
+    },
+    {
+     "field": "D",
+     "from": "occidioides",
+     "to": "Coccidioides",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2026-1-MICRO-067",

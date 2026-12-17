@@ -603,7 +603,7 @@
    "stem": "一位70歲男性，提菜竟造成右手骨折，醫師懷疑是病理性骨折。抽血發現Hb只有9.3 g/dL，且有腎衰竭，血液抹片如圖示。下列何者是最有可能的診斷？",
    "options": {
     "A": "Thalassemia",
-    "B": "hronic lymphocytic leukemia",
+    "B": "Chronic lymphocytic leukemia",
     "C": "Multiple myeloma",
     "D": "Myeloproliferative neoplasm"
    },
@@ -634,7 +634,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "B",
+     "from": "hronic",
+     "to": "Chronic",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-2-BLOOD-018",
@@ -751,7 +758,7 @@
    "exclude_reason": null,
    "stem": "如圖是正常女性周邊血液抹片，下列何者為箭號所指的細胞核突出物？",
    "options": {
-    "A": "uer rod",
+    "A": "Auer rod",
     "B": "Howell-Jolly body",
     "C": "arr body",
     "D": "Heinz body"
@@ -783,7 +790,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "uer",
+     "to": "Auer",
+     "reason": "轉檔掉字：字首 A 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-2-BLOOD-022",
@@ -2586,7 +2600,7 @@
     "A": "nti-V",
     "B": "nti-C",
     "C": "nti-P1",
-    "D": "nti-Fya"
+    "D": "Anti-Fya"
    },
    "answer": {
     "accepted": [
@@ -2615,7 +2629,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "D",
+     "from": "nti-Fya",
+     "to": "Anti-Fya",
+     "reason": "轉檔掉字：字首 A 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-2-BLOOD-072",

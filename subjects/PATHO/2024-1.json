@@ -1672,7 +1672,7 @@
    "exclude_reason": null,
    "stem": "下列有關大腸癌多步驟癌變（multi-step carcinogenesis）的分子基礎模式之敘述，何者正確？",
    "options": {
-    "A": "PC基因突變通常於腫瘤晚期才發生",
+    "A": "APC基因突變通常於腫瘤晚期才發生",
     "B": "如果TP53基因維持野生型（wild type），即使已有APC或KRAS基因之突變，大腸黏膜上皮細胞可能因致癌基因誘發之細胞老化（oncogene-induced senescence）而停留在腺瘤（adenoma）階段",
     "C": "端粒酶（telomerase）過度表現是最早期發生的變異",
     "D": "上述APC及KRAS與TP53皆屬腫瘤抑制基因（tumor suppressor gene）"
@@ -1699,7 +1699,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "PC基因突變通常於腫瘤晚期才發生",
+     "to": "APC基因突變通常於腫瘤晚期才發生",
+     "reason": "轉檔掉字：字首 A 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-1-PATHO-048",

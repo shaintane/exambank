@@ -19,7 +19,7 @@
     "A": "α-spectrin",
     "B": "β-spectrin",
     "C": "nkyrin-1",
-    "D": "and 3"
+    "D": "Band 3"
    },
    "answer": {
     "accepted": [
@@ -43,7 +43,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "D",
+     "from": "and",
+     "to": "Band",
+     "reason": "轉檔掉字：字首 B 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-1-BLOOD-002",
@@ -846,8 +853,8 @@
    "options": {
     "A": "cute myeloid leukemia",
     "B": "cute lymphoblastic leukemia",
-    "C": "hronic myeloid leukemia",
-    "D": "hronic lymphocytic leukemia"
+    "C": "Chronic myeloid leukemia",
+    "D": "Chronic lymphocytic leukemia"
    },
    "answer": {
     "accepted": [
@@ -876,7 +883,20 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "C",
+     "from": "hronic",
+     "to": "Chronic",
+     "reason": "轉檔掉字：字首 C 遺失"
+    },
+    {
+     "field": "D",
+     "from": "hronic",
+     "to": "Chronic",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-1-BLOOD-025",
@@ -1365,8 +1385,8 @@
    "options": {
     "A": "cute myeloid leukemia",
     "B": "cute lymphoblastic leukemia",
-    "C": "hronic myeloid leukemia",
-    "D": "hronic lymphoid leukemia"
+    "C": "Chronic myeloid leukemia",
+    "D": "Chronic lymphoid leukemia"
    },
    "answer": {
     "accepted": [
@@ -1395,7 +1415,20 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "C",
+     "from": "hronic",
+     "to": "Chronic",
+     "reason": "轉檔掉字：字首 C 遺失"
+    },
+    {
+     "field": "D",
+     "from": "hronic",
+     "to": "Chronic",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-1-BLOOD-039",
@@ -1906,7 +1939,7 @@
     "A": "致病機轉：體內有抗von Willebrand factor（VWF）抗體，導致ultra-large VWF 不足",
     "B": "臨床表現為微小血管溶血性貧血（microangiopathic hemolytic anemia）",
     "C": "血液抹片可以觀察到許多schistocyte",
-    "D": "irect Coombs’ test 陰性"
+    "D": "Direct Coombs’ test 陰性"
    },
    "answer": {
     "accepted": [
@@ -1930,7 +1963,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "D",
+     "from": "irect",
+     "to": "Direct",
+     "reason": "轉檔掉字：字首 D 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-1-BLOOD-054",

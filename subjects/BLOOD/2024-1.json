@@ -59,7 +59,7 @@
    "options": {
     "A": "Howell-Jolly bodies",
     "B": "Siderotic granules",
-    "C": "asophilic stippling",
+    "C": "Basophilic stippling",
     "D": "Heinz bodies"
    },
    "answer": {
@@ -84,7 +84,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "C",
+     "from": "asophilic",
+     "to": "Basophilic",
+     "reason": "轉檔掉字：字首 B 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-1-BLOOD-003",
@@ -1439,9 +1446,9 @@
    "exclude_reason": null,
    "stem": "25 歲女性因貧血易生瘀青就醫，CBC 10^9/L，骨髓抹片染色如圖，依序回答",
    "options": {
-    "A": "hronic myeloid leukemia",
+    "A": "Chronic myeloid leukemia",
     "B": "cute promyelocytic leukemia",
-    "C": "hronic lymphocytic leukemia",
+    "C": "Chronic lymphocytic leukemia",
     "D": "cute lymphoblastic leukemia"
    },
    "answer": {
@@ -1471,7 +1478,20 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "hronic",
+     "to": "Chronic",
+     "reason": "轉檔掉字：字首 C 遺失"
+    },
+    {
+     "field": "C",
+     "from": "hronic",
+     "to": "Chronic",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-1-BLOOD-041",

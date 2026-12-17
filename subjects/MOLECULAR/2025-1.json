@@ -124,7 +124,7 @@
    "exclude_reason": null,
    "stem": "若有一黃棕色尿液檢體，經振盪後產生黃色泡沬，則懷疑此檢體具有下列何者成分？",
    "options": {
-    "A": "ilirubin",
+    "A": "Bilirubin",
     "B": "Protein",
     "C": "Glucose",
     "D": "Occult blood"
@@ -151,7 +151,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "ilirubin",
+     "to": "Bilirubin",
+     "reason": "轉檔掉字：字首 B 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-1-MOLECULAR-005",
@@ -2784,9 +2791,9 @@
    "exclude_reason": null,
    "stem": "許多藥物必須經過酵素作用才能被活化、去活化或代謝，下列敘述何者最不適當？",
    "options": {
-    "A": "YP2C9 會去活化（inactivate）s-warfarin",
-    "B": "YP2C19 會活化（activate）clopidogrel",
-    "C": "YP2D6 會去活化（inactivate）tamoxifen",
+    "A": "CYP2C9 會去活化（inactivate）s-warfarin",
+    "B": "CYP2C19 會活化（activate）clopidogrel",
+    "C": "CYP2D6 會去活化（inactivate）tamoxifen",
     "D": "UGT1A1 與irinotecan 的代謝速率有關"
    },
    "answer": {
@@ -2811,7 +2818,26 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "YP2C9",
+     "to": "CYP2C9",
+     "reason": "轉檔掉字：字首 C 遺失"
+    },
+    {
+     "field": "B",
+     "from": "YP2C19",
+     "to": "CYP2C19",
+     "reason": "轉檔掉字：字首 C 遺失"
+    },
+    {
+     "field": "C",
+     "from": "YP2D6",
+     "to": "CYP2D6",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-1-MOLECULAR-078",

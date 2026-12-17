@@ -2071,7 +2071,7 @@
    "options": {
     "A": "dilute Russell viper venom time（dRVVT）試驗",
     "B": "factor XIII 檢測",
-    "C": "lauss fibrinogen assay",
+    "C": "Clauss fibrinogen assay",
     "D": "血栓彈力圖（thromboelastography）"
    },
    "answer": {
@@ -2096,7 +2096,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "C",
+     "from": "lauss",
+     "to": "Clauss",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2026-1-BLOOD-058",

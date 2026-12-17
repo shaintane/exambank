@@ -2695,7 +2695,7 @@
    "exclude_reason": null,
    "stem": "關於acute lymphoblastic leukemia（ALL）微量殘存疾病（minimal residual disease, MRD）的敘述，下列何者最不適當？",
    "options": {
-    "A": "LL 血癌經治療後常會發生MRD",
+    "A": "ALL 血癌經治療後常會發生MRD",
     "B": "採檢骨髓樣本比周邊血液樣本容易檢測出MRD",
     "C": "原位螢光雜交法（FISH）與即時定量聚合酶連鎖反應分析MRD 的靈敏度相當",
     "D": "可以使用流式細胞儀分析特異性之免疫抗原標記偵測MRD"
@@ -2722,7 +2722,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "LL",
+     "to": "ALL",
+     "reason": "轉檔掉字：字首 A 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2023-1-MOLECULAR-076",

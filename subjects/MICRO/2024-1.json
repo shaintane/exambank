@@ -196,7 +196,7 @@
    "exclude_reason": null,
    "stem": "有關細菌和適合操作該細菌的實驗室生物安全等級（Biosafety level, BSL）的配對，一般而言下列何者最不適當？",
    "options": {
-    "A": "acillus subtilis / BSL-I",
+    "A": "Bacillus subtilis / BSL-I",
     "B": "Staphylococcus aureus / BSL-II",
     "C": "Francisella tularensis / BSL-III",
     "D": "Mycobacterium tuberculosis / BSL-IV"
@@ -223,7 +223,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "acillus",
+     "to": "Bacillus",
+     "reason": "轉檔掉字：字首 B 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-1-MICRO-007",
@@ -340,9 +347,9 @@
    "exclude_reason": null,
    "stem": "下列何菌在厭氧血液培養基上，最可能長出灰白或淡黃色的粗糙型臼齒狀（Molar tooth shape）微小菌落？",
    "options": {
-    "A": "ctinomyces israelii",
+    "A": "Actinomyces israelii",
     "B": "Staphylococcus epidermidis",
-    "C": "orynebacterium diphtheriae",
+    "C": "Corynebacterium diphtheriae",
     "D": "Streptococcus agalactiae"
    },
    "answer": {
@@ -367,7 +374,20 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "ctinomyces",
+     "to": "Actinomyces",
+     "reason": "轉檔掉字：字首 A 遺失"
+    },
+    {
+     "field": "C",
+     "from": "orynebacterium",
+     "to": "Corynebacterium",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-1-MICRO-011",

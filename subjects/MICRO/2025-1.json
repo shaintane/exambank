@@ -2249,7 +2249,7 @@
    "exclude_reason": null,
    "stem": "一位50 歲男性因腹膜炎引發菌血症，血液培養為革蘭氏陰性厭氧桿菌，經KVLB agar 及BBE agar 分盤培養發現，此菌均可生長且在BBE agar 上呈現黑色，最可能為下列何種病原菌？",
    "options": {
-    "A": "acteroides fragilis group",
+    "A": "Bacteroides fragilis group",
     "B": "Porphyromonas spp.",
     "C": "Prevotella spp.",
     "D": "Fusobacterium spp."
@@ -2276,7 +2276,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "acteroides",
+     "to": "Bacteroides",
+     "reason": "轉檔掉字：字首 B 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-1-MICRO-064",
@@ -2321,8 +2328,8 @@
    "exclude_reason": null,
    "stem": "下列那一種雙形性真菌，在25℃培養會形成關節孢子如圖（一），在體內會形成球形體如圖（二）？",
    "options": {
-    "A": "lastomyces dermatitidis",
-    "B": "occidioides immitis",
+    "A": "Blastomyces dermatitidis",
+    "B": "Coccidioides immitis",
     "C": "Histoplasma capsulatum",
     "D": "Paracoccidioides brasiliensis"
    },
@@ -2353,7 +2360,20 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "lastomyces",
+     "to": "Blastomyces",
+     "reason": "轉檔掉字：字首 B 遺失"
+    },
+    {
+     "field": "B",
+     "from": "occidioides",
+     "to": "Coccidioides",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-1-MICRO-066",

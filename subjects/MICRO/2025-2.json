@@ -2213,7 +2213,7 @@
    "exclude_reason": null,
    "stem": "一位患者拔智齒後，反覆發燒，經血液培養發現為革蘭氏陽性球菌，觸酶測試陰性，無法在綿羊血培養基上生長，最有可能為下列何菌？",
    "options": {
-    "A": "biotrophia defectiva",
+    "A": "Abiotrophia defectiva",
     "B": "Enterococcus faecalis",
     "C": "Leuconostoc mesenteroides",
     "D": "Helcococcus kunzii"
@@ -2240,7 +2240,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "biotrophia",
+     "to": "Abiotrophia",
+     "reason": "轉檔掉字：字首 A 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-2-MICRO-063",
@@ -2321,8 +2328,8 @@
    "exclude_reason": null,
    "stem": "一病患因低燒、肌痛和持續3 週的乾咳就醫。胸部X 光片顯示肺葉有浸潤，且手臂上出現潰瘍。收集痰液和潰瘍處的滲出物進行染色和培養。滲出液的濕片顯示直徑8～15 μm 的出芽酵母細胞（如下圖）。室溫培養14 天後，痰和滲出液培養出黴菌。此病患最可能受到下列何菌的感染？",
    "options": {
-    "A": "lastomyces dermatitidis",
-    "B": "occidioides immitis",
+    "A": "Blastomyces dermatitidis",
+    "B": "Coccidioides immitis",
     "C": "Histoplasma capsulatum",
     "D": "Paracoccidioides brasiliensis"
    },
@@ -2353,7 +2360,20 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "lastomyces",
+     "to": "Blastomyces",
+     "reason": "轉檔掉字：字首 B 遺失"
+    },
+    {
+     "field": "B",
+     "from": "occidioides",
+     "to": "Coccidioides",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-2-MICRO-066",
@@ -2688,8 +2708,8 @@
    "options": {
     "A": "Salmonella enterica",
     "B": "Mycobacterium marinum",
-    "C": "hlamydia trachomatis",
-    "D": "utibacterium acnes"
+    "C": "Chlamydia trachomatis",
+    "D": "Cutibacterium acnes"
    },
    "answer": {
     "accepted": [
@@ -2713,7 +2733,20 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "C",
+     "from": "hlamydia",
+     "to": "Chlamydia",
+     "reason": "轉檔掉字：字首 C 遺失"
+    },
+    {
+     "field": "D",
+     "from": "utibacterium",
+     "to": "Cutibacterium",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-2-MICRO-076",

@@ -2671,7 +2671,7 @@
    "stem": "以PCR方法偵測急性淋巴芽球性白血病（acute lymphoblastic leukemia, ALL）的微量殘存疾病（minimal residual disease, MRD），下列敘述何者最不適當？",
    "options": {
     "A": "可以檢測白血病細胞所帶有的TCR或IG基因片段",
-    "B": "LL細胞之J region 序列在病人間的保留性高，故可據此設計探針",
+    "B": "ALL細胞之J region 序列在病人間的保留性高，故可據此設計探針",
     "C": "可將 ALL 的細胞與不同量的正常細胞混合，做為半定量標準品",
     "D": "可測得1／1000微量殘存白血病細胞"
    },
@@ -2697,7 +2697,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "B",
+     "from": "LL細胞之J",
+     "to": "ALL細胞之J",
+     "reason": "轉檔掉字：字首 A 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-2-MOLECULAR-076",

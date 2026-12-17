@@ -2002,7 +2002,7 @@
    "stem": "依據CLSI規範，抗黴菌藥物感受性試驗（antifungal susceptibility testing）最常採用何種培養液進行培養？",
    "options": {
     "A": "Roswell Park Memorial Institute 1640（RPMI 1640）",
-    "B": "rucella medium",
+    "B": "Brucella medium",
     "C": "Eagle's minimum essential medium（EMEM）",
     "D": "Xylose-lysine-deoxycholate broth"
    },
@@ -2028,7 +2028,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "B",
+     "from": "rucella",
+     "to": "Brucella",
+     "reason": "轉檔掉字：字首 B 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-2-MICRO-057",
@@ -2326,7 +2333,7 @@
    "stem": "慢性氣喘患者發生呼吸道感染，直接鏡檢菌體呈45度角分支（如圖1），痰檢體培養，在顯微鏡下呈現透明、分節的菌絲，且分生孢子柄末端呈膨大囊泡及瓶狀物（如圖2），這形態最可能是下列何者感染的特徵？",
    "options": {
     "A": "Mucor",
-    "B": "spergillus",
+    "B": "Aspergillus",
     "C": "Penicillium",
     "D": "Microsporum"
    },
@@ -2357,7 +2364,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "B",
+     "from": "spergillus",
+     "to": "Aspergillus",
+     "reason": "轉檔掉字：字首 A 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-2-MICRO-066",

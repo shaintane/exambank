@@ -232,9 +232,9 @@
    "exclude_reason": null,
    "stem": "一般尿試紙法無法測出酮體中的β-羥基丁酸（β-hydroxybutyric acid），可用下列何者方法檢測？",
    "options": {
-    "A": "cetest",
-    "B": "enedict’s test",
-    "C": "linitest",
+    "A": "Acetest",
+    "B": "Benedict’s test",
+    "C": "Clinitest",
     "D": "Hart’s test"
    },
    "answer": {
@@ -259,7 +259,26 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "cetest",
+     "to": "Acetest",
+     "reason": "轉檔掉字：字首 A 遺失"
+    },
+    {
+     "field": "B",
+     "from": "enedict’s",
+     "to": "Benedict’s",
+     "reason": "轉檔掉字：字首 B 遺失"
+    },
+    {
+     "field": "C",
+     "from": "linitest",
+     "to": "Clinitest",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-1-MOLECULAR-008",
@@ -1444,7 +1463,7 @@
     "A": "與串聯重複（tandem repetitive）DNA相比，散布重複（interspersed repetitive）DNA在人類基因體中所占的比例較高",
     "B": "單一核苷酸多型性（SNP）比串聯重複（tandem repetitive）DNA的頻率高",
     "C": "可轉譯成蛋白質的基因序列約占全基因體序列的20%",
-    "D": "lu repeat為散布重複（interspersed repetitive）DNA"
+    "D": "Alu repeat為散布重複（interspersed repetitive）DNA"
    },
    "answer": {
     "accepted": [
@@ -1468,7 +1487,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "D",
+     "from": "lu",
+     "to": "Alu",
+     "reason": "轉檔掉字：字首 A 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-1-MOLECULAR-042",
@@ -2019,9 +2045,9 @@
    "stem": "下列何種螢光物質最常應用於DNA晶片的偵測？",
    "options": {
     "A": "fluorescein和rhodamine",
-    "B": "API和propidium iodide",
+    "B": "DAPI和propidium iodide",
     "C": "acridine orange和Texas Red",
-    "D": "y3和Cy5"
+    "D": "Cy3和Cy5"
    },
    "answer": {
     "accepted": [
@@ -2045,7 +2071,20 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "D",
+     "from": "y3和Cy5",
+     "to": "Cy3和Cy5",
+     "reason": "轉檔掉字：字首 C 遺失"
+    },
+    {
+     "field": "B",
+     "from": "API和propidium",
+     "to": "DAPI和propidium",
+     "reason": "轉檔掉字：字首 D 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-1-MOLECULAR-058",

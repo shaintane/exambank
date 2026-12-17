@@ -1929,7 +1929,7 @@
    "exclude_reason": null,
    "stem": "有關BMI（body mass index）的敘述，下列何者錯誤？",
    "options": {
-    "A": "MI＜18.5 為體重過輕",
+    "A": "BMI＜18.5 為體重過輕",
     "B": "18.5＜BMI＜24 為健康體位",
     "C": "超過標準體重10％以上稱為過重",
     "D": "超過標準體重30％以上為輕度肥胖"
@@ -1957,7 +1957,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "MI＜18.5",
+     "to": "BMI＜18.5",
+     "reason": "轉檔掉字：字首 B 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2026-1-PATHO-055",

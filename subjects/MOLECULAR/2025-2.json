@@ -1382,7 +1382,7 @@
    "exclude_reason": null,
    "stem": "下列何種染色法主要用於糞便隱孢子蟲（Cryptosporidium）與環孢子蟲（Cyclospora）的檢驗？",
    "options": {
-    "A": "cid-fast stain",
+    "A": "Acid-fast stain",
     "B": "Iodine stain",
     "C": "Samson stain",
     "D": "Hansel’s stain"
@@ -1409,7 +1409,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "cid-fast",
+     "to": "Acid-fast",
+     "reason": "轉檔掉字：字首 A 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-2-MOLECULAR-040",
@@ -2840,7 +2847,7 @@
     "A": "warfarin 的適用劑量與VKORC1 的基因多型性有關",
     "B": "clopidogrel 的療效與CYP2D6 的基因多型性最有關",
     "C": "irinotecan 化療藥物的毒性副作用與UGT1A1 的基因多型性最有關",
-    "D": "YP2D6*2 基因多型性產生的酵素活性高於CYP2D6*1 野生型的酵素"
+    "D": "CYP2D6*2 基因多型性產生的酵素活性高於CYP2D6*1 野生型的酵素"
    },
    "answer": {
     "accepted": [
@@ -2864,7 +2871,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "D",
+     "from": "YP2D6*2",
+     "to": "CYP2D6*2",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-2-MOLECULAR-080",
