@@ -34,8 +34,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**錳**是超微量元素，血中濃度很低，一般不鏽鋼針頭和玻璃器皿都可能釋出錳，造成污染。所以採血時要用**酸洗過的容器**（或專用的微量元素採血管）和矽化或塑膠針頭，避免金屬污染。測鋅、鉻等微量元素時也有同樣的考量。\n\n**選項分析**\n- A. 錳 ✔\n- B. 鈣：濃度高，不容易受容器污染影響。\n- C. 氯：濃度高，不容易受容器污染影響。\n- D. 氧：與容器的金屬污染無關。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -70,8 +70,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：檢測**血氧分壓（PO₂）** 要用**含肝素的針筒**（不能用 EDTA 或檸檬酸鹽），排除氣泡後**盡快送檢**。因為檢體中的血球（尤其是白血球、血小板偏高時）會持續消耗氧氣，PO₂ 會隨時間下降。\n\n**選項分析**\n- A. 血氮分壓：臨床不測。\n- B. 一氧化碳分壓：臨床測的是 COHb，不是 PCO。\n- C. 二氧化碳分壓：久置後會**上升**，不是降低。\n- D. 血氧分壓 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -106,8 +106,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：CK 活性中心的半胱胺酸硫氫基容易被氧化而失去活性。IFCC 的測定試劑會加入 **N-acetylcysteine（NAC）**，這個硫醇化合物可以把氧化的硫氫基還原，讓 CK 再活化。\n\n**選項分析**\n- A. N-乙醯半胱胺酸 ✔\n- B. 蘇胺酸：沒有硫氫基，無法再活化 CK。\n- C. ATP：是 CK 反應的產物，不能讓 CK 再活化。\n- D. NADH：是偶合指示反應的輔酶，不能讓 CK 再活化。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -149,8 +149,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：質譜儀的基本組成是：**進樣系統 → 離子源**（例如 ESI、MALDI、EI）**→ 質量分析器**（例如四極柱、TOF、離子阱）**→ 偵測器**，整個過程要在**真空系統**中進行。**分光光度計**是吸光度的偵測儀器，不是質譜儀的組成元件。\n\n**選項分析**\n- A. 離子源：是質譜儀的元件。\n- B. 真空系統：是質譜儀的元件。\n- C. 質量分析器：是質譜儀的元件。\n- D. 光譜儀 ✔：不是質譜儀的元件。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -185,8 +185,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**親和層析**是利用分子和固定在管柱上的配體之間的**專一性結合**，例如抗原與抗體、酵素與受質類似物、His-tag 與 Ni²⁺。目標分子被吸附後，其他物質都被洗掉，再一次就能沖提出純度很高的目標分子，所以最專一、也最快速。\n\n**選項分析**\n- A. 離子交換層析：依電荷分離，專一性較低。\n- B. 凝膠過濾層析：依分子大小分離，專一性較低。\n- C. 親和層析 ✔\n- D. 薄層層析：主要用於定性，不適合純化。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -242,8 +242,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**殘留污染**是前一個檢體或試劑殘留在吸注針上，混入下一個檢體造成的。使用**拋棄式吸管尖（tip）** 的儀器，每次都換新的吸管尖，可以從根本避免交叉污染，尤其對濃度差異極大的項目（如 hCG、病毒標記）特別重要。\n\n**選項分析**\n- A. 條碼系統：解決的是檢體辨識錯誤，不是殘留污染。\n- B. 電源穩定性：與殘留污染無關。\n- C. 拋棄式微量吸管 ✔\n- D. 確認檢體量：避免吸樣不足，與殘留污染無關。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -278,8 +278,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：腎病症候群的特徵是**大量蛋白尿**（大於 3.5 g/天）、**低白蛋白血症**、水腫和高脂血症。白蛋白從尿中大量流失，所以**下降最顯著**。分子量大的 α2-巨球蛋白不容易濾出，加上肝臟代償性合成增加，反而會**上升**。\n\n**選項分析**\n- A. 膽固醇：會上升。\n- B. 肌酸酐：腎功能正常時可以維持正常。\n- C. α2-巨球蛋白：會上升。\n- D. 白蛋白 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -314,8 +314,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：尿素循環在**肝細胞**中進行，前兩步在**粒線體**（CPS I、OTC），其餘在**細胞質**。**天門冬胺酸**是提供第二個氮原子的**受質**，它在 argininosuccinate synthetase 的作用下被消耗，不是產物。產物是**延胡索酸**和尿素，最後一步由 **arginase** 把精胺酸水解成尿素和鳥胺酸。\n\n**選項分析**\n- A. 正確：主要在肝細胞中進行。\n- B. 正確：反應分別在粒線體和細胞質中發生。\n- C. 錯 ✔：天門冬胺酸是受質，不是產物。\n- D. 正確：arginase 催化尿素的形成。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -350,8 +350,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：CRP 是由 **5 個相同的次單位**組成的五聚體（pentraxin），每個次單位約 23 kDa，**總分子量約 115–120 kDa**。它可以和肺炎鏈球菌細胞壁的 C-多醣（磷酸膽鹼）結合，名稱就是這麼來的。CRP 是急性發炎的指標，高敏感度 CRP 則用來評估心血管疾病的風險。\n\n**選項分析**\n- A. 正確：可以和肺炎鏈球菌的細胞壁結合。\n- B. 錯 ✔：23 kDa 是單一次單位的分子量，總分子量約 115 kDa。\n- C. 正確：是急性發炎反應的指標。\n- D. 正確：hs-CRP 上升代表心血管疾病的風險增加。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -386,8 +386,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：CKD-EPI 公式的變數有：**血清肌酸酐**（或 cystatin C）、**年齡、性別**；2009 年版還有**種族**，2021 年版已經拿掉種族這一項。公式不需要收集尿液。\n\n**選項分析**\n- A. 年齡：在公式內。\n- B. 種族：在 2009 年版的公式內。\n- C. 性別：在公式內。\n- D. 尿液體積 ✔：不在公式內。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -422,8 +422,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**茚三酮（ninhydrin）** 會和胺基酸的游離 α-胺基反應，產生紫色（Ruhemann's purple），是胺基酸薄層層析和紙層析最常用的顯色劑。脯胺酸則呈黃色。\n\n**選項分析**\n- A. Picrate：用於肌酸酐的 Jaffe 反應。\n- B. Phosphotungstate：用於沉澱蛋白質或尿酸呈色。\n- C. Ninhydrin ✔\n- D. Biuret：需要兩個以上的胜肽鍵才會反應，單一胺基酸不反應。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -458,8 +458,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：同分異構的胺基酸，例如白胺酸、異白胺酸、別異白胺酸，分子量完全一樣，單靠 MS/MS 無法區分。必須先用**液相層析分離**，再進質譜分析，也就是 **LC-MS/MS**。例如確認楓糖尿症時，要測別異白胺酸。\n\n**選項分析**\n- A. GC-MS：需要衍生化，不是最常用的方法。\n- B. LC-MS/MS ✔\n- C. ICP-MS：用於分析金屬元素。\n- D. MS/MS：新生兒篩檢使用的 FIA-MS/MS 沒有層析步驟，無法區分同分異構物。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -494,8 +494,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：膠原蛋白的脯胺酸和離胺酸，需要經過**羥化**（脯胺酸羥化酶、離胺酸羥化酶，**需要維生素 C** 作為輔因子），形成羥脯胺酸和羥離胺酸，才能用氫鍵穩定三股螺旋，並形成交聯。缺乏維生素 C 時，就會發生壞血病。\n\n**選項分析**\n- A. 異戊二烯化：發生在 Ras 等訊號蛋白上。\n- B. 磷酸化：主要用於調控訊號傳遞。\n- C. 羥化 ✔\n- D. 醣化：發生在羥離胺酸上，但不是改變結構彈性的主要修飾。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -530,8 +530,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：雙縮脲法是在鹼性環境中，Cu²⁺ 和蛋白質的**胜肽鍵**螯合，形成紫色複合物，**至少需要三胜肽**（兩個胜肽鍵）才會反應。**游離胺基酸和雙胜肽不會反應**。\n\n**選項分析**\n- A. 正確：需要銅離子和鹼性環境。\n- B. 正確：是常用的總蛋白檢測方法。\n- C. 正確：可以和三胜肽良好反應。\n- D. 錯 ✔：銅離子是和胜肽鍵形成複合物，不是游離胺基酸。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -566,8 +566,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**黑尿症**是缺乏**尿黑酸氧化酶（homogentisate 1,2-dioxygenase）**，尿黑酸無法分解，大量從尿中排出。尿液放置後氧化成黑色，尿黑酸也會沉積在軟骨，造成褐黑病（ochronosis）和關節炎。\n\n**選項分析**\n- A. Phenylalanine hydroxylase：缺乏時造成苯酮尿症。\n- B. Tyrosine aminotransferase：缺乏時造成第二型酪胺酸血症。\n- C. 4-OH-phenylpyruvate dioxygenase：缺乏時造成第三型酪胺酸血症。\n- D. Homogentisic acid oxidase ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -602,8 +602,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**天門冬胺酸**的側鏈有羧基，在生理 pH 下帶負電，是**酸性、親水性很強**的胺基酸。丙胺酸、白胺酸、纈胺酸的側鏈都是碳氫鏈，屬於疏水性胺基酸。\n\n**選項分析**\n- A. 丙胺酸：疏水性。\n- B. 天門冬胺酸 ✔\n- C. 白胺酸：疏水性。\n- D. 纈胺酸：疏水性。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -638,8 +638,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**等電點電泳**是在 pH 梯度中，讓蛋白質移動到 pH 等於自身 pI 的位置，也就是**依照蛋白質的電荷特性**分離。\n\n**選項分析**\n- A. 活性碳：用於吸附，例如分離游離態和結合態的物質，不是依電荷分離。\n- B. 凝膠過濾：依分子大小分離。\n- C. 等電點電泳 ✔\n- D. SDS-PAGE：SDS 讓所有蛋白質帶相同的負電荷密度，所以是依**分子量**分離。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -674,8 +674,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：白蛋白是血清中含量最多的蛋白，負責運送許多物質，也是維持膠體滲透壓的主要蛋白質。但它的**半衰期長（約 20 天）**，又容易受發炎、肝病、腎病、體液狀態影響，**不是好的營養攝取指標**。評估短期的營養狀態，**前白蛋白**（半衰期 2–3 天）比較適合。\n\n**選項分析**\n- A. 錯 ✔（依官方答案）\n- B. 正確：是一種運輸蛋白，運送脂肪酸、膽紅素、鈣和藥物等。\n- C. 正確：是血清中含量最多的蛋白質。\n- D. 正確：是維持膠體滲透壓的主要蛋白質。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -710,8 +710,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**菊糖（inulin）** 可以自由通過腎絲球，不被腎小管再吸收或分泌，所以它的清除率等於 GFR，是黃金標準。\n\n**選項分析**\n- A. 菊糖 ✔\n- B. 尿素：會被再吸收，清除率會低估 GFR。\n- C. 尿酸：在腎小管中同時被再吸收和分泌，不適合測 GFR。\n- D. 肌酸酐：會被腎小管少量分泌，清除率會高估 GFR。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -746,8 +746,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：在 pH 8.6 的電泳中，蛋白質都往正極移動，泳動得越慢，就越靠近負極。各區帶從正極到負極的順序是：前白蛋白 → 白蛋白 → α1 → α2 → β → γ。\n- 視黃醇結合蛋白、AFP：位於前白蛋白到 α1 區。\n- 白蛋白：最靠近正極。\n- **運鐵蛋白**：位於 **β 區**，在這四個選項中最靠近負極。\n\n**選項分析**\n- A. 視黃醇結合蛋白：靠近正極。\n- B. 白蛋白：最靠近正極。\n- C. AFP：位於 α1 區。\n- D. 運鐵蛋白 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -782,8 +782,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：在脂蛋白電泳中，**LDL 位於 β 帶**。β 帶明顯增加，而血清外觀**清澈**（沒有乳糜，三酸甘油酯不高），代表 **LDL 增加**，也就是第 IIa 型高脂蛋白血症，**膽固醇過高**。\n\n**選項分析**\n- A. 錯：HDL 位於 α 帶。\n- B. 錯：LPL 基因突變會造成第一型，乳糜微粒堆積，血清呈乳白色。\n- C. 錯：第三型是寬 β 帶（broad β），而且血清混濁。\n- D. 正確 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -818,8 +818,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**HDL-C 上升**代表反向膽固醇運輸較好，可以**降低**冠心病的風險；HDL-C 小於 40 mg/dL 則是危險因子。同半胱胺酸、LDL-C、Lp(a) 上升都會增加冠心病的風險。\n\n**選項分析**\n- A. 同半胱胺酸上升：增加風險。\n- B. LDL-C 上升：增加風險。\n- C. HDL-C 上升 ✔\n- D. Lp(a) 上升：增加風險。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -854,8 +854,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：健康人血中的**乙醯乙酸和 β-羥基丁酸**比例約為 **1：1**，丙酮的量很少。糖尿病酮酸中毒時，因為 NADH 增加，β-羥基丁酸會大幅上升，比例可達 3：1 到 10：1。所以要注意：尿液試紙（硝普鈉法）只偵測乙醯乙酸和丙酮，**測不到 β-羥基丁酸**，可能會低估病情。\n\n**選項分析**\n- A. 丙酮與乙醯乙酸：丙酮的量很少，兩者濃度不同。\n- B. 乙醯乙酸與 β-羥基丁酸 ✔\n- C. 丙酮與 β-羥基丁酸：丙酮的量很少，兩者濃度不同。\n- D. β-羥基丁酸與醋酸：醋酸不屬於酮體。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -890,8 +890,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**HbA1c** 反映過去 **2–3 個月**的平均血糖，是糖尿病**長期**控制的監測指標。飯前和飯後血糖只反映當下，果糖胺只反映 2–3 週，屬於中短期的指標。\n\n**選項分析**\n- A. 飯前血糖：只反映當下的血糖。\n- B. 飯後兩小時血糖：只反映當下的血糖。\n- C. 果糖胺：反映 2–3 週的血糖，屬於中短期指標。\n- D. HbA1c ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -926,8 +926,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**IGF-1** 主要由**肝臟**在生長激素刺激下製造，再由它執行生長激素的大部分促生長作用。IGF-1 的濃度比較穩定，常用來篩檢生長激素過多（**肢端肥大症**、巨人症）或缺乏。\n\n**選項分析**\n- A. 錯：IGF-1 主要由肝臟製造，不是胰臟。\n- B. 錯：somatostatin 是體抑素，會**抑制**生長激素分泌，和 IGF-1 不同。\n- C. 正確 ✔\n- D. 錯：IGF-1 **過多**才會造成肢端肥大症；缺乏會造成生長遲緩（例如 Laron 侏儒症）。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -962,8 +962,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**己醣激酶法**是血糖的參考方法：\n1. Hexokinase：葡萄糖 ＋ ATP → G6P ＋ ADP\n2. G6PD：G6P ＋ NADP⁺ → **6-phosphogluconate ＋ NADPH**\n\n再測 340 nm 吸光度的**增加**。\n\n**選項分析**\n- A. 葡萄糖氧化酶法：產物是葡萄糖酸和 H₂O₂。\n- B. 己醣激酶法 ✔\n- C. Benedict 試驗：用銅離子還原的方法，偵測還原糖。\n- D. 葡萄糖脫氫酶法：產物是葡萄糖酸內酯和 NADH。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -998,8 +998,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：正常腦脊髓液的葡萄糖約為血漿的 **60%**（50–80 mg/dL）。**細菌性腦膜炎**時，細菌和白血球會消耗葡萄糖，血腦障壁的運輸也受到影響，所以腦脊髓液的葡萄糖會**下降**，CSF/血漿比值常小於 0.4。病毒性腦膜炎時，葡萄糖則多半正常。\n\n**選項分析**\n- A. 正確：約為血漿葡萄糖的 60%。\n- B. 錯 ✔：細菌性腦膜炎時葡萄糖會下降，不是上升。\n- C. 正確：可以用葡萄糖氧化酶法測定。\n- D. 正確：腦脊髓液通常不需要加抗凝劑，但要盡快檢驗。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1034,8 +1034,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Apo A-I** 是 HDL 的主要結構蛋白，也是 **LCAT 的活化輔因子**。LCAT 把卵磷脂的脂肪酸轉移到膽固醇上形成膽固醇酯，讓 HDL 逐漸成熟。\n\n**選項分析**\n- A. Apo A-I ✔\n- B. Apo B-100：是 LDL 受體的配體。\n- C. Apo C-II：是 LPL 的活化劑。\n- D. Apo E：是 LDL 受體、殘粒受體的配體。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1070,8 +1070,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：肝臟中的乙醯輔酶 A 過多時，會合成三種**酮體**：**乙醯乙酸、β-羥基丁酸**（它其實不是酮，但習慣上歸類為酮體）和**丙酮**（由乙醯乙酸自發脫羧形成）。乙醯丙酮不是人體的酮體。\n\n**選項分析**\n- A. 乙醯乙酸：屬於酮體。\n- B. β-羥基丁酸：屬於酮體。\n- C. 丙酮：屬於酮體。\n- D. 乙醯丙酮 ✔：不屬於酮體。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1106,8 +1106,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：Friedewald 公式：LDL-C ＝ TC − HDL-C − **TG/5**（單位是 mg/dL；如果用 mmol/L，則是 TG/2.2）。這是假設 VLDL 中三酸甘油酯和膽固醇的比例約為 5：1。三酸甘油酯大於 400 mg/dL 時，公式就不準確。\n\n**選項分析**\n- D. TG/5 ✔\n- A、B、C. 都不是 Friedewald 公式使用的係數。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1142,8 +1142,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**膽固醇**是由四個環組成的固醇類分子，本身**不含脂肪酸**；只有在酯化成膽固醇酯後，才會帶有一個脂肪酸。磷脂質、三酸甘油酯、鞘磷脂則都含有長鏈脂肪酸。\n\n**選項分析**\n- A. 磷脂質：含有脂肪酸。\n- B. 三酸甘油酯：含有三個脂肪酸。\n- C. 膽固醇 ✔\n- D. 鞘磷脂：含有脂肪酸，以醯胺鍵和鞘胺醇連接。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1178,8 +1178,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Tangier 病**是 **ABCA1** 基因缺陷，細胞無法把膽固醇和磷脂交給 apo A-I，新生的 HDL 無法成熟，所以**血中 HDL 幾乎測不到**。膽固醇酯會堆積在網狀內皮系統，特徵是**橘黃色的扁桃腺**。\n\n**選項分析**\n- A. Tay-Sachs 病：缺乏 hexosaminidase A，GM2 神經節苷脂堆積。\n- B. Tangier 病 ✔\n- C. Niemann-Pick 病：缺乏鞘磷脂酶，鞘磷脂堆積。\n- D. Fabry 病：缺乏 α-半乳糖苷酶 A，屬於 X 性聯遺傳。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1214,8 +1214,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**GLUT4** 分布在骨骼肌、心肌和脂肪組織。胰島素作用時，它會從細胞內的囊泡移到細胞膜上，增加葡萄糖的攝取，所以是**受胰島素調節**的葡萄糖轉運蛋白。胰島素阻抗時，GLUT4 的轉位就會受到影響。\n\n**選項分析**\n- A. GLUT1：負責基礎的葡萄糖攝取，例如紅血球、血腦障壁，不受胰島素調節。\n- B. GLUT2：分布在肝臟、胰島 β 細胞，屬於高 Km 的轉運蛋白，不受胰島素調節。\n- C. GLUT3：分布在神經元，不受胰島素調節。\n- D. GLUT4 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1250,8 +1250,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：碘醋酸鈉會抑制**甘油醛-3-磷酸脫氫酶（GAPDH）**，阻斷**糖解反應**，防止血球繼續消耗葡萄糖。它和氟化鈉一樣，都可以用作血糖檢體的保存劑，不過氟化鈉是作用在烯醇酶。\n\n**選項分析**\n- A. 糖解反應 ✔\n- B. 蛋白質分解作用：碘醋酸鈉不作用在這裡。\n- C. 脂肪分解反應：碘醋酸鈉不作用在這裡。\n- D. 糖質新生作用：血球不進行糖質新生。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1286,8 +1286,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：囊狀纖維化是 **CFTR** 氯離子通道的缺陷，汗腺無法再吸收氯離子，所以**汗液中的氯離子大於或等於 60 mmol/L**。用 pilocarpine 離子導入法收集汗液，檢測汗中的氯離子，是診斷的標準方法。\n\n**選項分析**\n- A. 血中氯離子：通常正常，無法診斷。\n- B. 汗中氯離子 ✔\n- C. 血中鉀離子：與診斷無關。\n- D. 汗中鉀離子：與診斷無關。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1322,8 +1322,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：酵素絕大多數是蛋白質（少數例外是核酶 ribozyme），作用是**降低活化能**，加快反應速率。有些酵素需要金屬離子或有機輔酶作為輔因子，但**不是所有酵素都需要金屬離子**，例如 lysozyme、胰凝乳蛋白酶。同一種酵素在不同組織中的含量和同功酶分布不同，這也是臨床上能用酵素判斷是哪個器官受損的基礎。\n\n**選項分析**\n- A. 正確：除了少數例外，酵素都是蛋白質。\n- B. 正確：酵素可以降低活化能。\n- C. 錯 ✔\n- D. 正確：同一種酵素在不同組織中的含量不一定相同。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1358,8 +1358,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**非競爭型抑制**的抑制劑結合在**活性部位以外**的地方，不管酵素有沒有和受質結合都能結合上去：\n- **Vmax 下降**，而且抑制劑濃度越高，下降越多。\n- **Km 不變**。\n- 屬於可逆性抑制。\n\n**選項分析**\n- A. 錯：非競爭型抑制是可逆的。\n- B. 正確 ✔\n- C. 錯：抑制劑和受質結構相似、結合在活性部位，是**競爭型**抑制的特徵。\n- D. 錯：Km 上升是競爭型抑制的特徵；非競爭型的 Km 不變。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1394,8 +1394,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：評估胰臟疾病常用的酵素有**澱粉酶、脂酶**和胰蛋白酶（或免疫反應性胰蛋白酶原，用於新生兒囊狀纖維化篩檢）。**酸性磷酸酶**主要來自**攝護腺**、骨骼（TRAP）和紅血球，與胰臟疾病無關。\n\n**選項分析**\n- A. Trypsin：適用於評估胰臟疾病。\n- B. Acid phosphatase ✔：最不適用。\n- C. Lipase：適用於評估胰臟疾病。\n- D. Amylase：適用於評估胰臟疾病。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1430,8 +1430,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：肝細胞中的 **UGT1A1**（尿苷二磷酸葡萄糖醛酸轉移酶）把未結合膽紅素和**葡萄糖醛酸**結合，形成水溶性的結合膽紅素，再排到膽汁中。UGT1A1 活性降低時，會造成 Gilbert 症候群或 Crigler-Najjar 症候群。\n\n**選項分析**\n- A. 葡萄糖：不是膽紅素結合的物質。\n- B. 麩胱甘肽：參與的是藥物解毒，例如乙醯胺酚的代謝。\n- C. 葡萄糖酸：不是膽紅素結合的物質。\n- D. 葡萄糖醛酸 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1466,8 +1466,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：肝臟把銅併入 **ceruloplasmin** 後分泌到血中，血漿中約 90% 的銅是和 ceruloplasmin 結合的，經由周邊血液運送到各組織。從腸道吸收、經門靜脈送往肝臟的銅，則主要和白蛋白結合。\n\n**選項分析**\n- A. 白蛋白：負責把腸道吸收的銅送到肝臟。\n- B. Ceruloplasmin ✔\n- C. 巨球蛋白：也能結合少量的銅，但不是主要的運輸蛋白。\n- D. 運鐵蛋白：負責運送鐵。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1502,8 +1502,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：組胺酸側鏈的 **咪唑基（imidazole group）** pKa 約為 6，接近生理 pH，可以接受或釋出質子，所以有很好的**緩衝能力**。白蛋白和血紅素中有很多組胺酸，是血液中重要的蛋白質緩衝系統。\n\n**選項分析**\n- A. 咪唑基 ✔\n- B. 羰基：與酸鹼緩衝無關。\n- C. 胺基：α-胺基已經在胜肽鍵中，沒有緩衝作用。\n- D. 甲基：與酸鹼緩衝無關。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1538,8 +1538,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：高壓氧治療過度時，可能發生**氧中毒**：血中氧分壓過高，會抑制呼吸中樞的驅動，使肺部換氣減少，CO₂ 排不出去而堆積，造成**高碳酸血症**。氧分壓過高也會減少去氧血紅素對 CO₂ 的攜帶（何爾登效應），讓 CO₂ 堆積更明顯。\n\n**選項分析**\n- A. 錯：換氣減少會導致 CO₂ 升高，不是降低。\n- B. 正確 ✔\n- C. 錯：高壓氧過度不會造成過度換氣。\n- D. 錯：過度換氣會降低 CO₂，兩者矛盾。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1574,8 +1574,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：脈衝式血氧計利用**兩個波長**：**660 nm 的紅光**和 **940 nm 的紅外光**。去氧血紅素對紅光吸收較多，氧合血紅素對紅外光吸收較多，比較兩者的吸光比值，就能算出血氧飽和度。不過它無法區分 COHb 和 MetHb，一氧化碳中毒時可能高估血氧飽和度。\n\n**選項分析**\n- D. 660 nm 和 940 nm ✔\n- A、B、C. 都不是脈衝式血氧計使用的波長。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1610,8 +1610,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：肝臟會合成白蛋白、多數凝血因子、急性期蛋白、運輸蛋白，也會合成肝醣。**免疫球蛋白**則是由 **B 細胞分化成的漿細胞**製造，不是肝臟。所以肝硬化時，白蛋白下降，γ 球蛋白反而上升。\n\n**選項分析**\n- A. 白蛋白：由肝臟合成。\n- B. 凝血因子：由肝臟合成（第 VIII 因子主要來自內皮細胞）。\n- C. 免疫球蛋白 ✔：不是由肝臟合成。\n- D. 肝醣：由肝臟合成。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1647,8 +1647,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**本題分項給分：B、D 均算對。**\n\n**重點**：\n- **Km** 是反應速率達到 **½ Vmax** 時的受質濃度，不是 Vmax。\n- 溫度對酵素反應的影響，常用 Q10 表示：溫度每升高 **10°C**，反應速率約增加一倍（在酵素變性之前）。題目說「每增加 1°C，速率增加 10%」，說法並不精確。\n\n**選項分析**\n- A. 正確：反應速率 v ＝ kcat ×［ES］，與 ES 複合物的濃度成正比。\n- B. 錯（給分）：達到 ½ Vmax 時的受質濃度是 Km。\n- C. 正確：零級反應時，速率與酵素量（活性）成正比。\n- D. 錯（給分）：說法不精確。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1683,8 +1683,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Km 越小，代表酵素和受質的親和力越高**，因為只需要較低的受質濃度，就能達到一半的最大速率。四個受質中 A 的 Km（1）最小，所以親和力最高。\n\n**選項分析**\n- A. A ✔\n- B、C、D. Km 都比 A 大，親和力較低。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1719,8 +1719,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**醛縮酶（aldolase）** 在糖解作用中，把 **果糖-1,6-二磷酸**切成兩個三碳醣磷酸：甘油醛-3-磷酸和二羥丙酮磷酸。血清 aldolase 可以作為肌肉疾病的指標，例如肌炎、肌肉失養症。\n\n**選項分析**\n- A. Aldolase ✔\n- B. Amylase：受質是澱粉。\n- C. Lipase：受質是三酸甘油酯。\n- D. Choline esterase：受質是膽鹼酯類。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1755,8 +1755,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**鹼性磷酸酶**是含 **Zn²⁺** 的金屬酵素，**Mg²⁺** 則是它的活化劑。IFCC 方法的試劑中會加入適當比例的 Mg²⁺ 和 Zn²⁺，並使用螯合劑 HEDTA，維持酵素的最佳活性。\n\n**選項分析**\n- A. 麩胺酸脫氫酶：試劑中不需要特別調整 Mg²⁺ 和 Zn²⁺ 的比例。\n- B. 鹼性磷酸酶 ✔\n- C. 澱粉酶：需要的是 Ca²⁺ 和 Cl⁻。\n- D. G6PD：需要的是 Mg²⁺ 和 NADP⁺。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1791,8 +1791,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：凝血因子 II、V、VII、IX、X 和纖維蛋白原都由肝臟合成，第 VII 因子的半衰期最短，只有約 6 小時。肝功能受損時，**PT 會很快延長**，所以 PT（INR）是反映肝臟**合成功能**最敏感的指標之一，也是 MELD 和 Child-Pugh 分數的評估項目。\n\n**選項分析**\n- A. 排泄功能：看膽紅素。\n- B. 合成功能 ✔\n- C. 代謝功能：看血氨、血糖、藥物代謝。\n- D. 儲存功能：看肝醣、鐵、維生素。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1827,8 +1827,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：孕婦血清 AFP 的判讀：\n- **AFP 上升**：開放性神經管缺陷、腹壁缺損、多胞胎。\n- **AFP 下降**：**唐氏症**（第 21 對染色體三體症），同時 hCG 上升、uE3 下降。\n\n**選項分析**\n- A. 正確：孕母血中 AFP 上升，代表神經管缺陷的風險較高。\n- B. 錯 ✔：唐氏症時孕母血中 AFP 是下降的。\n- C. 正確：成人 AFP 上升，代表肝細胞癌的風險較高。\n- D. 正確：慢性肝炎、肝硬化時，AFP 也可能輕度上升。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1863,8 +1863,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：酵素委員會（EC）編號的第一碼代表酵素的大類：\n1. 氧化還原酶\n2. 轉移酶\n3. **水解酶**\n4. 裂解酶\n5. 異構酶\n6. 連接酶\n\nLipase 的編號是 EC 3.1.1.3，第一碼是 3，屬於**水解酶**。\n\n**選項分析**\n- A. 水解酶 ✔\n- B. 氧化還原酶：第一碼是 1。\n- C. 轉移酶：第一碼是 2。\n- D. 連接酶：第一碼是 6。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1899,8 +1899,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：轉胺酶（ALT、AST）以維生素 B6 的活性形式 **pyridoxal-5'-phosphate（PLP）** 作為輔酶。IFCC 建議在試劑中**加入 P-5'-P**，避免維生素 B6 缺乏的病人（例如洗腎、酗酒者）被低估轉胺酶活性。\n\n**選項分析**\n- A. 維生素 B12：是甲基轉移、變位酶的輔酶。\n- B. P-5'-P ✔\n- C. NADH：是偶合指示反應的輔酶（例如 MDH、LDH），不是轉胺酶本身的輔酶。\n- D. NADPH：不是轉胺酶的輔酶。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1935,8 +1935,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：心肌細胞受損的標記有：心肌肌鈣蛋白（cTnT、cTnI）、CK-MB，以及熱休克蛋白 HSP60 等。**LDL** 是脂蛋白，屬於動脈粥狀硬化的**危險因子**，不是心肌細胞受損的標記。\n\n**選項分析**\n- A. cTnT：是心肌受損的標記。\n- B. CK-MB：是心肌受損的標記。\n- C. HSP60：與心肌受損有關。\n- D. LDL ✔：不是心肌受損的標記。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1971,8 +1971,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：膽道阻塞時，**GGT** 和 ALP 會明顯上升。GGT 對膽汁滯留很敏感，而且骨骼疾病時不會上升，可以用來確認 ALP 的上升是來自肝膽，而不是骨骼。\n\n**選項分析**\n- A. CK：反映肌肉受損。\n- B. LDH：分布廣泛，特異性低。\n- C. GGT ✔\n- D. AST：以肝細胞受損為主，在膽道阻塞時只會輕度上升。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2007,8 +2007,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**肌紅素（myoglobin）** 是心肌和骨骼肌中的含血基質蛋白，負責結合並儲存氧氣。它的分子量小，肌肉受損後 1–3 小時就會上升，是很早期的指標，但不具心臟特異性。橫紋肌溶解時，肌紅素會大量出現在尿中，可能造成急性腎損傷。\n\n**選項分析**\n- A. 肌紅素 ✔\n- B. 肌鈣蛋白：負責調節肌肉收縮，不結合氧氣。\n- C. BNP：心室分泌的利鈉胜肽。\n- D. 肌凝蛋白：肌肉收縮的結構蛋白，不結合氧氣。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2043,8 +2043,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：會**抑制近端腎小管再吸收磷**（讓磷從尿中排出）的激素有：\n- **PTH**：減少 NaPi-IIa 和 IIc 轉運蛋白。\n- **FGF23**：由骨細胞分泌，同樣減少 NaPi 轉運蛋白，同時抑制 1α-羥化酶。\n\n活性維生素 D 則會**增加**腸道和腎臟對磷的吸收。\n\n**選項分析**\n- A. PTH 和 FGF23 ✔\n- B. 降鈣素：對腎臟磷再吸收的影響較小，不是主要的調節激素。\n- C. 維生素 D：會增加磷的再吸收。\n- D. 維生素 D：會增加磷的再吸收。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2079,8 +2079,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：依 AFP 醣鏈和小扁豆凝集素（LCA）結合力的強弱，把 AFP 分成三型：\n- **AFP-L1**：結合力最低，見於良性肝病，如慢性肝炎、肝硬化。\n- **AFP-L2**：結合力中等，見於卵黃囊瘤、懷孕。\n- **AFP-L3**：結合力最高，具有**肝細胞癌**的特異性。AFP-L3% 大於 10% 時，肝癌的風險較高。\n\n**選項分析**\n- A. 錯：結合力最低、與肝硬化有關的是 AFP-L1。\n- B. 錯：AFP-L2 主要與卵黃囊瘤有關，不是慢性肝炎。\n- C. 錯：AFP-L3 與肝癌有關，不是卵黃囊瘤。\n- D. 正確 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2115,8 +2115,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**CA 15-3** 是乳癌的腫瘤標記，靈敏度不夠，不適合用來篩檢或早期診斷，主要用於**追蹤轉移性乳癌的治療反應和復發**。\n\n**選項分析**\n- A. CA 15-3 ✔\n- B. CA 125：用於卵巢癌。\n- C. AFP：用於肝細胞癌、生殖細胞瘤。\n- D. PSA：用於攝護腺癌。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2151,8 +2151,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：腫瘤標記濃度偏高，要再做影像或病理等進一步檢查；結果正常也不能排除癌症。腫瘤標記的敏感度和特異性不足，限制了它在診斷上的用途。**全基因定序**成本高、資料解讀複雜，又有很多意義不明的變異和偶然發現，**目前不能作為所有癌症的篩檢方法**。\n\n**選項分析**\n- A. 恰當：濃度偏高應該進一步診斷。\n- B. 恰當：在參考範圍內也不能完全排除惡性腫瘤。\n- C. 恰當：敏感度和特異性不佳會限制臨床應用。\n- D. 不恰當 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2187,8 +2187,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**維生素 B12** 的吸收過程：\n1. 在胃中和唾液的 **R 蛋白（haptocorrin）** 結合。\n2. 到十二指腸，胰蛋白酶分解 R 蛋白後，B12 改和胃壁細胞分泌的**內在因子**結合。\n3. 在**迴腸末端**被吸收。\n\n惡性貧血（產生抗內在因子抗體）、胃切除、迴腸切除，都會造成 B12 缺乏。\n\n**選項分析**\n- A、B、C. 維生素 B1、B2、B6 的吸收不需要 R 蛋白和內在因子。\n- D. 維生素 B12 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2223,8 +2223,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**原發性甲狀腺機能低下**的問題出在甲狀腺本身，T4 下降，負回饋減弱，所以 **TRH、TSH 都會上升**。最常見的原因是**橋本氏甲狀腺炎**，特徵是 **anti-TPO 抗體**陽性，常伴隨甲狀腺腫大。\n\n**選項分析**\n- A. 錯：TSH 會增加，不是減少。\n- B. 錯：TRH 會增加，不是減少。\n- C. 錯：橋本氏甲狀腺炎常有甲狀腺腫大。\n- D. 正確 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2259,8 +2259,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：黃體素和皮質醇、醛固酮一樣，都是 **21 個碳**的類固醇。它在血中主要和**白蛋白、皮質醇結合球蛋白（CBG）** 結合，不是 SHBG。類固醇 A 環上 **C3 的酮基**和 **C4–C5 的雙鍵**（Δ4-3-keto 結構），是黃體素和皮質醇等激素發揮活性所必需的。\n\n**選項分析**\n- A. 正確 ✔\n- B. 錯：SHBG 主要結合的是睪固酮和雌二醇。\n- C. 錯：C3 的酮基與活性有關。\n- D. 錯：C4–C5 的雙鍵與活性有關。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2295,8 +2295,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：皮質醇和醛固酮都是 **C21** 的類固醇激素。\n- 分泌量：皮質醇每天約 10–20 mg，醛固酮只有約 100–150 μg，**皮質醇多很多**。\n- 羥基數：皮質醇有 3 個（C11、C17、C21），醛固酮有 2 個（C11、C21），另外在 C18 有醛基。\n- 分泌部位：皮質醇由**束狀層**分泌，醛固酮由**球狀層**分泌。\n\n**選項分析**\n- A. 錯：皮質醇的日分泌量遠高於醛固酮。\n- B. 正確 ✔\n- C. 錯：羥基數不同。\n- D. 錯：皮質醇由束狀層分泌。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2331,8 +2331,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**卡爾門氏症**是 GnRH 神經元在胚胎時期移行失敗，造成 **GnRH 缺乏**，所以 **LH、FSH 都降低**，性腺功能低下，青春期延遲。病人常合併**嗅覺喪失**。這屬於低促性腺激素性性腺功能低下症。\n\n**選項分析**\n- A. 正確 ✔\n- B、C、D. 錯：GnRH 缺乏，LH、FSH 都會減少。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2367,8 +2367,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**神經性厭食症**時，體重過低和壓力會抑制下視丘分泌 GnRH，造成**下視丘性無月經**：E2、LH、FSH 都偏低。因為腦下垂體本身是正常的，所以**注射 GnRH 後，LH、FSH 能正常反應**。\n\n**選項分析**\n- A. 神經性厭食症 ✔\n- B. 懷孕：hCG 高，E2 也高。\n- C. 早發性卵巢衰竭：E2 低，但 LH、FSH **很高**。\n- D. 多囊性卵巢症候群：LH/FSH 比值偏高，雄性素也偏高。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2403,8 +2403,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：先天性甲狀腺低能症大多是原發性的，甲狀腺本身有問題，**TSH 會明顯上升**。台灣的新生兒篩檢就是用**濾紙血片測 TSH**，敏感度高，再用血清 TSH 和 free T4 確認。\n\n**選項分析**\n- A. TSH ✔\n- B. T4：新生兒篩檢以 TSH 為主。\n- C. T3：不用於新生兒篩檢。\n- D. 甲狀腺球蛋白：不用於新生兒篩檢。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2439,8 +2439,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**hCG** 的結構和 TSH 相似（α 次單位相同，β 次單位也有部分相同），在懷孕 8–13 週 hCG 達到高峰時，可以刺激 **TSH 受體**，使 T4 上升、TSH 下降，出現**妊娠暫時性甲狀腺毒症**。症狀在 hCG 下降後會自行緩解，嚴重孕吐的孕婦較常發生。\n\n**選項分析**\n- A. 雌二醇：會使 TBG 增加，總 T4 上升，但游離 T4 正常，不會造成甲亢症狀。\n- B. β-hCG ✔\n- C. 雌三醇：不會造成甲亢症狀。\n- D. 黃體素：不會造成甲亢症狀。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2475,8 +2475,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：褪黑素在松果體中合成，路徑是：**色胺酸** → 5-羥基色胺酸 → 血清素 → N-乙醯血清素 → 褪黑素。分泌受光線調控，夜間分泌較多。\n\n**選項分析**\n- A. 蘇胺酸：不是褪黑素的前驅物。\n- B. 苯丙胺酸：是酪胺酸和兒茶酚胺的前驅物。\n- C. 酪胺酸：是兒茶酚胺和甲狀腺素的前驅物。\n- D. 色胺酸 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2511,8 +2511,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：腎臟產生的激素有：紅血球生成素（EPO）、腎素（renin），以及由腎臟 1α-羥化酶產生的**活性維生素 D [1,25-(OH)₂D]**。**25-(OH)D** 則是在**肝臟**經 25-羥化酶產生的。\n\n**選項分析**\n- A. 紅血球生成素：由腎臟產生。\n- B. 腎素：由腎臟產生。\n- C. 1,25-(OH)₂D：由腎臟產生。\n- D. 25-(OH)D ✔：由肝臟產生，不是腎臟。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2547,8 +2547,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：β-胡蘿蔔素轉換成維生素 A 的過程，會**依身體需要自我調節**，吸收率也隨攝取量增加而下降，所以攝取過量時只會堆積在皮膚，造成**胡蘿蔔素血症**（皮膚泛黃，尤其是手掌和腳底，但鞏膜不會變黃），**不會造成維生素 A 中毒**。\n\n**選項分析**\n- A. 錯：不會全部轉成維生素 A。\n- B. 正確 ✔\n- C. 錯：不會引起維生素 A 中毒。\n- D. 錯：不會全部轉成維生素 A，也不會中毒。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2583,8 +2583,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：第二孕期的**四指標唐氏症篩檢**，檢測孕母血清中的 AFP、hCG、未結合雌三醇（uE3）和 **inhibin A**。唐氏症的典型變化是：AFP 下降、uE3 下降、**hCG 上升、inhibin A 上升**。\n\n**選項分析**\n- A. Inhibin A ✔\n- B. 維生素 A：不屬於唐氏症篩檢項目。\n- C. 免疫球蛋白 A：不屬於唐氏症篩檢項目。\n- D. Apo A：不屬於唐氏症篩檢項目。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2619,8 +2619,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：Tacrolimus（FK506）是 calcineurin 抑制劑，由 **CYP3A4/3A5** 代謝。它的治療範圍很窄：濃度太高會造成腎毒性和神經毒性，**太低則容易發生移植排斥**，所以必須監測全血的谷濃度。\n\n**選項分析**\n- A. 錯 ✔：血中濃度和排斥也有相關性。\n- B. 正確：又稱為 FK506，具有免疫抑制的作用。\n- C. 正確：由 CYP3A 家族的酵素代謝。\n- D. 正確：用免疫分析法測定時，病人血中的干擾抗體可能影響結果。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2655,8 +2655,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：用氣相層析法測血中 CO，要先在全血中加入**鐵氰化鉀（potassium ferricyanide）**，把血紅素中的 Fe²⁺ 氧化成 Fe³⁺（變性血紅素）。Fe³⁺ 不能結合 CO，原本結合的 **CO 就被釋放出來**，再用 GC 定量 CO（有些方法會先把 CO 還原成甲烷再偵測）。\n\n**選項分析**\n- A. 錯：GC 準確，但不是最快速的方法；最快速的是 CO-oximetry。\n- B. 正確 ✔\n- C. 錯：前處理後，血紅素中的鐵變成 Fe³⁺，不是 Fe²⁺。\n- D. 錯：釋放出來的是 CO，不是 CO₂。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2691,8 +2691,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：需要做治療藥物監測（TDM）的情況有：治療範圍窄、個體間代謝差異大、療效不易評估、懷疑中毒或沒有療效。如果**已經有客觀的方法可以判定療效**，例如降血壓藥看血壓、降血糖藥看血糖，就直接看療效，不需要監測藥物濃度。\n\n**選項分析**\n- A. 有效濃度範圍狹窄：需要監測。\n- B. 尚未有效卻已出現毒性：需要監測。\n- C. 有其他客觀方法判定療效 ✔：最不需要監測。\n- D. 個體間代謝差異大：需要監測。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2727,8 +2727,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：藥物的排泄主要經由腎臟：腎絲球濾過、**腎小管分泌**、再吸收。兩種藥物**競爭腎小管的分泌路徑**時，排泄會減少，血中濃度上升。例如 probenecid 會延長 penicillin 的作用，也會減少 methotrexate 的排出。\n\n**選項分析**\n- A. 正確 ✔\n- B. 競爭血漿蛋白結合：影響的是藥物的**分布**。\n- C. 抑制代謝酵素：影響的是藥物的**代謝**。\n- D. 影響腸道轉運蛋白：影響的是藥物的**吸收**。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2763,8 +2763,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：老舊房屋的油漆常含有**鉛**。兒童誤食剝落的油漆或吸入粉塵，就可能鉛中毒，造成貧血（嗜鹼性斑點）、神經發育障礙和腹痛。檢驗方法是用 EDTA 全血測血鉛。\n\n**選項分析**\n- A. 鉛 ✔\n- B. 銅：與老舊油漆無關。\n- C. 砷：主要來自地下水（例如烏腳病）。\n- D. 鋁：主要見於洗腎病人。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2799,8 +2799,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：次世代定序（NGS）使用的技術包括：焦磷酸定序（454 平台）、**離子半導體定序**（Ion Torrent）、合成定序（Illumina）、**奈米孔定序**（Oxford Nanopore）。**ARMS** 是用專一的引子做等位基因特異性 PCR，只能偵測**已知**的突變，例如 EGFR 突變檢測，不屬於定序技術。\n\n**選項分析**\n- A. 焦磷酸反應定序：屬於 NGS 技術。\n- B. 離子半導體定序：屬於 NGS 技術。\n- C. 奈米孔定序：屬於 NGS 技術。\n- D. ARMS ✔：不屬於 NGS。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2835,8 +2835,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：LDTs 是實驗室自己開發、沒有經過醫療器材查驗登記的檢測。它的結果會**直接影響病人的診斷和治療決策**，所以必須規範方法確效、品質管理和人員資格，確保檢驗的準確性和病人安全。\n\n**選項分析**\n- A. 檢驗設備昂貴：不是規範的主要原因。\n- B. 檢驗原理複雜：不是規範的主要原因。\n- C. 正確 ✔\n- D. 產業商機龐大：不是規範的主要原因。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2871,8 +2871,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**亞硫酸氫鹽處理**會把**未甲基化**的胞嘧啶（C）轉成尿嘧啶（U），PCR 後再變成 T；**甲基化**的胞嘧啶則維持不變。處理後再做定序、甲基化特異性 PCR（MSP）或焦磷酸定序，就能分析 DNA 的**甲基化**狀態，例如 MGMT 啟動子甲基化、印記疾病。\n\n**選項分析**\n- A. 甲基化 ✔\n- B. 磷酸化：是蛋白質的修飾。\n- C. 乙醯化：主要是組織蛋白的修飾。\n- D. 醣化：是蛋白質的修飾。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
