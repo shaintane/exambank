@@ -1,0 +1,2940 @@
+{
+ "schema_version": "exambank-v1",
+ "exam_id": "MT-2026-1-BLOOD",
+ "subject_code": "BLOOD",
+ "subject_name": "臨床血液與血庫學",
+ "year_roc": 115,
+ "year_ad": 2026,
+ "session": 1,
+ "question_count": 80,
+ "active_count": 80,
+ "questions": [
+  {
+   "id": "MT-2026-1-BLOOD-001",
+   "number": 1,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者的erythroblast 會因DNA 合成障礙，導致細胞核與細胞質不同步成熟的貧血症？",
+   "options": {
+    "A": "巨紅芽球性貧血（megaloblastic anemia）",
+    "B": "鐵芽球性貧血（sideroblastic anemia）",
+    "C": "乙型海洋性貧血（β-thalassemia minor）",
+    "D": "G6PD 缺乏之溶血性貧血（G6PD deficient hemolytic anemia）"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-002",
+   "number": 2,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關原紫質（protoporphyrin）參與血色素合成的敘述，下列何者錯誤？",
+   "options": {
+    "A": "原紫質與鐵組裝成heme 是由heme synthase 負責完成",
+    "B": "原紫質合成由glycine 及succinyl CoA 開始",
+    "C": "原紫質合成需Vit. B6參與",
+    "D": "原紫質與鐵組裝成heme 是在ribosome 完成"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-003",
+   "number": 3,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "某貧血病患的MCV 與MCH 結果如下，何者最符合microcytic hypochromic anemia？",
+   "options": {
+    "A": "MCV 70 fL／MCH 21 pg",
+    "B": "MCV 85 fL／MCH 32 pg",
+    "C": "MCV 95 fL／MCH 35 pg",
+    "D": "MCV 105 fL／MCH 37 pg"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-004",
+   "number": 4,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關惡性貧血（pernicious anemia）的敘述，下列何者正確？",
+   "options": {
+    "A": "anti-proton pump H+/K+‐ATPase 自體抗體陽性，則可以作為惡性貧血的專一性診斷",
+    "B": "罹患惡性貧血的比率男多於女",
+    "C": "惡性貧血主因是嚴重缺乏葉酸",
+    "D": "幽門螺旋桿菌（H. pylori）是引起老年人惡性貧血的原因之一"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-005",
+   "number": 5,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列各物質何者會因為缺乏葉酸而增加？",
+   "options": {
+    "A": "s-adenoyl homocysteine",
+    "B": "homocysteine",
+    "C": "methionine",
+    "D": "deoxythymidine monophosphate（dTMP）"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-006",
+   "number": 6,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者與嚴重缺乏維生素B12最無關？",
+   "options": {
+    "A": "全素食者",
+    "B": "肝臟疾病",
+    "C": "部分胃切除",
+    "D": "部分迴腸（ileum）切除"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-007",
+   "number": 7,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關丙酮酸激酶缺乏症（pyruvate kinase deficiency）的敘述，下列何者正確？",
+   "options": {
+    "A": "細胞內2,3-diphosphoglycerate（2,3-DPG）大量減少",
+    "B": "常見於X 染色體隱性遺傳",
+    "C": "與NADPH 供應異常有關",
+    "D": "紅血球ATP 減少"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-008",
+   "number": 8,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "鐮刀型紅血球貧血症（sickle cell anemia），最主要是因血色素β鏈第6 個胺基酸產生下列那種突變？",
+   "options": {
+    "A": "由纈胺酸（valine）變成酪胺酸（tyrosine）",
+    "B": "由酪胺酸（tyrosine）變成天門冬胺酸（aspartic acid）",
+    "C": "由天門冬胺酸（aspartic acid）變成麩胺酸（glutamic acid）",
+    "D": "由麩胺酸（glutamic acid）變成由纈胺酸（valine）"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-009",
+   "number": 9,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關遺傳性球狀紅血球增多症（hereditary spherocytosis），下列敘述何者最不適當？",
+   "options": {
+    "A": "通常是紅血球細胞膜之membrane skeleton 結構蛋白質的異常所造成",
+    "B": "血清中的lactate dehydrogenase 減少",
+    "C": "尿液中的urobilinogen 增加",
+    "D": "血清中的haptoglobin 減少"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-010",
+   "number": 10,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關paroxysmal nocturnal hemoglobinuria（PNH）的敘述，下列何者最不適當？",
+   "options": {
+    "A": "紅血球細胞膜上的membrane inhibitor of reactive lysis（MIRL, CD59）含量增加",
+    "B": "紅血球細胞膜蛋白質glycosylphosphatidylinositol（GPI）anchor 異常",
+    "C": "紅血球細胞膜上的CD55 下降，導致無法抑制補體活化反應",
+    "D": "血清中lactate dehydrogenase 增加"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-011",
+   "number": 11,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關骨髓中myeloid：erythroid 的細胞比例變化，下列何者最有可能是hereditary spherocytosis 病人的骨髓檢查結果？",
+   "options": {
+    "A": "10：1",
+    "B": "6：1",
+    "C": "3：1",
+    "D": "1：2"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-012",
+   "number": 12,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種血色素蛋白表現的切換是發生在出生後3～6 個月？",
+   "options": {
+    "A": "ζ切換成α",
+    "B": "ε切換成γ",
+    "C": "ε切換成β",
+    "D": "γ切換成β"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-013",
+   "number": 13,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種疾病可以用淋巴球端粒長度作為診斷工具？",
+   "options": {
+    "A": "Shwachman-Diamond syndrome",
+    "B": "Chediak-Higashi syndrome",
+    "C": "dyskeratosis congenita",
+    "D": "paroxysmal nocturnal hemoglobinuria"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-014",
+   "number": 14,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關vitamin B12的敘述，下列何者最不適當？",
+   "options": {
+    "A": "intrinsic factor 結合的vitamin B12在ileum 進入肝門靜脈",
+    "B": "在血漿中vitamin B12不會與transcobalamin II 結合",
+    "C": "血漿中與haptocorrin 結合的vitamin B12不會運送到骨髓",
+    "D": "在myeloproliferative neoplasm 的病人血液中有大量的vitamin B12"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-015",
+   "number": 15,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "病人檢體的紅血球計數如圖所示，則下列何者最符合病人的狀況？",
+   "options": {
+    "A": "缺鐵性貧血病人接受口服鐵劑治療",
+    "B": "β-thalassemia trait 病人接受葉酸治療",
+    "C": "α-thalassemia 病人接受葉酸治療",
+    "D": "megaloblastic anemia 病人接受Vit. B12治療"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [
+    {
+     "file": "media/2026-1/Q015-1.png",
+     "role": "stem"
+    }
+   ],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-016",
+   "number": 16,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "周邊血液抹片經Giemsa 染色如下圖，下列何者最可能是箭頭所指的細胞？",
+   "options": {
+    "A": "nucleated RBC",
+    "B": "small lymphocyte",
+    "C": "monocyte",
+    "D": "plasma cell"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [
+    {
+     "file": "media/2026-1/Q016-1.png",
+     "role": "stem"
+    }
+   ],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-017",
+   "number": 17,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "周邊血液抹片經Giemsa 染色後如圖所示，下列何者最適合描述視野下紅血球的特徵？",
+   "options": {
+    "A": "stomatocytosis",
+    "B": "poikilocytosis",
+    "C": "elliptocytosis",
+    "D": "anisocytosis"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [
+    {
+     "file": "media/2026-1/Q017-1.png",
+     "role": "stem"
+    }
+   ],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-018",
+   "number": 18,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者不是血管外溶血的特徵？",
+   "options": {
+    "A": "haptoglobin 上升",
+    "B": "黃疸",
+    "C": "網狀紅血球數上升",
+    "D": "脾腫大"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-019",
+   "number": 19,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者與後天再生不良性貧血最無關？",
+   "options": {
+    "A": "Fanconi anemia",
+    "B": "benzene",
+    "C": "chloramphenicol",
+    "D": "hepatitis virus"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-020",
+   "number": 20,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "圖示為Liu's stain 的周邊血液抹片，箭號所指的是何種細胞？",
+   "options": {
+    "A": "acanthocyte",
+    "B": "sickle cell",
+    "C": "blister cell",
+    "D": "schistocyte（fragmented RBC）"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [
+    {
+     "file": "media/2026-1/Q020-1.png",
+     "role": "stem"
+    }
+   ],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-021",
+   "number": 21,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "73 歲男病人之周邊血液的WBC 數目為15.2×10^3/uL，其白血球的分類結果為promyelocyte (11.1％)，blasts(70.1％)；其骨髓抹片的有核細胞之細胞質可見許多顆粒且成束的Auer rods。細胞免疫分型結果為CD13(+)、CD33(+)、CD3(-)、CD10(-)、CD19(-)，myeloperoxidase(+)，TdT(-)及染色體檢驗結果為t(15;17)(q24;q21)。此病人最可能罹患下列何種疾病？",
+   "options": {
+    "A": "acute lymphoblastic leukemia",
+    "B": "T-acute lymphoblastic leukemia",
+    "C": "acute promyelocytic leukemia",
+    "D": "acute myelomonocytic leukemia"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-022",
+   "number": 22,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者不屬於骨髓增生腫瘤（myeloproliferative neoplasms）？",
+   "options": {
+    "A": "polycythemia vera",
+    "B": "essential thrombocythemia",
+    "C": "primary myelofibrosis",
+    "D": "refractory anemia with ring sideroblast"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-023",
+   "number": 23,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種骨髓增生疾病（myeloproliferative neoplasm）最不會出現JAK2 突變？",
+   "options": {
+    "A": "真性紅血球增多症（polycythemia vera）",
+    "B": "實質性血小板增多症（essential thrombocythemia）",
+    "C": "原發性骨髓纖維化症（primary myelofibrosis）",
+    "D": "慢性骨髓性白血病（chronic myeloid leukemia）"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-024",
+   "number": 24,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關慢性肉芽腫病（chronic granulomatous disease）的敘述，下列何者錯誤？",
+   "options": {
+    "A": "可能是X 染色體或體染色體的基因突變",
+    "B": "無法中止發炎反應導致肉芽腫形成",
+    "C": "nitroblue-tetrazolium（NBT）試驗結果為陰性",
+    "D": "會產生過多的超氧化物（superoxide）"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-025",
+   "number": 25,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關單核球細胞（monocyte）和巨噬細胞（macrophage）的敘述，下列何者最不適當？",
+   "options": {
+    "A": "monocyte 在周邊血循環後進入組織後，成為巨噬細胞",
+    "B": "組織中的macrophage 經常在一星期內即進行細胞凋亡（apoptosis）而更新",
+    "C": "monocyte 比嗜中性球（neutrophil）大",
+    "D": "GM-CSF 和M-CSF 皆可促進monocyte 的生成"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-026",
+   "number": 26,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種細胞在周邊血液異常增多時，最能作為多發性骨髓瘤（multiple myeloma）的診斷？",
+   "options": {
+    "A": "漿細胞",
+    "B": "骨髓母細胞",
+    "C": "淋巴母細胞",
+    "D": "活化單核球"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-027",
+   "number": 27,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關周邊血液淋巴球增多的病患，下列敘述何者最適當？",
+   "options": {
+    "A": "其周邊血液總白血球數目增加",
+    "B": "其周邊血液淋巴球形態shift to the left",
+    "C": "急性感染者，小孩較成人易發生此現象",
+    "D": "病毒感染者，慢性期較急性期易發生此現象"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-028",
+   "number": 28,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關嗜中性球細胞外捕捉（Neutrophil extracellular trap）之活性成分，下列何者最適當？",
+   "options": {
+    "A": "白血球的DNA 及組蛋白",
+    "B": "病原菌的DNA 及內毒素",
+    "C": "白血球的RNA 及顆粒",
+    "D": "含病原菌之內噬體"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-029",
+   "number": 29,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關嗜中性球減少（neutropenia）的定義，下列敘述何者最適當？",
+   "options": {
+    "A": "周邊血液嗜中性球總數下降",
+    "B": "周邊血液嗜中性球比例下降",
+    "C": "骨髓中嗜中性球總數下降",
+    "D": "骨髓中嗜中性球比例下降"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-030",
+   "number": 30,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者是daratumumab 治療多發性骨髓瘤（multiple myeloma）之標的？",
+   "options": {
+    "A": "BCMA",
+    "B": "CD20",
+    "C": "CD138",
+    "D": "CD38"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-031",
+   "number": 31,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "76 歲女性周邊血液檢驗結果：血色素Hb 6 g/dL、血小板30 K/μL、白血球1.4 K/μL，白血球分類為 blast 9％、band 7％、segmented 45％、monocyte 4％、lymphocyte 35％；骨髓抹片紅血球分化異常，骨髓性芽細胞（myeloblast）11％，此病人最可能罹患下列何種疾病？",
+   "options": {
+    "A": "acute myeloblastic leukemia（AML）",
+    "B": "myelodysplastic syndrome（MDS）",
+    "C": "acute lymphoblastic leukemia（ALL）",
+    "D": "aplastic anemia（AA）"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-032",
+   "number": 32,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "BCL::ABL1 fusions 的斷點與protein 大小的組合，下列何者錯誤？",
+   "options": {
+    "A": "e1a2 = p190",
+    "B": "e13a2 = p190",
+    "C": "e14a2 = p210",
+    "D": "e19a2 = p230"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-033",
+   "number": 33,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者不是慢性B 淋巴球白血病（chronic B lymphocytic leukemia）之標靶治療藥物的標的？",
+   "options": {
+    "A": "CD30",
+    "B": "CD20",
+    "C": "Bruton tyrosine kinase（BTK）",
+    "D": "BCL-2"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-034",
+   "number": 34,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關圖中未分化完全之白血球的名稱，下列何者最適當？",
+   "options": {
+    "A": "promyelocyte",
+    "B": "myelocyte",
+    "C": "metamyelocyte",
+    "D": "band neutrophil"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [
+    {
+     "file": "media/2026-1/Q034-1.png",
+     "role": "stem"
+    }
+   ],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-035",
+   "number": 35,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "某白血病病患的骨髓抹片如圖所示，經流式細胞儀分析，其blast 之細胞表面標記的結果為CD33(+)、CD117(+)，則此病人最有可能罹患下列何種疾病？",
+   "options": {
+    "A": "acute lymphoblastic leukemia（ALL）",
+    "B": "chronic lymphocytic leukemia（CLL）",
+    "C": "acute myeloid leukemia（AML）",
+    "D": "chronic myeloid leukemia（CML）"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [
+    {
+     "file": "media/2026-1/Q035-1.png",
+     "role": "stem"
+    },
+    {
+     "file": "media/2026-1/Q035-2.png",
+     "role": "stem"
+    }
+   ],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-036",
+   "number": 36,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列那個細胞標記可作為慢性淋巴性白血病（chronic lymphocytic leukemia, CLL）的預後指標？",
+   "options": {
+    "A": "CD10",
+    "B": "CD19",
+    "C": "CD20",
+    "D": "CD38"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-037",
+   "number": 37,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "根據2022 世界衛生組織（WHO）的標準，下列何者是符合chronic myeloid leukemia（CML）進入加速期（accelerated phase）的最重要的特徵之一？",
+   "options": {
+    "A": "blasts 5～9％in blood or bone marrow",
+    "B": "blood basophilia≧20％",
+    "C": "stable platelet counts 150～200×10\r9/L",
+    "D": "normal spleen size"
+   },
+   "answer": {
+    "accepted": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "all_accepted",
+    "corrected": true,
+    "correction_note": "考選部一律給分"
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-038",
+   "number": 38,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列關於補體系統的敘述，何者最不適當？",
+   "options": {
+    "A": "alternative pathway 是由活化C1-complex 為起始",
+    "B": "補體反應的不同途徑中，皆會產生C3 convertase",
+    "C": "補體活化系統有三種不同路徑：classical pathway、alternative pathway、lectin complement pathway",
+    "D": "classical pathway 中補體系統的活化是因為抗體與抗原結合引發的"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-039",
+   "number": 39,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關急性骨髓性白血病中的FMS-like tyrosine kinase 3-Internal tandem duplication（FLT3-ITD）基因突變之敘述，下列何者錯誤？",
+   "options": {
+    "A": "是in-frame insertion mutation",
+    "B": "造成constitutive tyrosine kinase activation",
+    "C": "發生於約5％的成人急性骨髓性白血病患者",
+    "D": "帶有此突變的患者，已有標靶藥物可選擇"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-040",
+   "number": 40,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "顯微鏡觀察慢性骨髓性白血病（CML）在chronic phase 時的周邊血液抹片，最不可能看到下列何種變化？",
+   "options": {
+    "A": "hyperleukocytosis",
+    "B": "hypersegmented neutrophil",
+    "C": "eosinophilia",
+    "D": "basophilia"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-041",
+   "number": 41,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種檢驗最適合鑑別診斷leukemoid reaction 與chronic myeloid leukemia（CML）？",
+   "options": {
+    "A": "leukocytosis 程度",
+    "B": "shift to the left 程度",
+    "C": "neutrophils with toxic granules",
+    "D": "leukocyte alkaline phosphatase（LAP）score"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-042",
+   "number": 42,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "骨髓增生腫瘤患者之血小板數值＞1,600×10^9/L，下列何者是此病人臨床上出現出血症狀的最可能機制？",
+   "options": {
+    "A": "因造血幹細胞異常而產生功能異常之血小板",
+    "B": "血小板過高造成群聚成團（clumping），導致無法發揮正常功能",
+    "C": "大量血小板結合VWF，造成長鏈VWF 消耗，導致VWF 功能下降",
+    "D": "大量血小板結合內皮細胞，造成血管之完整性受損而出血"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-043",
+   "number": 43,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者不是臨床上影響warfarin 藥效監測結果之因素？",
+   "options": {
+    "A": "進食含大量vitamin K 之食物，如深綠色蔬菜",
+    "B": "監測（採血）時間點與常規服藥時間點之間隔時間差距太短",
+    "C": "維生素K 還原酶（vitamin K epoxide reductase complex, VKORC）之基因多型性",
+    "D": "合併使用會影響CYP2C9 代謝路徑的藥物"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-044",
+   "number": 44,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列抗血小板藥物與其抑制標的之配對何者錯誤？",
+   "options": {
+    "A": "clopidogrel：ADP receptor P2Y12",
+    "B": "abciximab：GPIIb/IIIa",
+    "C": "dipyridamole：ADP receptor P2Y1",
+    "D": "aspirin：cyclooxygenase（COX）"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-045",
+   "number": 45,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關Wiskott-Aldrich syndrome 的敘述，下列何者最適當？",
+   "options": {
+    "A": "是一種性聯遺傳疾病",
+    "B": "血小板數目異常增加",
+    "C": "出現巨大血小板（giant platelet）",
+    "D": "WAS 基因的產物是血小板之穿膜（transmembrane）醣蛋白"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-046",
+   "number": 46,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關Factor VIII 與von Willebrand factor（VWF）的敘述，下列何者最適當？",
+   "options": {
+    "A": "二者都是肝細胞（hepatocyte）製造的血漿蛋白質，VWF 為factor VIII 之攜帶者",
+    "B": "Factor VIII 與VWF 分離後，可做為factor IX cofactor",
+    "C": "a disintegrin and metalloprotease with thrombospondin motif 13（ADAMTS 13）負責切割水解二者之共價鍵結",
+    "D": "Type 2B VWD 之疾病機制是VWF 鍵結factor VIII 能力異常過強"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-047",
+   "number": 47,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "Clauss fibrinogen assay 主要是使用下列何者來檢驗fibrinogen？",
+   "options": {
+    "A": "prothrombinase",
+    "B": "factor IXa",
+    "C": "thrombin",
+    "D": "factor Xa"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-048",
+   "number": 48,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關phospholipid 參與凝血因子形成的複合物，下列何種組合最不適當？",
+   "options": {
+    "A": "factor Xa/factor Va",
+    "B": "factor XIIIa/factor IIa",
+    "C": "protein C/protein S",
+    "D": "factor IXa/factor VIIIa"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-049",
+   "number": 49,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者是protein C 在凝血路徑（coagulation cascade）中最主要的功能？",
+   "options": {
+    "A": "活化factor X",
+    "B": "抑制factor Va 和factor VIIIa",
+    "C": "將fibrinogen 轉化為fibrin",
+    "D": "抑制prothrombin 活化形成prethrombin"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-050",
+   "number": 50,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關血小板活化後促進凝血與止血的敘述，下列何者最不適當？",
+   "options": {
+    "A": "活化血小板可提供凝血作用所需的phospholipids",
+    "B": "產生thromboxane A2來促進血管收縮",
+    "C": "釋出α-granule 內的ADP 來增強血小板的次級凝集反應",
+    "D": "釋出Dense granules 內的serotonin 來促進血管收縮"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-051",
+   "number": 51,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者未參與ADP 刺激血小板活化後，產生thromboxane A2進而引起的凝集反應？",
+   "options": {
+    "A": "phospholipase",
+    "B": "cyclooxygenase",
+    "C": "thromboxane synthase",
+    "D": "ADAMTS 13"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-052",
+   "number": 52,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者最主要存在於血小板的α-granule，而幾乎不存在於血漿之中？",
+   "options": {
+    "A": "PF4",
+    "B": "von Willebrand factor",
+    "C": "fibrinogen",
+    "D": "factor V"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-053",
+   "number": 53,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關一階段凝血檢驗方法（one-stage clotting method）檢驗嚴重型A 型血友病人凝血因子活性的標準作業程序，下列敘述何者最適當？",
+   "options": {
+    "A": "標準參考曲線使用3 點（含）以上濃度執行校正時，病人檢體無須以不同稀釋倍數檢測",
+    "B": "標準參考曲線使用單點濃度執行校正時，病人檢體只須以2 個不同稀釋倍數檢測",
+    "C": "標準參考曲線使用3 點（含）以上濃度執行校正時，病人檢體應至少以2 個不同稀釋倍數檢測",
+    "D": "標準參考曲線使用單點濃度執行校正時，病人檢體無須以不同稀釋倍數檢測"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-054",
+   "number": 54,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種抗體的檢測，需將病人與正常混合血漿（pooled normal plasma）進行1：1 混合後，置於37℃孵育2 小時再檢驗？",
+   "options": {
+    "A": "第八凝血因子抗體（factor VIII inhibitor）",
+    "B": "anti-β2 GP1 antibody",
+    "C": "anticardiolipin antibody",
+    "D": "狼瘡抗凝血素（lupus anticoagulant）"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-055",
+   "number": 55,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者不具有絲胺酸蛋白酶功能區域（serine protease domain）？",
+   "options": {
+    "A": "factor XIII",
+    "B": "protein C",
+    "C": "factor IX",
+    "D": "factor X"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-056",
+   "number": 56,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關血漿中的fibrinopeptide A 及B 的來源，下列敘述何者最適當？",
+   "options": {
+    "A": "由thrombin 作用於fibrinogen 所產生的產物",
+    "B": "由plasmin 作用於fibrin 聚合物所產生的產物",
+    "C": "由factor XIIIa 作用於fibrinogen 所產生的產物",
+    "D": "由trypsin 作用於fibrin 聚合物所產生的產物"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-057",
+   "number": 57,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "70 歲男性病人有右下肢自發性血腫，但未接受抗血栓治療，其PT、APTT、血球計數結果皆正常，接續的檢驗項目，下列何者最不適當？",
+   "options": {
+    "A": "dilute Russell viper venom time（dRVVT）試驗",
+    "B": "factor XIII 檢測",
+    "C": "lauss fibrinogen assay",
+    "D": "血栓彈力圖（thromboelastography）"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-058",
+   "number": 58,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "正常的成熟VWF 聚合體（polymer）不具有下列何種功能區域（domain）？",
+   "options": {
+    "A": "factor IX 結合區塊",
+    "B": "collagen 結合區塊",
+    "C": "GPIIb/IIIa 結合區塊",
+    "D": "GPIb 結合區塊"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-059",
+   "number": 59,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者不是常規APTT 凝血檢驗使用的試劑？",
+   "options": {
+    "A": "氯化鈣（calcium chloride）",
+    "B": "白陶土（kaolin）",
+    "C": "磷脂質（phospholipid）",
+    "D": "肝素（heparin）"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-060",
+   "number": 60,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關von Willebrand factor（VWF）的敘述，下列何者最適當？",
+   "options": {
+    "A": "僅特異性表現於巨核球（megakaryocytes）",
+    "B": "其主要功能包括：調控血小板非特異性附著於血管壁的能力，並與factor VIII 及factor V 結合，以穩定其結構",
+    "C": "可結合至血小板表面醣蛋白GPIIb/IIIa 及GPIb/IX/V",
+    "D": "多以單體（monomer）形式存在，以增加其與血小板的附著面積"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-061",
+   "number": 61,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "凝血檢測如圖示，A 區塊是僅為APTT 檢測之凝血因子，B 區塊是僅為PT 檢測之凝血因子，而C 區塊是同時被PT 與APTT 檢測的凝血因子。第五凝血因子與第八凝血因子分別在何區塊？",
+   "options": {
+    "A": "，A",
+    "B": "，A",
+    "C": "，B",
+    "D": "均在A 區塊"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [
+    {
+     "file": "media/2026-1/Q061-1.png",
+     "role": "stem"
+    }
+   ],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-062",
+   "number": 62,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種治療可避免或降低Rh 陰性孕婦懷Rh 陽性胎兒而產生anti-D？",
+   "options": {
+    "A": "RhIg prophylaxis 的使用（Rhogam 注射）",
+    "B": "使用抗凝血劑",
+    "C": "使用免疫抑制劑",
+    "D": "血漿置換"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-063",
+   "number": 63,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關ABH 抗原與抗體的敘述，下列何者錯誤？",
+   "options": {
+    "A": "ABO 血型系統具遺傳性",
+    "B": "ABO 血型抗原屬於穿膜蛋白（transmembrane protein）",
+    "C": "ABO 血型系統之亞血型成因源自基因變異",
+    "D": "其相對應抗體為規則抗體"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-064",
+   "number": 64,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "抗體篩檢結果如下表，則下列何種檢驗可確認其抗體種類？",
+   "options": {
+    "A": "nti-C3d 單株抗人類球蛋白試驗（monoclonal anti-human globulin test）",
+    "B": "抗體鑑定試驗（antibody identification test）",
+    "C": "交叉試驗（crossmatch）",
+    "D": "紅血球凝集抑制試驗（hemagglutination-inhibition test）"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [
+    {
+     "file": "media/2026-1/Q064-1.png",
+     "role": "stem"
+    }
+   ],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-065",
+   "number": 65,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關界達電位（zeta potential）的敘述，下列何者錯誤？",
+   "options": {
+    "A": "紅血球表面帶有相當多的唾酸（sialic acid）",
+    "B": "紅血球表面負電荷過多，會吸附溶液中的陽離子圍繞著紅血球",
+    "C": "有部分陽離子會隨著紅血球移動",
+    "D": "是紅血球內部所測得的靜電壓"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-066",
+   "number": 66,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關米田堡血型（Miltenberger, Mi）系統的敘述，下列何者最不適當？",
+   "options": {
+    "A": "發生在白種人的頻率極高",
+    "B": "經由不等交換（unequal crossing-over）或基因轉換（gene conversion）機轉所產生的雜合蛋白鏈",
+    "C": "國人最常見的是GP.Mur（Mi. III）抗原所產生的抗體",
+    "D": "與MNSs 血型相關"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-067",
+   "number": 67,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關白血球之輸血反應作用機轉，下列敘述何者錯誤？",
+   "options": {
+    "A": "受血者之白血球抗體對抗輸入之白血球，可導致非溶血性發熱式輸血反應（febrile nonhemolytictransfusion reaction）",
+    "B": "HLA 抗體異體免疫是受血者抗原呈現細胞（antigen presenting cell）造成HLA 致敏化的關鍵（HLAalloimmunization）",
+    "C": "輸入之淋巴球對抗受血者之反應，可導致輸血相關移植物抗宿主反應（transfusion associated graft vs.host reaction）",
+    "D": "輸入之顆粒球抗體與顆粒球結合，可導致輸血相關急性肺損傷（transfusion related acute lunginjury）"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-068",
+   "number": 68,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關血品中所含白血球數目與發生HLA 異體免疫比例之敘述，下列何者最不適當？",
+   "options": {
+    "A": "殘餘白血球數為105，發生HLA 異體免疫之比例甚少",
+    "B": "殘餘白血球數為105～107，發生HLA 異體免疫之比例約為15％",
+    "C": "殘餘白血球數為＞107，發生HLA 異體免疫之比例約為50％",
+    "D": "殘餘白血球數與發生HLA 異體免疫之比例並無相關性"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-069",
+   "number": 69,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關抗球蛋白試驗的敘述，下列何者最不適當？",
+   "options": {
+    "A": "血清與血球的比例維持40：1 較為理想",
+    "B": "白蛋白介質可以透過增加介電常數，使血球距離縮短，容易發生凝集",
+    "C": "LISS 介質主要可以促進抗體吸附至血球，減少孵育時間，提高偵測敏感度",
+    "D": "polyethylene glycol（PEG）可以縮短紅血球間的距離，幫助凝集反應"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-070",
+   "number": 70,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關直接抗球蛋白試驗，下列何者最不可能出現陽性結果？",
+   "options": {
+    "A": "G6PD deficiency with oxidant stress",
+    "B": "autoimmune hemolytic anemia",
+    "C": "hemolytic disease of the newborn",
+    "D": "Quinidine-induced hemolytic anemia"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-071",
+   "number": 71,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "捐血疾病篩檢作業，下列何者錯誤？",
+   "options": {
+    "A": "梅毒及螺旋體感染風險，以問卷或口頭詢問方式進行篩檢，未做檢驗",
+    "B": "B 型肝炎病毒感染風險，以血清學方式及核酸檢驗進行篩檢",
+    "C": "瘧疾原蟲感染風險，以問卷或口頭詢問方式進行篩檢，未做檢驗",
+    "D": "HTLV 病毒感染風險，以血清學方式篩檢，未做核酸檢驗"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-072",
+   "number": 72,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關捐血規定與血品製備，下列何者錯誤？",
+   "options": {
+    "A": "捐全血500 c.c.者，需間隔3 個月始可再捐血",
+    "B": "男性與女性，捐血篩檢用之硫酸銅溶液比重不同",
+    "C": "新鮮冷凍血漿保存於-20℃以下，其保存期限為2 年",
+    "D": "冷凍沉澱品保存於-20℃以下，輸用前需在30～37℃解凍"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-073",
+   "number": 73,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關輸血反應之敘述，下列何者錯誤？",
+   "options": {
+    "A": "血漿含量較多的血品，發生輸血相關急性肺損傷之風險較高",
+    "B": "輸血相關急性肺損傷病人，可能會短暫性白血球數目下降",
+    "C": "紅血球血品之細菌污染的風險較血小板血品大",
+    "D": "愛滋病病患可以輸注未經輻射照射之血品"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-074",
+   "number": 74,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "一袋紅血球濃厚液最長必須要在多少時間內輸注完畢？",
+   "options": {
+    "A": "30 分鐘",
+    "B": "1 小時",
+    "C": "4 小時",
+    "D": "8 小時"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-075",
+   "number": 75,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者為國人ABO 血型系統最常見的亞型？",
+   "options": {
+    "A": "A1",
+    "B": "A2",
+    "C": "B3",
+    "D": "Bm"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-076",
+   "number": 76,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "在臺灣使用的手工凝聚胺試驗（modified manual polybrene test），下列敘述何者錯誤？",
+   "options": {
+    "A": "紅血球試劑和病患血清置於低離子介質中混合，可加速抗體吸附紅血球",
+    "B": "加入凝聚胺之目的是使紅血球產生凝聚",
+    "C": "加入檸檬酸鈉之目的是驅散紅血球的非特異性凝聚",
+    "D": "可檢測出anti-K 抗體"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-077",
+   "number": 77,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關血袋抗凝保存液之敘述，下列何者錯誤？",
+   "options": {
+    "A": "對各類型血球之功能的保存效果一致",
+    "B": "都是以保存全血為目的所設計",
+    "C": "分離後紅血球濃厚液分配到的抗凝保存液較少",
+    "D": "成分含有dextrose"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-078",
+   "number": 78,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "以電阻阻抗原理做血球計數之優缺點，下列敘述何者錯誤？",
+   "options": {
+    "A": "不適用於常規血液細胞的計數和大小測量",
+    "B": "高再現性",
+    "C": "低敏感性",
+    "D": "氣泡或血脂可能干擾結果"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-079",
+   "number": 79,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列那些細胞標記陽性時可以反映急性淋巴性白血病的淋巴前驅細胞（lymphoblast）之不成熟度（immaturity）？①CD24 ②CD34 ③terminal deoxynucleotidyl transferase（TdT） ④CD123 ⑤CD117",
+   "options": {
+    "A": "②③",
+    "B": "④⑤",
+    "C": "①⑤",
+    "D": "②④"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2026-1-BLOOD-080",
+   "number": 80,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關流式細胞儀分析周邊血液正常血球之敘述，下列何者正確？",
+   "options": {
+    "A": "forward scatter 訊號平均強度：淋巴球大於嗜中性球",
+    "B": "side scatter 訊號平均強度：單核球大於淋巴球",
+    "C": "CD45 螢光訊號平均強度：嗜中性球大於淋巴球",
+    "D": "CD45 螢光訊號平均強度：紅血球大於淋巴球"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  }
+ ]
+}

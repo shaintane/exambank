@@ -1,0 +1,2899 @@
+{
+ "schema_version": "exambank-v1",
+ "exam_id": "MT-2025-1-MICRO",
+ "subject_code": "MICRO",
+ "subject_name": "臨床微生物學",
+ "year_roc": 114,
+ "year_ad": 2025,
+ "session": 1,
+ "question_count": 80,
+ "active_count": 80,
+ "questions": [
+  {
+   "id": "MT-2025-1-MICRO-001",
+   "number": 1,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "Ashdown's 瓊脂培養基常用於培養下列何種細菌？",
+   "options": {
+    "A": "Burkholderia cepacia",
+    "B": "Alcaligenes faecalis",
+    "C": "Stenotrophomonas maltophilia",
+    "D": "Shewanella putrefaciens"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-002",
+   "number": 2,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "India ink 鏡檢主要用於檢測下列何種檢體與致病菌？",
+   "options": {
+    "A": "血液中的Candida tropicalis",
+    "B": "腦脊髓液中的Neisseria meningitidis",
+    "C": "胸水中的Candida albicans",
+    "D": "腦脊髓液中的Cryptococcus neoformans"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-003",
+   "number": 3,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列有關抗酸性染色法的敘述，何者最不適當？",
+   "options": {
+    "A": "主要染劑是carbolfuchsin",
+    "B": "Kinyoun 染色法需要加熱",
+    "C": "脫色劑為3％酸性酒精",
+    "D": "複染劑為methylene blue"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-004",
+   "number": 4,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "染細菌內孢子（endospore）的染劑最常包括下列何者？",
+   "options": {
+    "A": "malachite green, safranin",
+    "B": "methylene blue, safranin",
+    "C": "malachite green, methylene blue",
+    "D": "acridine orange, methylene blue"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-005",
+   "number": 5,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "革蘭氏染劑中對陽性菌細胞壁染色的主要成分為？",
+   "options": {
+    "A": "safranin O",
+    "B": "crystal violet-iodine complex",
+    "C": "methylene blue",
+    "D": "india ink"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-006",
+   "number": 6,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關馬康基氏培養基（MacConkey agar）的敘述，下列何者最不適當？",
+   "options": {
+    "A": "含有膽鹽（bile salts）以及結晶紫（crystal violet），可以抑制大部分革蘭氏陽性菌的生長",
+    "B": "乳糖發酵菌可以在馬康基氏培養基上呈現粉紅色或紅色菌落",
+    "C": "可以用來做為腸內桿菌的初步鑑別",
+    "D": "培養基含有酚紅（phenol red）作為酸鹼指示劑"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-007",
+   "number": 7,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種試劑主要適用於觀察皮屑、指甲或毛髮中是否有黴菌菌絲體？",
+   "options": {
+    "A": "10％ H2O2",
+    "B": "10％ carbolfuchsin",
+    "C": "10％ KOH",
+    "D": "10％ methylene blue"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-008",
+   "number": 8,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列那些細菌必須在生物安全第三等級實驗室操作？①Mycoplasma pneumoniae ②Orientia tsutsugamushi③Francisella tularensis ④Burkholderia pseudomallei ⑤Streptococcus pneumoniae ⑥Vibrio cholerae ⑦Brucella spp.",
+   "options": {
+    "A": "①②③⑤",
+    "B": "③④⑤⑦",
+    "C": "①④⑥⑦",
+    "D": "②③④⑦"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-009",
+   "number": 9,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "Bacillus cereus 的cereulide 毒素最常引起下列那一型症狀？",
+   "options": {
+    "A": "腹瀉型（diarrheal symptom）",
+    "B": "嘔吐型（vomiting symptom）",
+    "C": "出血型（hemorrhagic symptom）",
+    "D": "神經型（neurotic symptom）"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-010",
+   "number": 10,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者最不適用於Corynebacterium diphtheriae 之培養？",
+   "options": {
+    "A": "cysteine-tellurite-blood agar",
+    "B": "modified Tinsdale agar",
+    "C": "Loeffler's medium",
+    "D": "xylose-lysine-deoxycholate agar"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-011",
+   "number": 11,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "某臨床革蘭氏陽性球菌，其生化檢測為catalase (－)、optochin disk（R）、bile esculin (＋)、PYR(－)，其最有可能為下列何菌？",
+   "options": {
+    "A": "Staphylococcus haemolyticus",
+    "B": "Streptococcus pneumoniae",
+    "C": "Enterococcus faecium",
+    "D": "Streptococcus bovis"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-012",
+   "number": 12,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關Mycobacterium leprae 的敘述，下列何者最不適當？",
+   "options": {
+    "A": "引起漢生病（Hansen's disease）",
+    "B": "會損害周圍神經",
+    "C": "屬於快速生長mycobacteria",
+    "D": "屬於抗酸桿菌"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-013",
+   "number": 13,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關金黃色葡萄球菌（Staphylococcus aureus）的致病因子敘述，下列何者最不適當？",
+   "options": {
+    "A": "蛋白質A（protein A）會與免疫球蛋白IgG 的Fc 區域結合以逃避宿主的免疫系統攻擊",
+    "B": "凝固酶（coagulase）會使宿主血液中的fibrin 產生凝集並附著於菌體表面而逃避吞噬細胞的作用",
+    "C": "毒性休克毒素（toxic shock syndrome toxin-1, TSST-1）會切割上皮組織的黏多醣而產生水泡",
+    "D": "腸毒素（enterotoxin）屬於超級抗原（superantigen）會引起嘔吐及腹瀉"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-014",
+   "number": 14,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種毒素主要作用為抑制蛋白質轉譯，引起細胞死亡？",
+   "options": {
+    "A": "霍亂毒素",
+    "B": "白喉毒素",
+    "C": "破傷風毒素",
+    "D": "百日咳毒素"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-015",
+   "number": 15,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種培養基不適用於培養結核分枝桿菌？",
+   "options": {
+    "A": "Middlebrook 7H11 media",
+    "B": "Löwenstein-Jensen media",
+    "C": "Luria-Bertani media",
+    "D": "Petragnani media"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-016",
+   "number": 16,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關Enterococcus spp.的敘述，下列何者最不適當？",
+   "options": {
+    "A": "Lancefield 血清學分類皆為group D",
+    "B": "可在45℃生存",
+    "C": "主要造成腸胃道及泌尿道感染，不會入侵血液",
+    "D": "對萬古黴素的抗藥性基因可位於質體或染色體DNA 上"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-017",
+   "number": 17,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "檢測結核菌感染所用interferon gamma release assay，主要是檢測下列何種物質？",
+   "options": {
+    "A": "結核菌外膜蛋白抗原",
+    "B": "抗結核菌抗體",
+    "C": "T 細胞激素",
+    "D": "補體"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-018",
+   "number": 18,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "進行抗vancomycin 腸球菌篩選試驗，通常會在brain-heart infusion medium 中添加下列何種濃度之vancomycin？",
+   "options": {
+    "A": "2 μg/mL",
+    "B": "6 μg/mL",
+    "C": "16 μg/mL",
+    "D": "32 μg/mL"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-019",
+   "number": 19,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關細菌與疾病之配對，下列何者最不常見？",
+   "options": {
+    "A": "Staphylococcus aureus／pharyngitis",
+    "B": "Staphylococcus saprophyticus／urinary tract infection",
+    "C": "Streptococcus pyogenes／scarlet fever",
+    "D": "Streptococcus pneumoniae／meningitis"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-020",
+   "number": 20,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "為快速診斷Streptococcus pneumoniae 引起之肺炎，可藉由下列何種抗原之immunochromatographic assay來偵測？",
+   "options": {
+    "A": "尿液的autolysin",
+    "B": "尿液的soluble capsular antigen",
+    "C": "血液的pneumolysin",
+    "D": "血液的pneumococcal surface protein"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-021",
+   "number": 21,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列那一項檢測最有可能用來區別Brucella spp.與Acinetobacter spp.？",
+   "options": {
+    "A": "motility",
+    "B": "urea hydrolysis",
+    "C": "nitrate reduction",
+    "D": "生長在綿羊血培養基（SBA）"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-022",
+   "number": 22,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關cefsulodin-irgasan-novobiocin agar 的敘述，下列何者最不適當？",
+   "options": {
+    "A": "為一種Yersinia enterocolitica 的選擇性培養基",
+    "B": "phenol red 為酸鹼指示劑",
+    "C": "內含mannitol",
+    "D": "cefsulodin、irgasan、novobiocin、bile salts 與crystal violet 為抑菌劑"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-023",
+   "number": 23,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "Cysteine trypticase agar（CTA）試驗，最常用於鑑定下列何種細菌？",
+   "options": {
+    "A": "Staphylococcus aureus",
+    "B": "Neisseria meningitidis",
+    "C": "Salmonella Typhi",
+    "D": "Streptococcus agalactiae"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-024",
+   "number": 24,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "痰液檢體要培養Legionella spp.的前處理，以下列那一種溶液效果最好？",
+   "options": {
+    "A": "KCl-HCl（pH 7.0）",
+    "B": "KCl-HCl（pH 2.2）",
+    "C": "PBS",
+    "D": "BHI broth"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-025",
+   "number": 25,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關Plesiomonas shigelloides 的特性，下列何者最不適當？",
+   "options": {
+    "A": "在BAP 上通常不溶血",
+    "B": "通常不具運動性",
+    "C": "通常發酵glucose 產酸不產氣",
+    "D": "通常oxidase (＋)"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-026",
+   "number": 26,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種細菌最常產生藍綠色色素？",
+   "options": {
+    "A": "Stenotrophomonas maltophilia",
+    "B": "Escherichia coli",
+    "C": "Pseudomonas aeruginosa",
+    "D": "Acinetobacter baumannii"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-027",
+   "number": 27,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "可發酵葡萄糖、蔗糖與乳糖的腸內菌，在TSIA 試驗中主要呈現何種反應？",
+   "options": {
+    "A": "A/A",
+    "B": "A/K",
+    "C": "K/K",
+    "D": "K/A"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-028",
+   "number": 28,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "Voges-Proskauer test 可以偵測細菌產生acetoin 的能力，下列何者大多為VP 檢測陽性？",
+   "options": {
+    "A": "Citrobacter spp.",
+    "B": "Shigella spp.",
+    "C": "Enterobacter spp.",
+    "D": "Salmonella spp."
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-029",
+   "number": 29,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關沙門氏桿菌（Salmonella spp.）的敘述，下列何者正確？",
+   "options": {
+    "A": "都無法在胞吞囊泡（endocytic vacuole）中複製繁殖",
+    "B": "可以在無症狀帶原者的膽囊中繁殖",
+    "C": "傷寒沙門氏菌（Salmonella Typhi）可以在人類以外其他動物宿主中被發現",
+    "D": "沙門氏桿菌是腸道微生物相的一員，能造成宿主的伺機性感染"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-030",
+   "number": 30,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關沙雷氏菌（Serratia spp.）的敘述，下列何者最不適當？",
+   "options": {
+    "A": "Serratia spp.大多具有三種水解酵素，lipase、gelatinase 以及DNase",
+    "B": "臨床檢體所分離的Serratia marcescens 菌株都會產生紅色色素prodigiosin",
+    "C": "Serratia marcescens 可以造成伺機性感染，包含泌尿道感染、呼吸道感染以及菌血症",
+    "D": "Serratia spp.對ampicillin 以及第一代頭孢菌素（cephalosporin）大多具有抗藥性"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-031",
+   "number": 31,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "淋病雙球菌（Neisseria gonorrhoeae）中，何種結構可以破壞宿主身體組織、激發發炎反應、並具有內毒素活性（endotoxin activity）？",
+   "options": {
+    "A": "纖毛（pili）",
+    "B": "莢膜（capsule）",
+    "C": "Porin 蛋白（porin protein）",
+    "D": "脂寡糖（lipooligosaccharide, LOS）"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-032",
+   "number": 32,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關Alcaligenes faecalis 之敘述，下列何者最不適當？",
+   "options": {
+    "A": "oxidase (＋)",
+    "B": "catalase (＋)",
+    "C": "glucose asaccharolytic",
+    "D": "無法生長於MacConkey agar"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-033",
+   "number": 33,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "Pseudomonas aeruginosa 黏液及生物膜形成，與下列何者最為相關？",
+   "options": {
+    "A": "脂多醣（lipopolysaccharide）",
+    "B": "外毒素A（exotoxin A）",
+    "C": "M 蛋白（M protein）",
+    "D": "藻酸鹽（alginate）"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-034",
+   "number": 34,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "在Burkholderia spp.中，下列何者氧化酶反應通常為陰性？",
+   "options": {
+    "A": "B. pseudomallei",
+    "B": "B. mallei",
+    "C": "B. cepacia complex",
+    "D": "B. gladioli"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-035",
+   "number": 35,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關Haemophilus influenzae 的敘述，下列何者最不適當？",
+   "options": {
+    "A": "具有莢膜",
+    "B": "生長需X factor",
+    "C": "生長需V factor",
+    "D": "革蘭氏染色呈現似魚群現象"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-036",
+   "number": 36,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種細菌通常具有與Mycoplasma species 相似的煎蛋型（fried egg）菌落狀？",
+   "options": {
+    "A": "Pasteurella multocida",
+    "B": "Francisella tularensis",
+    "C": "Streptobacillus moniliformis",
+    "D": "Brucella melitensis"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-037",
+   "number": 37,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者是腸桿菌科（Enterobacteriaceae）大多數細菌共有的特性？①能夠發酵乳糖 ②具運動性 ③缺乏cytochrome C oxidase",
+   "options": {
+    "A": "①②③",
+    "B": "僅①②",
+    "C": "僅②③",
+    "D": "僅③"
+   },
+   "answer": {
+    "accepted": [
+     "C",
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "multiple_accepted",
+    "corrected": true,
+    "correction_note": "C、D 均給分（原資料註記「考選部一律給分」，依答案列表判斷為分項給分；待核對考選部更正公告）"
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-038",
+   "number": 38,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "腦膜炎雙球菌（Neisseria meningitidis）的血清群（serogroups）分群，是依據下列何者結構成分？",
+   "options": {
+    "A": "脂寡糖（lipooligosaccharide, LOS）",
+    "B": "莢膜（capsule）",
+    "C": "Porin 蛋白（porin protein）",
+    "D": "胜肽聚醣（peptidoglycan）"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-039",
+   "number": 39,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "Enterotoxigenic E. coli（ETEC）與下列何者症狀最相關？",
+   "options": {
+    "A": "hemolytic-uremic syndrome（HUS）",
+    "B": "severe infantile diarrhea",
+    "C": "Vibrio cholerae-like “Traveler's diarrhea”",
+    "D": "Shigella-like dysentery syndrome"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-040",
+   "number": 40,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關Hugh-Leifson O/F 試驗的敘述，下列何者錯誤？",
+   "options": {
+    "A": "peptone 和carbohydrate 的比例是5：1",
+    "B": "pH 指示劑是bromothymol blue",
+    "C": "若細菌能代謝medium 中的醣類，則medium 會從綠色轉黃色",
+    "D": "比TSI agar 含有較低濃度的peptone"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-041",
+   "number": 41,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種細菌可在細胞質複製並造成細胞破裂，但無法生長於MacConkey agar？",
+   "options": {
+    "A": "Klebsiella pneumoniae",
+    "B": "Enterococcus faecalis",
+    "C": "Rickettsia typhi",
+    "D": "Shewanella algae"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-042",
+   "number": 42,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列那一種Chlamydia trachomatis 血清型，最可能因垂直感染導致新生兒肺炎？",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "D",
+    "D": "L"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-043",
+   "number": 43,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關恙蟲病（scrub typhus）病原菌的敘述，下列何者最不適當？",
+   "options": {
+    "A": "以節肢動物為媒介",
+    "B": "屬於革蘭氏陰性菌",
+    "C": "缺乏脂多醣（lipopolysaccharide）",
+    "D": "在XLD agar 上呈現黃色菌落"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-044",
+   "number": 44,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種生化特性最適合用於區別Clostridium perfringens 與Bacillus anthracis？",
+   "options": {
+    "A": "產生孢子",
+    "B": "產生lecithinase 酵素",
+    "C": "產生catalase 酵素",
+    "D": "革蘭氏染色結果"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-045",
+   "number": 45,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "大部分出現硬性下疳（hard chancre）的患者，下列那種試驗會出現陽性反應？",
+   "options": {
+    "A": "tetrazolium test",
+    "B": "Treponema pallidum particle agglutination test（TPPA）",
+    "C": "manganous-chloride-urea test",
+    "D": "Weil-Felix reaction"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-046",
+   "number": 46,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種細菌屬於厭氧性革蘭氏陰性球菌？",
+   "options": {
+    "A": "Fusobacterium nucleatum",
+    "B": "Cutibacterium acnes",
+    "C": "Acidaminococcus",
+    "D": "Peptostreptococcus anaerobius"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-047",
+   "number": 47,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關黴漿菌之敘述，下列何者最不適當？",
+   "options": {
+    "A": "缺乏細胞壁",
+    "B": "可生長於PPLO 培養基",
+    "C": "脂醇（sterol）不利於生長",
+    "D": "M. hominis 菌落可呈現似荷包蛋狀"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-048",
+   "number": 48,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種試驗最適合區分Bacteroides ovatus 和Bacteroides uniformis？",
+   "options": {
+    "A": "indole 產生",
+    "B": "trehalose 利用",
+    "C": "20％ bile salts 耐性",
+    "D": "H2S 產生"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-049",
+   "number": 49,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關AmpC β-lactamase 的敘述，下列何者最適當？",
+   "options": {
+    "A": "具有水解carbapenems 的功能",
+    "B": "主要藉由質體傳播",
+    "C": "作用需要金屬離子（metallo-β-lactamase）",
+    "D": "活性可被β-lactamase inhibitors 所抑制"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-050",
+   "number": 50,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者不是導尿管相關的泌尿道感染（catheter-associated urinary tract infections）主要的感染源？",
+   "options": {
+    "A": "Staphylococcus epidermidis",
+    "B": "Escherichia coli",
+    "C": "Candida albicans",
+    "D": "Corynebacterium urealyticum"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-051",
+   "number": 51,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列敘述何者不是著色芽生菌病（chromoblastomycosis）的特徵？",
+   "options": {
+    "A": "感染源主要為暗色真菌，菌絲中具有黑色素",
+    "B": "在組織切片中可觀察到褐色銅板狀的硬化體（sclerotic bodies）",
+    "C": "病灶滲出的膿可觀察到硫磺顆粒（sulfur granules）為重要特徵",
+    "D": "經由傷口侵入皮膚或皮下組織造成的慢性感染症，多數病灶出現於足部及下肢"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-052",
+   "number": 52,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者不屬於第三級危險群微生物（risk group 3, RG3）？",
+   "options": {
+    "A": "Brucella abortus",
+    "B": "Vibrio cholerae",
+    "C": "Coxiella burnetii",
+    "D": "Francisella tularensis"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-053",
+   "number": 53,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種抗真菌藥之作用機制是影響ergosterol 之合成？",
+   "options": {
+    "A": "posaconazole",
+    "B": "anidulafungin",
+    "C": "amphotericin B",
+    "D": "griseofulvin"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-054",
+   "number": 54,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種抗真菌藥物的抗菌機制，主要是透過干擾pyrimidine 的代謝？",
+   "options": {
+    "A": "flucytosine",
+    "B": "caspofungin",
+    "C": "fluconazole",
+    "D": "penicillin"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-055",
+   "number": 55,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關gentamicin 及tetracycline 的敘述，下列何者適當？①皆為殺菌型抗生素 ②皆作用於30S 核糖體 ③皆不建議使用於厭氧菌感染的治療",
+   "options": {
+    "A": "①②",
+    "B": "①③",
+    "C": "②③",
+    "D": "僅②"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-056",
+   "number": 56,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種抗生素的抗菌機制主要為抑制細菌細胞壁合成？",
+   "options": {
+    "A": "ampicillin",
+    "B": "gentamicin",
+    "C": "ciprofloxacin",
+    "D": "tetracycline"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-057",
+   "number": 57,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種抗微生物製劑最不適合用於治療厭氧菌之感染？",
+   "options": {
+    "A": "β-lactam",
+    "B": "aminoglycoside",
+    "C": "fluoroquinolone",
+    "D": "metronidazole"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-058",
+   "number": 58,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關厭氧菌藥敏試驗的敘述，下列何者最不適當？",
+   "options": {
+    "A": "agar dilution method 通常以brucella laked sheep blood agar 進行測試",
+    "B": "broth microdilution 通常以brucella broth 添加lysed horse blood 進行測試",
+    "C": "broth microdilution 最終接種菌量為105 CFU/mL",
+    "D": "通常於厭氧環境培養48 小時後判讀"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-059",
+   "number": 59,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "抗生素感受性試驗所使用的抗生素紙錠最好的保存溫度為何？",
+   "options": {
+    "A": "常溫",
+    "B": "4°C",
+    "C": "0°C",
+    "D": "-20°C"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-060",
+   "number": 60,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種方法最不適合用於量測最小抑菌濃度（minimal inhibitory concentration）？",
+   "options": {
+    "A": "紙錠擴散法（disk diffusion method）",
+    "B": "瓊脂稀釋法（agar dilution method）",
+    "C": "肉湯稀釋法（broth dilution method）",
+    "D": "E-test 擴散法"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-061",
+   "number": 61,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "患者因生殖泌尿道感染就醫，採分泌物製作抹片，以Giemsa 染色，發現有inclusion body，應以下列何種檢測確認病原菌？",
+   "options": {
+    "A": "以modified Thayer-Martin 培養Neisseria gonorrhoeae",
+    "B": "以cycloheximide 處理McCoy 細胞，進行培養Chlamydia trachomatis",
+    "C": "以H-agar plate 培養Mycoplasma hominis",
+    "D": "以Müeller-Hinton-based chocolate agar，再加X factor 及vancomycin 培養Hameophilus ducreyi"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-062",
+   "number": 62,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "呼吸道感染之採檢注意事項，下列何者最不適當？",
+   "options": {
+    "A": "下呼吸道感染之採檢主要以痰液為主",
+    "B": "痰液檢體的品管，主要是評估抹片中口腔黏膜細胞的數量",
+    "C": "上呼吸道採檢之拭子棉頭主要成分為無菌之天然棉花",
+    "D": "呼吸道採集之檢體，可暫存於低溫保存"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-063",
+   "number": 63,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "一位50 歲男性因腹膜炎引發菌血症，血液培養為革蘭氏陰性厭氧桿菌，經KVLB agar 及BBE agar 分盤培養發現，此菌均可生長且在BBE agar 上呈現黑色，最可能為下列何種病原菌？",
+   "options": {
+    "A": "acteroides fragilis group",
+    "B": "Porphyromonas spp.",
+    "C": "Prevotella spp.",
+    "D": "Fusobacterium spp."
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-064",
+   "number": 64,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "一人工心臟瓣膜患者的兩套血液培養結果皆為coagulase-negative staphylococci，最可能的報告為下列何者？",
+   "options": {
+    "A": "coagulase-negative staphylococci",
+    "B": "血液檢體污染",
+    "C": "應再送第三套血液培養",
+    "D": "實驗操作污染"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-065",
+   "number": 65,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列那一種雙形性真菌，在25℃培養會形成關節孢子如圖（一），在體內會形成球形體如圖（二）？",
+   "options": {
+    "A": "lastomyces dermatitidis",
+    "B": "occidioides immitis",
+    "C": "Histoplasma capsulatum",
+    "D": "Paracoccidioides brasiliensis"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [
+    {
+     "file": "media/2025-1/Q065-1.png",
+     "role": "stem"
+    }
+   ],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-066",
+   "number": 66,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "皮癬菌中，主要具多刺、厚外壁紡錘形大分生孢子（macroconidia），及少數棒狀小分生孢子（microconidia），最可能為下列何菌？",
+   "options": {
+    "A": "Trichophyton rubrum",
+    "B": "Epidermophyton floccosum",
+    "C": "Microsporum canis",
+    "D": "Trichophyton mentagrophytes"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-067",
+   "number": 67,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列真菌何者通常於Christensen's urea agar 上會呈現陽性尿素酶（urease）反應？",
+   "options": {
+    "A": "Trichophyton rubrum",
+    "B": "Epidermophyton floccosum",
+    "C": "Trichophyton mentagrophytes",
+    "D": "Microsporum audouinii"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-068",
+   "number": 68,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者不是yeast 的特徵？",
+   "options": {
+    "A": "單個營養型細胞（single vegetative cells）",
+    "B": "一般呈現奶油狀類細菌菌落",
+    "C": "具aerial hyphae 結構",
+    "D": "經budding 或fission 繁殖"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-069",
+   "number": 69,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "伺機性真菌Zygomycetes 科在顯微鏡下觀察可見到不分節菌絲（nonseptate hyphae）的孢子囊柄（sporangiophore），其下有假根長出，上有孢子囊（sporangium），則此菌屬最可能為下列何者？",
+   "options": {
+    "A": "Aspergillus",
+    "B": "Fusarium",
+    "C": "Mucor",
+    "D": "Rhizopus"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-070",
+   "number": 70,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "騎師癬（Jock itch）是指下列何種黴菌病（mycoses）？",
+   "options": {
+    "A": "tinea barbae",
+    "B": "tinea cruris",
+    "C": "tinea capitis",
+    "D": "tinea corporis"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-071",
+   "number": 71,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者不具有抗酸性染色（acid-fast stain）的特性？",
+   "options": {
+    "A": "Mycobacterium tuberculosis",
+    "B": "Nocardia asteroides",
+    "C": "Pneumocystis jirovecii",
+    "D": "Listeria monocytogenes"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-072",
+   "number": 72,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "黴菌培養若無生長，至少要培養多久，才可發最後報告？",
+   "options": {
+    "A": "1 週",
+    "B": "2 週",
+    "C": "4 週",
+    "D": "8 週"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-073",
+   "number": 73,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列那一項是Salmonella spp.和Clostridium perfringens 的共通點？",
+   "options": {
+    "A": "都在MacConkey agar 上呈現無色菌落",
+    "B": "都具有catalase",
+    "C": "都是革蘭氏陰性菌",
+    "D": "都能造成腹瀉"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-074",
+   "number": 74,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "引起氣性壞疽（gas gangrene）之Clostridium perfringens，其所產生之最重要毒素為何？",
+   "options": {
+    "A": "卵磷脂酶（lecithinase）",
+    "B": "凝固酶（coagulase）",
+    "C": "蛋白酶（protease）",
+    "D": "核酸酶（nuclease）"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-075",
+   "number": 75,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關真菌感染的疾病與病原菌的配對，下列何者最不適當？",
+   "options": {
+    "A": "汗斑／Malassezia furfur",
+    "B": "黑癬／Hortaea werneckii",
+    "C": "玫瑰園丁症／Sporothrix schenckii",
+    "D": "足菌腫／Candida krusei"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-076",
+   "number": 76,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種細菌無法生長於42°C？",
+   "options": {
+    "A": "Campylobacter jejuni",
+    "B": "Pseudomonas aeruginosa",
+    "C": "Burkholderia pseudomallei",
+    "D": "Mycobacterium leprae"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-077",
+   "number": 77,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關病原菌與其培養基和其菌落型態或顏色配對，下列何者最不適當？",
+   "options": {
+    "A": "Streptococcus pneumoniae／BAP／凹陷菌落",
+    "B": "Corynebacterium diphtheriae／Tinsdale agar／灰黑色菌落",
+    "C": "Erysipelothrix rhusiopathiae／BAP／H2S 黑色菌落",
+    "D": "Actinomyces israelii／CDC BAP／臼齒狀菌落"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-078",
+   "number": 78,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "萬古黴素（vancomycin）抗菌作用之主要機轉為何？",
+   "options": {
+    "A": "抑制N-acetylglucosamine 與N-acetylmuramic acid 的鍵結",
+    "B": "抑制transpeptidase 的酵素作用",
+    "C": "抑制蛋白質的新合成",
+    "D": "破壞細胞膜"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-079",
+   "number": 79,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關生物膜（biofilm）的敘述，下列何者最不適當？",
+   "options": {
+    "A": "牙菌斑（plaque）是細菌形成的生物膜",
+    "B": "只有革蘭氏陽性菌會形成生物膜",
+    "C": "細菌形成生物膜更能抵抗宿主的免疫系統攻擊",
+    "D": "生物膜中的細菌可藉由基因互相轉移，而更具抗藥性或毒性"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2025-1-MICRO-080",
+   "number": 80,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關臨床微生物檢體之收集與處理原則的敘述，下列何者較適當？",
+   "options": {
+    "A": "收集24 小時的檢體尤其是痰液或者尿液進行培養，可以提高檢出率",
+    "B": "檢體要確實採集於感染部位，並避免受到鄰近部位的共生菌污染",
+    "C": "為降低檢驗成本，菌血症之確定只須採取一套血液檢體做培養即可",
+    "D": "為了提高尿液中細菌之檢出率，尿液檢體之酸鹼度pH 值越低越好"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  }
+ ]
+}

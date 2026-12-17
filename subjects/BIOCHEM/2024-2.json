@@ -1,0 +1,2900 @@
+{
+ "schema_version": "exambank-v1",
+ "exam_id": "MT-2024-2-BIOCHEM",
+ "subject_code": "BIOCHEM",
+ "subject_name": "臨床生物化學",
+ "year_roc": 113,
+ "year_ad": 2024,
+ "session": 2,
+ "question_count": 80,
+ "active_count": 80,
+ "questions": [
+  {
+   "id": "MT-2024-2-BIOCHEM-001",
+   "number": 1,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "若要分離 Pro-Ser-Val-Ala-Ile 與 Asn-Ala-Thr-Ser-Pro 兩條胜肽（peptide），使用下列那種方法最為合適？",
+   "options": {
+    "A": "size-exclusion chromatography",
+    "B": "ion-exchange chromatography",
+    "C": "Affinity chromatography",
+    "D": "reversed-phase liquid chromatography"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-002",
+   "number": 2,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "不同螢光標誌微珠（microbeads）應用於免疫分析的主要特點為下列何者？",
+   "options": {
+    "A": "提高試劑的保存期限",
+    "B": "可同時偵測兩個以上待測物的multiplexing測定",
+    "C": "大幅提升待測物的穩定度",
+    "D": "減少交叉反應（cross-reactivity）"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-003",
+   "number": 3,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "Ortho-Clinical Diagnoctics 公司的 VITROS乾式分析儀，是使用何種藥劑混合方法？",
+   "options": {
+    "A": "不同液體於螺旋狀管子（coiled tubing）流速不同",
+    "B": "反應盤的快速啟動－停止裝置（rapid start-stop）",
+    "C": "薄軟片型之 MicroSlide 技術，擴散層提供擴散結構",
+    "D": "使用攪拌棒（stirring paddles）來做混合"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-004",
+   "number": 4,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "關於 liquid chromatography-tandem mass spectrometry（LC-MS/MS）的敘述，下列何者錯誤？",
+   "options": {
+    "A": "已廣泛用於蛋白質體學的研究",
+    "B": "可使用ESI（electrospray ionization）將待測物離子化",
+    "C": "可直接測量待測物之質量",
+    "D": "已廣泛用於代謝體學的研究"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-005",
+   "number": 5,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種檢測項目，受到唾液及皮膚接觸的污染時，其干擾最為明顯？",
+   "options": {
+    "A": "鹼性磷酸酶（alkaline phosphatase, ALP）",
+    "B": "澱粉酶（amylase, AMY）",
+    "C": "天門冬酸轉胺酶（aspartate aminotransferase, AST）",
+    "D": "γ-麩胺醯轉移酶（γ-glutamyl transferase, GGT）"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-006",
+   "number": 6,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "檢驗單位欲利用6 sigma策略進行品管，已知某檢驗項目總允許誤差（total allowable error, TEa）為 ±30%，該單位在這項目的檢驗值與標準值有-6%的誤差（bias），且該檢驗項目的變異係數（CV）為 6%，則此單位在這項目檢驗品質可達多少σ（sigma）？",
+   "options": {
+    "A": "6",
+    "B": "5",
+    "C": "4",
+    "D": "3"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-007",
+   "number": 7,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列那一種檢體標記方式可以減少檢驗前樣本識別錯誤？",
+   "options": {
+    "A": "將病人身分證字號寫於標籤紙後再貼於檢體採集容器上",
+    "B": "將病人病歷號繕寫於採血管壁上",
+    "C": "利用實驗室資訊系統將病人唯一識別條碼貼於樣本採集管上",
+    "D": "將病人檢驗序號繕寫於採檢管與後續檢驗所會用到的各種容器上"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-008",
+   "number": 8,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關於急性腎病症候群（acute nephrotic syndrome）的特性，下列敘述何者錯誤？",
+   "options": {
+    "A": "血尿（hematuria）",
+    "B": "腎絲球過濾率（GFR）上升",
+    "C": "蛋白尿（proteinuria）",
+    "D": "高血壓（hypertension）"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-009",
+   "number": 9,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "甲和乙兩種蛋白質分子量均為50 kDa，而甲的 pI=6，乙的 pI=8，則在 pH 8 的緩衝液下電泳，理論上移動方向為何？",
+   "options": {
+    "A": "甲往正極",
+    "B": "乙往負極",
+    "C": "甲乙均往正極",
+    "D": "甲乙均往負極"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-010",
+   "number": 10,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種方法是利用抗原與抗體的特異性反應？",
+   "options": {
+    "A": "等電點電泳（isoelectric focusing）",
+    "B": "毛細管電泳（capillary electrophoresis）",
+    "C": "聚丙烯醯胺膠電泳（polyacrylamide gel electrophoresis）",
+    "D": "免疫固定電泳（immunofixation electrophoresis）"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-011",
+   "number": 11,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "受檢者缺乏 α1-antitrypsin 的活性，未來最有可能發展成何種疾病？",
+   "options": {
+    "A": "庫欣氏症（Cushing's syndrome）",
+    "B": "多發性骨髓瘤（multiple myeloma）",
+    "C": "肺氣腫（emphysema）",
+    "D": "愛迪生氏症（Addison's disease）"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-012",
+   "number": 12,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "孕母血篩檢胎兒神經管缺陷（neural tube defects, NTD）的結果，下列何者代表高風險？",
+   "options": {
+    "A": "AFP上升",
+    "B": "AFP下降",
+    "C": "hCG上升",
+    "D": "hCG下降"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-013",
+   "number": 13,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者胺基酸與肌酸（creatine）的生合成有關？",
+   "options": {
+    "A": "glutamate，arginine",
+    "B": "arginine，glycine",
+    "C": "glycine，alanine",
+    "D": "alanine，glutamate"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-014",
+   "number": 14,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關 ammonia 的敘述，下列何者正確？",
+   "options": {
+    "A": "主要產生的來源是肝臟",
+    "B": "ammonia 比 ammonium ion容易傷害腦部",
+    "C": "嬰兒先天性 urea cycle 酵素缺陷會降低 ammonia 濃度",
+    "D": "雷氏症候群（Reye syndrome）是先天性高血氨的疾病"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-015",
+   "number": 15,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種標誌可以用於 GFR 的 gold standard？",
+   "options": {
+    "A": "inulin",
+    "B": "creatinine",
+    "C": "cystatin C",
+    "D": "urea"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-016",
+   "number": 16,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "明膠（gelatin）缺乏下列何種人體必需胺基酸？",
+   "options": {
+    "A": "色胺酸（tryptophan）",
+    "B": "丙胺酸（alanine）",
+    "C": "絲胺酸（serine）",
+    "D": "組胺酸（histidine）"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-017",
+   "number": 17,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "關於白蛋白的檢測敘述，下列何者錯誤？",
+   "options": {
+    "A": "可使用可見光比色法直接分析",
+    "B": "可使用 UV 比色法直接檢測",
+    "C": "可以溴甲酚綠（BCG）色素結合法檢測",
+    "D": "可以溴甲酚紫（BCP）色素結合法檢測"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-018",
+   "number": 18,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關 uric acid 的敘述，下列何者正確？",
+   "options": {
+    "A": "為蛋白質的代謝產物",
+    "B": "在人體內可被肝臟酵素 uricase 作用",
+    "C": "腎絲球濾出後會在腎小管再吸收及分泌",
+    "D": "男性血中含量大於 7.0 mg/dL 就會有痛風症狀"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-019",
+   "number": 19,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列有關血清蛋白質濃度與其相對臨床意義的敘述，何者錯誤？",
+   "options": {
+    "A": "transferrin於急性感染時會上升",
+    "B": "ceruloplasmin於威爾森氏症會下降",
+    "C": "β2-microglobulin於腎小管功能不全時會上升",
+    "D": "haptoglobin於血管內溶血時會下降"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-020",
+   "number": 20,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "以尿酸酶法（uricase method）分析尿酸（uric acid），尿酸可被分解為下列那一個產物？",
+   "options": {
+    "A": "黃嘌呤（xanthine）",
+    "B": "次黃嘌呤（hypoxanthine）",
+    "C": "尿囊素（allantoin）",
+    "D": "鳥嘌呤（guanine）"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-021",
+   "number": 21,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "尿素循環（urea cycle）喪失功能時，血中何者濃度增加最顯著？",
+   "options": {
+    "A": "肌酸酐（Creatinine）",
+    "B": "尿酸（uric acid）",
+    "C": "氨（ammonia）",
+    "D": "黃嘌呤（xanthine）"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-022",
+   "number": 22,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關 biuret reaction 的敘述，何者錯誤？",
+   "options": {
+    "A": "利用二價銅離子在鹼性溶液與蛋白質進行螯合反應",
+    "B": "biuret和銅離子之反應與蛋白質和銅離子之反應類似",
+    "C": "胺基酸或雙胜肽和銅離子不會反應",
+    "D": "檢體中小分子蛋白質增加時，會造成蛋白濃度被高估"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-023",
+   "number": 23,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "利用葡萄糖氧化酶（glucose oxidase）測定血糖時，此酵素只能針對下列何種類型的葡萄糖進行反應？",
+   "options": {
+    "A": "α-L-glucose",
+    "B": "β-D-glucose",
+    "C": "α-D-glucose",
+    "D": "β-L-glucose"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-024",
+   "number": 24,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "糖化血紅素（HbA1c）是葡萄糖與血紅素β-鏈的N-端何種胺基酸結合？",
+   "options": {
+    "A": "valine",
+    "B": "arginine",
+    "C": "glycine",
+    "D": "lysine"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-025",
+   "number": 25,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "關於促進葡萄糖轉運子-5（facilitative glucose transporter-5, GLUT5）的敘述，下列何者正確？",
+   "options": {
+    "A": "存在於血腦障壁（blood-brain-barrier）上幫助葡萄糖運送",
+    "B": "需胰島素（insulin）協助葡萄糖運送入細胞",
+    "C": "可將果糖送入腸道細胞內",
+    "D": "負責運送葡萄糖進入蘭氏小島β cells"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-026",
+   "number": 26,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者是醣類中常見之三碳醛糖？",
+   "options": {
+    "A": "fructose",
+    "B": "galactose",
+    "C": "glyceraldehyde",
+    "D": "dihydroxyacetone"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-027",
+   "number": 27,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列敘述何者不能用來當作診斷患有糖尿病的依據？",
+   "options": {
+    "A": "甲女士糖化血色素 7.5 %",
+    "B": "乙先生果糖胺 205 μmol/L",
+    "C": "丙女士隨機採檢血漿葡萄糖 220 mg/dL",
+    "D": "丁先生口服葡萄糖耐量試驗（OGTT）2小時 13 mmol/L"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-028",
+   "number": 28,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者是參與血管內膽固醇酯化的酵素？",
+   "options": {
+    "A": "acylcholesterol acyltransferase",
+    "B": "lecithin cholesterol acyltransferase",
+    "C": "acetoacetyl-CoA synthetase",
+    "D": "HMG-CoA reductase"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-029",
+   "number": 29,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關使用酵素法測定血清三酸甘油脂（triglyceride）的敘述，下列何者錯誤？",
+   "options": {
+    "A": "加入lipase可使triglyceride 生成甘油（glycerol）",
+    "B": "用glycerokinase將甘油轉成glycerophosphate",
+    "C": "可被glycerol-3-phosphate dehydrogenase作用，生成過氧化氫",
+    "D": "血清甘油會造成測試值偏高"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-030",
+   "number": 30,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種脂蛋白含有脂蛋白元 B-48（apolipoprotein B-48）？",
+   "options": {
+    "A": "乳糜微粒（chylomicron）",
+    "B": "極低密度脂蛋白（VLDL）",
+    "C": "低密度脂蛋白（LDL）",
+    "D": "高密度脂蛋白（HDL）"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-031",
+   "number": 31,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "脂蛋白（lipoprotein）的成分中，何者不屬於雙性（amphipathic）分子？",
+   "options": {
+    "A": "磷脂質（phospholipid）",
+    "B": "三酸甘油脂（triglyceride）",
+    "C": "脂蛋白元（apolipoprotein）",
+    "D": "未酯化膽固醇（unesterified cholesterol）"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-032",
+   "number": 32,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種分子在高密度脂蛋白（HDL）成分中占質量的比例最高？",
+   "options": {
+    "A": "膽固醇酯（cholesteryl ester）",
+    "B": "脂蛋白元（apolipoprotein）",
+    "C": "三酸甘油脂（triglyceride）",
+    "D": "磷脂質（phospholipid）"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-033",
+   "number": 33,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "關於代謝症候群（metabolic syndrome）的診斷敘述，下列何者錯誤？",
+   "options": {
+    "A": "空腹血糖≧100 mg/dL",
+    "B": "三酸甘油脂≧150 mg/dL",
+    "C": "血壓≧130/85 mm Hg",
+    "D": "女性的高密度脂蛋白＞50 mg/dL"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-034",
+   "number": 34,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "在人的血漿中，膽固醇酯（cholesteryl ester）含量約占總膽固醇（total cholesterol）的百分比為何？",
+   "options": {
+    "A": "30%",
+    "B": "50%",
+    "C": "70%",
+    "D": "90%"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-035",
+   "number": 35,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列那一個反應有助於利用乳酸以維持血液中葡萄糖的含量？",
+   "options": {
+    "A": "肝醣分解（glycogenolysis）",
+    "B": "糖解作用（glycolysis）",
+    "C": "糖質新生（gluconeogenesis）",
+    "D": "乳酸發酵作用（lactate fermentation）"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-036",
+   "number": 36,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者是高密度脂蛋白（HDL）的主要功能？",
+   "options": {
+    "A": "將肝臟合成的膽固醇送到周邊組織",
+    "B": "把周邊組織的膽固醇送到肝臟代謝",
+    "C": "將肝臟製造的三酸甘油脂送到周邊組織",
+    "D": "將腸道吸收的三酸甘油脂送到肝臟代謝"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-037",
+   "number": 37,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "肝臟是調整血糖的重要器官，當空腹時，肝醣轉換成葡萄糖過程中，需要下列何種酵素參與反應？",
+   "options": {
+    "A": "glucose oxidase",
+    "B": "glycogen synthase",
+    "C": "hexokinase",
+    "D": "glucose-6-phosphatase"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-038",
+   "number": 38,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "每天約有 0.6 mg 的銅（copper）由腸道吸收，腸道吸收的銅在肝門靜脈中，主要和下列何者結合後運輸至肝臟？",
+   "options": {
+    "A": "白蛋白（albumin）",
+    "B": "前白蛋白（prealbumin）",
+    "C": "金屬硫蛋白（metallothionein）",
+    "D": "血紅素（hemoglobin）"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-039",
+   "number": 39,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "維生素 D 活性與調控血漿鈣及磷的濃度息息相關，下列何者最具維生素 D 的生物活性？",
+   "options": {
+    "A": "1,25(OH)2D2",
+    "B": "25(OH)D2",
+    "C": "24,25(OH)2D2",
+    "D": "vitamin D2"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-040",
+   "number": 40,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者是細胞內最多的陽離子，且常因溶血造成偽性上升？",
+   "options": {
+    "A": "鈉",
+    "B": "鉀",
+    "C": "鈣",
+    "D": "鎂"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-041",
+   "number": 41,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "使用下列何種檢體檢測氯離子，最適合用來診斷病患是否罹患先天低氯血性鹼中毒（con genital hypochloremic alkalosis）？",
+   "options": {
+    "A": "血液",
+    "B": "尿液",
+    "C": "汗液",
+    "D": "糞便"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-042",
+   "number": 42,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "嚴重外傷（major trauma）後觀察到低三碘甲狀腺素症（low T3 syndrome），可能與下列何種微量元素相關？",
+   "options": {
+    "A": "鋅（Zn）",
+    "B": "銅（Cu）",
+    "C": "硒（Se）",
+    "D": "鈷（Co）"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-043",
+   "number": 43,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種電解質以呈色法檢測時，常加入 EGTA 以減少其他離子干擾？",
+   "options": {
+    "A": "鈉離子",
+    "B": "鉀離子",
+    "C": "鈣離子",
+    "D": "鎂離子"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-044",
+   "number": 44,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "血液檢體暴露在空氣後，血中二氧化碳及氧氣分壓有何變化？",
+   "options": {
+    "A": "氧分壓上升／二氧化碳分壓下降",
+    "B": "氧分壓上升／二氧化碳分壓上升",
+    "C": "氧分壓下降／二氧化碳分壓上升",
+    "D": "氧分壓下降／二氧化碳分壓下降"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-045",
+   "number": 45,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種類型的腎小管酸中毒（renal tubular acidosis, RTA）是起因於近曲小管功能不良，無法回收重碳酸鹽，造成代謝性酸中毒？",
+   "options": {
+    "A": "RTA type I",
+    "B": "RTA type II",
+    "C": "RTA type III",
+    "D": "RTA type IV"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-046",
+   "number": 46,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者增加時會使血氧解離曲線（oxygen dissociation curve）左移？",
+   "options": {
+    "A": "變性血紅素（methemoglobin）",
+    "B": "一氧化碳血紅素（carboxyhemoglobin）",
+    "C": "硫化血紅素（sulfhemoglobin）",
+    "D": "氧合血紅素（oxyhemoglobin）"
+   },
+   "answer": {
+    "accepted": [
+     "A",
+     "B",
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "multiple_accepted",
+    "corrected": true,
+    "correction_note": "A、B、D 均給分（原資料註記「考選部一律給分」，依答案列表判斷為分項給分；待核對考選部更正公告）"
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-047",
+   "number": 47,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "血中的 T3 與下列那一種蛋白的親和力最高？",
+   "options": {
+    "A": "甲狀腺素結合球蛋白",
+    "B": "甲狀腺素結合前白蛋白",
+    "C": "白蛋白",
+    "D": "運碘蛋白"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-048",
+   "number": 48,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "鱗狀上皮細胞癌抗原（squamous cell carcinoma antigen, SCCA）最不適合作為下列何種癌症的檢測？",
+   "options": {
+    "A": "肺癌",
+    "B": "腦癌",
+    "C": "口腔癌",
+    "D": "子宮頸癌"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-049",
+   "number": 49,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列那一個蛋白主要由肝臟製造，是血漿中含量最多的蛋白？",
+   "options": {
+    "A": "α1-antitrypsin",
+    "B": "immunoglobulin",
+    "C": "α-fetoprotein",
+    "D": "albumin"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-050",
+   "number": 50,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者不是造成慢性肝臟疾病常見的因素？",
+   "options": {
+    "A": "酒精（酗酒）",
+    "B": "脂肪肝疾病",
+    "C": "AAT（α1-antitrypsin）缺損",
+    "D": "A型肝炎病毒（hepatitis A virus）感染"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-051",
+   "number": 51,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "利用aspartate aminotransferase（AST）與malate dehydrogenase（MD）的酵素活性進行aminotransferase與dehydrogenase反應來檢測AST，如下圖，反應最後是利用340 nm波長光測量那一個物質的吸光值變化？",
+   "options": {
+    "A": "NAD+",
+    "B": "NADH",
+    "C": "L-malate",
+    "D": "L-glutamate"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [
+    {
+     "file": "media/2024-2/Q051-1.png",
+     "role": "stem"
+    }
+   ],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-052",
+   "number": 52,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "關於乙醯氨酚（acetaminophen）藥物中毒，下列敘述何者錯誤？",
+   "options": {
+    "A": "乙醯氨酚可止痛解熱，過量服用會造成嚴重的肝臟損傷",
+    "B": "中毒初期沒有明顯表徵，或僅有厭食、噁心、嘔吐等症狀",
+    "C": "乙醯氨酚經P450代謝產生的 N-acetylbenzoquinoneimine（NAPQI）具肝毒性",
+    "D": "過量服藥後無法由血液中測量乙醯氨酚濃度以監控是否中毒"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-053",
+   "number": 53,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "酵素與受質反應進入零級反應期（zero-order reaction）時，其反應速率與下列何者成正比？",
+   "options": {
+    "A": "輔酶濃度",
+    "B": "受質濃度",
+    "C": "酵素濃度",
+    "D": "產物濃度"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-054",
+   "number": 54,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "乳酸脫氫酶同功酶電泳發生 LDH flipped pattern，與下列何種疾病之診斷有密切關聯性？",
+   "options": {
+    "A": "急性心肌梗塞",
+    "B": "大腦損傷",
+    "C": "病毒性肝炎",
+    "D": "橫紋肌溶解症"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-055",
+   "number": 55,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種胰臟分泌的酵素在胰臟炎時常出現在尿液中，可做為診斷方法？",
+   "options": {
+    "A": "脂酶（lipase）",
+    "B": "乳酸脫氫酶（lactate dehydrogenase）",
+    "C": "澱粉酶（amylase）",
+    "D": "肌酸激酶（creatine kinase）"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-056",
+   "number": 56,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "有關 direct bilirubin 的敘述，下列何者錯誤？",
+   "options": {
+    "A": "包括 bilirubin monoconjugates 及  bilirubin diconjugates",
+    "B": "包括 δ-bilirubin",
+    "C": "溶於水",
+    "D": "需要加速劑（accelerators）才易與 diazo reagents 反應"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-057",
+   "number": 57,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "肌酸激酶（creatine kinase）需要那一種金屬離子當活化劑（activator）？",
+   "options": {
+    "A": "Ca2+",
+    "B": "Mg2+",
+    "C": "Zn2+",
+    "D": "Mn2+"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-058",
+   "number": 58,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "檢測 cardiac troponins 最常用下列那一種方法？",
+   "options": {
+    "A": "免疫分析法",
+    "B": "電泳分析法",
+    "C": "質譜分析法",
+    "D": "色層分析法"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-059",
+   "number": 59,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "因無效的心臟搏出而導致肺積液的是下列何病？",
+   "options": {
+    "A": "acute coronary syndrome",
+    "B": "acute myocardial infarction",
+    "C": "coronary artery syndrome",
+    "D": "congestive heart failure"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-060",
+   "number": 60,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "酵素活化中心硫氫基（sulfhydryl group）氧化失去活性，可在試劑中加入N-acetylcysteine或glutathione恢復部分活性的酵素為：",
+   "options": {
+    "A": "肌酸激酶（creatine kinase, CK）",
+    "B": "丙胺酸轉胺酶（alanine aminotransferase, ALT）",
+    "C": "乳酸脫氫酶（lactate dehydrogenase, LDH）",
+    "D": "γ-麩胺醯轉移酶（γ-glutamyltransferase, GGT）"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-061",
+   "number": 61,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "臨床上肝臟腫瘤常用的特異性腫瘤標誌AFP（α-fetoprotein），其應用不包括下列何者？",
+   "options": {
+    "A": "可以做為協助診斷，輔助其他影像學檢查在肝細胞癌上的檢驗",
+    "B": "根據病人AFP血中濃度，可以做為治療方法或藥物的選擇依據",
+    "C": "治療後定期追蹤血中AFP濃度變化，可以監控復發",
+    "D": "可以做為肝細胞癌病人肝臟切除、肝臟移植的預後評估"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-062",
+   "number": 62,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何者與維生素B12、維生素B6、維生素B2共同參與了單碳代謝（one-carbon metabolism）及甲硫胺酸（methionine）的形成？",
+   "options": {
+    "A": "生物素（biotin）",
+    "B": "葉酸（folate）",
+    "C": "維生素 B1（thiamine）",
+    "D": "維生素 C（ascorbic acid）"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-063",
+   "number": 63,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列賀爾蒙 FSH、TSH 與 hCG 有何共通點？",
+   "options": {
+    "A": "受體分布在細胞核中",
+    "B": "為異三聚體（heterotrimeric）蛋白",
+    "C": "主要由腦下垂體分泌",
+    "D": "有相同的 alpha subunit"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-064",
+   "number": 64,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列賀爾蒙中，何者在血液中的游離態比例最高？",
+   "options": {
+    "A": "甲狀腺素（thyroxine, T4）",
+    "B": "腎上腺皮質促素（ACTH）",
+    "C": "皮質醇（cortisol）",
+    "D": "睪固酮（testosterone）"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-065",
+   "number": 65,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "關於睪丸中 Sertoli cell 的敘述，下列何者錯誤？",
+   "options": {
+    "A": "位於睪丸細精管",
+    "B": "能分泌抑制素（inhibin）",
+    "C": "大量分泌睪固酮",
+    "D": "能協助精子生成"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-066",
+   "number": 66,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種賀爾蒙會抑制生長激素、胰島素、升糖素和胃酸的分泌，也影響腸胃道的吸收、蠕動、內臟血流與營養功能？",
+   "options": {
+    "A": "多巴胺（dopamine）",
+    "B": "促性腺釋素（GnRH）",
+    "C": "體抑素（somatostatin）",
+    "D": "抑制素（inhibin）"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-067",
+   "number": 67,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "腎上腺合成的類固醇賀爾蒙中，糖皮質素（glucocorticoids，如 cortisol）與礦皮質素（mineralocorticoids，如aldosterone）的相異點為何？",
+   "options": {
+    "A": "糖皮質素在碳17加羧基（17-COOH）",
+    "B": "糖皮質素在碳17加甲基（17-CH3）",
+    "C": "糖皮質素在碳17加酮基（17=O）",
+    "D": "糖皮質素在碳17加羥基（17-OH）"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-068",
+   "number": 68,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種賀爾蒙於康氏症候群（Conn syndrome）會過度分泌？",
+   "options": {
+    "A": "醛固醇（aldosterone）",
+    "B": "皮質醇（cortisol）",
+    "C": "去氫表雄固酮（dehydroepiandrosterone, DHEA）",
+    "D": "助孕酮（progesterone）"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-069",
+   "number": 69,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "在系統性發炎症候群（systemic inflammatory response syndrome, SIRS，或舊稱 acute-phase response, APR）時，對血中維生素會有什麼樣的影響？",
+   "options": {
+    "A": "維生素 A 會上升",
+    "B": "維生素 C 會下降",
+    "C": "維生素 D 會上升",
+    "D": "維生素 B6 沒有影響"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-070",
+   "number": 70,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "關於醛固酮（aldosterone; 11β,21-dihydroxy-3,20-dioxoprgen-4-en-18-al）的敘述，下列何者正確？",
+   "options": {
+    "A": "第 11 個碳有雙鍵",
+    "B": "第 3 個碳上有 carboxyl group",
+    "C": "第 4 個碳為 ketone group",
+    "D": "第 18 個碳為 aldehyde group"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-071",
+   "number": 71,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列何種賀爾蒙可做為懷孕的指標？",
+   "options": {
+    "A": "human chorionic gonadotropin（hCG）",
+    "B": "thyrotropin-stimulating hormone（TSH）",
+    "C": "follicle-stimulating hormone（FSH）",
+    "D": "luteinizing hormone（LH）"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-072",
+   "number": 72,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "銅的缺乏會造成病人黑色素降低，是因為缺少銅參與下列何種酵素活性？",
+   "options": {
+    "A": "藍胞漿素（ceruloplasmin）",
+    "B": "細胞色素 C 氧化酶（cytochrome C oxidase）",
+    "C": "超氧化物歧化酶（superoxide dismutase）",
+    "D": "酪胺酸酶（tyrosinase）"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-073",
+   "number": 73,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列蛋白質中，何者所含的鐵是以二價形式存在？",
+   "options": {
+    "A": "carboxyhemoglobin",
+    "B": "ferritin",
+    "C": "transferrin",
+    "D": "methemoglobin"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-074",
+   "number": 74,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列有關腫瘤標誌檢測之敘述，何者可作為選擇乳癌治療方式之參考？",
+   "options": {
+    "A": "乳癌組織過度表現HER-2致癌蛋白，可能較適合標靶治療（Herceptin therapy）",
+    "B": "乳癌組織泌乳激素（prolactin）表現偏低，較適合接受hormone therapy",
+    "C": "乳癌組織過度表現RAS致癌蛋白，可能較適合標靶治療（Herceptin therapy）",
+    "D": "乳癌組織過度表現促腎上腺皮質激素（ACTH），較適合接受hormone therapy"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-075",
+   "number": 75,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "經口服吸收進到全身血液循環中藥物的比例稱為下列何者？",
+   "options": {
+    "A": "生物轉化（biotransformation）",
+    "B": "生物利用度（bioavailability）",
+    "C": "生物代謝（biometabolism）",
+    "D": "生物變異性（biovariation）"
+   },
+   "answer": {
+    "accepted": [
+     "B"
+    ],
+    "original": [
+     "B"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-076",
+   "number": 76,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "關於毒物檢驗，下列敘述何者正確？",
+   "options": {
+    "A": "高效液相層析法（high performance liquid chromatography）是檢測乙醇的標準參考法",
+    "B": "海鮮內含的砷型態主要是指無機砷（inorganic arsenic）",
+    "C": "EDTA 抗凝全血適於用來測定血中鉛（Pb）濃度",
+    "D": "痛痛病（itai-itai）與砷（arsenic）中毒有關"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-077",
+   "number": 77,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "氰化物（cyanide）中毒會抑制粒線體內何種酵素而導致細胞缺氧？",
+   "options": {
+    "A": "葡萄糖六磷酸酶（glucose-6-phosphatase）",
+    "B": "葡萄糖六磷酸去氫酶（glucose-6-phosphate dehydrogenase）",
+    "C": "細胞色素氧化酶（cytochrome oxidase）",
+    "D": "肌酸激酶（creatine kinase）"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-078",
+   "number": 78,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "檢測血液鉛濃度較常使用下列何種儀器？",
+   "options": {
+    "A": "感應耦合電漿質譜分析儀（inductively coupled plasma mass spectrometer, ICP-MS）",
+    "B": "分光光度計（spectrophotometer）",
+    "C": "電泳法（electrophoresis）",
+    "D": "高效液相層析儀（HPLC）"
+   },
+   "answer": {
+    "accepted": [
+     "A"
+    ],
+    "original": [
+     "A"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-079",
+   "number": 79,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "下列那一種方法在進行核酸分子拷貝數（copy number）定量檢驗時，不需要製作標準曲線或與實驗控制組進行相對定量？",
+   "options": {
+    "A": "即時定量聚合酶鏈鎖反應（real-time quantitative PCR）",
+    "B": "多重連接依賴性探針擴增法（multiplex ligation-dependent probe amplification, MLPA）",
+    "C": "微陣列核酸晶片（microarray chip）",
+    "D": "數位化聚合酶鏈鎖反應（digital PCR）"
+   },
+   "answer": {
+    "accepted": [
+     "D"
+    ],
+    "original": [
+     "D"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  },
+  {
+   "id": "MT-2024-2-BIOCHEM-080",
+   "number": 80,
+   "status": "active",
+   "exclude_reason": null,
+   "stem": "實驗室開發檢測技術（LDTs）要對其開發方法進行準確度（accuracy）評估時，下列那一種做法最不恰當？",
+   "options": {
+    "A": "以認證參考物質（CRM）進行檢驗評估",
+    "B": "參與能力試驗（proficiency testing）活動",
+    "C": "樣本進行多次重複檢驗評估數值一致性",
+    "D": "與類似之體外診斷器材（IVD）進行平行比對"
+   },
+   "answer": {
+    "accepted": [
+     "C"
+    ],
+    "original": [
+     "C"
+    ],
+    "scoring": "single",
+    "corrected": false,
+    "correction_note": null
+   },
+   "media": [],
+   "explanation": {
+    "text": "",
+    "status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null
+   },
+   "tags": {
+    "chapter": null,
+    "topic": null
+   },
+   "fixes": []
+  }
+ ]
+}

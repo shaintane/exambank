@@ -1,7 +1,477 @@
 {
  "schema_version": "exambank-v1",
- "updated_at": "2026-12-17T15:29:24+08:00",
+ "updated_at": "2026-12-17T15:31:22+08:00",
  "subjects": [
+  {
+   "code": "PATHO",
+   "name": "臨床生理與病理學",
+   "active_total": 397,
+   "exams": [
+    {
+     "file": "subjects/PATHO/2026-1.json",
+     "exam_id": "MT-2026-1-PATHO",
+     "year_roc": 115,
+     "year_ad": 2026,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 79,
+     "media_count": 4,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/PATHO/2025-2.json",
+     "exam_id": "MT-2025-2-PATHO",
+     "year_roc": 114,
+     "year_ad": 2025,
+     "session": 2,
+     "question_count": 80,
+     "active_count": 79,
+     "media_count": 7,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/PATHO/2025-1.json",
+     "exam_id": "MT-2025-1-PATHO",
+     "year_roc": 114,
+     "year_ad": 2025,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 2,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/PATHO/2024-2.json",
+     "exam_id": "MT-2024-2-PATHO",
+     "year_roc": 113,
+     "year_ad": 2024,
+     "session": 2,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 3,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/PATHO/2024-1.json",
+     "exam_id": "MT-2024-1-PATHO",
+     "year_roc": 113,
+     "year_ad": 2024,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 79,
+     "media_count": 3,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    }
+   ]
+  },
+  {
+   "code": "BLOOD",
+   "name": "臨床血液與血庫學",
+   "active_total": 397,
+   "exams": [
+    {
+     "file": "subjects/BLOOD/2026-1.json",
+     "exam_id": "MT-2026-1-BLOOD",
+     "year_roc": 115,
+     "year_ad": 2026,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 9,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/BLOOD/2025-2.json",
+     "exam_id": "MT-2025-2-BLOOD",
+     "year_roc": 114,
+     "year_ad": 2025,
+     "session": 2,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 4,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/BLOOD/2025-1.json",
+     "exam_id": "MT-2025-1-BLOOD",
+     "year_roc": 114,
+     "year_ad": 2025,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 78,
+     "media_count": 9,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/BLOOD/2024-2.json",
+     "exam_id": "MT-2024-2-BLOOD",
+     "year_roc": 113,
+     "year_ad": 2024,
+     "session": 2,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 10,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/BLOOD/2024-1.json",
+     "exam_id": "MT-2024-1-BLOOD",
+     "year_roc": 113,
+     "year_ad": 2024,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 79,
+     "media_count": 10,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    }
+   ]
+  },
+  {
+   "code": "MOLECULAR",
+   "name": "醫學分子檢驗與鏡檢學",
+   "active_total": 713,
+   "exams": [
+    {
+     "file": "subjects/MOLECULAR/2026-1.json",
+     "exam_id": "MT-2026-1-MOLECULAR",
+     "year_roc": 115,
+     "year_ad": 2026,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 4,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/MOLECULAR/2025-2.json",
+     "exam_id": "MT-2025-2-MOLECULAR",
+     "year_roc": 114,
+     "year_ad": 2025,
+     "session": 2,
+     "question_count": 80,
+     "active_count": 79,
+     "media_count": 5,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/MOLECULAR/2025-1.json",
+     "exam_id": "MT-2025-1-MOLECULAR",
+     "year_roc": 114,
+     "year_ad": 2025,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 1,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/MOLECULAR/2024-2.json",
+     "exam_id": "MT-2024-2-MOLECULAR",
+     "year_roc": 113,
+     "year_ad": 2024,
+     "session": 2,
+     "question_count": 80,
+     "active_count": 78,
+     "media_count": 4,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/MOLECULAR/2024-1.json",
+     "exam_id": "MT-2024-1-MOLECULAR",
+     "year_roc": 113,
+     "year_ad": 2024,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 77,
+     "media_count": 1,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/MOLECULAR/2023-2.json",
+     "exam_id": "MT-2023-2-MOLECULAR",
+     "year_roc": 112,
+     "year_ad": 2023,
+     "session": 2,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 2,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/MOLECULAR/2023-1.json",
+     "exam_id": "MT-2023-1-MOLECULAR",
+     "year_roc": 112,
+     "year_ad": 2023,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 3,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/MOLECULAR/2022-2.json",
+     "exam_id": "MT-2022-2-MOLECULAR",
+     "year_roc": 111,
+     "year_ad": 2022,
+     "session": 2,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 1,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/MOLECULAR/2022-1.json",
+     "exam_id": "MT-2022-1-MOLECULAR",
+     "year_roc": 111,
+     "year_ad": 2022,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 79,
+     "media_count": 2,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    }
+   ]
+  },
+  {
+   "code": "MICRO",
+   "name": "臨床微生物學",
+   "active_total": 400,
+   "exams": [
+    {
+     "file": "subjects/MICRO/2026-1.json",
+     "exam_id": "MT-2026-1-MICRO",
+     "year_roc": 115,
+     "year_ad": 2026,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 3,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/MICRO/2025-2.json",
+     "exam_id": "MT-2025-2-MICRO",
+     "year_roc": 114,
+     "year_ad": 2025,
+     "session": 2,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 1,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/MICRO/2025-1.json",
+     "exam_id": "MT-2025-1-MICRO",
+     "year_roc": 114,
+     "year_ad": 2025,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 1,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/MICRO/2024-2.json",
+     "exam_id": "MT-2024-2-MICRO",
+     "year_roc": 113,
+     "year_ad": 2024,
+     "session": 2,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 3,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/MICRO/2024-1.json",
+     "exam_id": "MT-2024-1-MICRO",
+     "year_roc": 113,
+     "year_ad": 2024,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 1,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    }
+   ]
+  },
+  {
+   "code": "BIOCHEM",
+   "name": "臨床生物化學",
+   "active_total": 399,
+   "exams": [
+    {
+     "file": "subjects/BIOCHEM/2026-1.json",
+     "exam_id": "MT-2026-1-BIOCHEM",
+     "year_roc": 115,
+     "year_ad": 2026,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 1,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/BIOCHEM/2025-2.json",
+     "exam_id": "MT-2025-2-BIOCHEM",
+     "year_roc": 114,
+     "year_ad": 2025,
+     "session": 2,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 0,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/BIOCHEM/2025-1.json",
+     "exam_id": "MT-2025-1-BIOCHEM",
+     "year_roc": 114,
+     "year_ad": 2025,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 79,
+     "media_count": 0,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/BIOCHEM/2024-2.json",
+     "exam_id": "MT-2024-2-BIOCHEM",
+     "year_roc": 113,
+     "year_ad": 2024,
+     "session": 2,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 1,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    },
+    {
+     "file": "subjects/BIOCHEM/2024-1.json",
+     "exam_id": "MT-2024-1-BIOCHEM",
+     "year_roc": 113,
+     "year_ad": 2024,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 1,
+     "explanations": {
+      "approved": 0,
+      "draft": 0,
+      "none": 80
+     }
+    }
+   ]
+  },
   {
    "code": "IMMUNO",
    "name": "臨床血清免疫學",
