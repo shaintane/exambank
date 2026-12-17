@@ -1553,8 +1553,8 @@
     "reviewed_at": null
    },
    "tags": {
-    "chapter": "分子診斷",
-    "topic": "病毒核酸定量"
+    "chapter": null,
+    "topic": null
    },
    "fixes": [
     {

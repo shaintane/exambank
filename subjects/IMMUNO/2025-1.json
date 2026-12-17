@@ -1588,8 +1588,8 @@
     "reviewed_at": null
    },
    "tags": {
-    "chapter": "分子診斷",
-    "topic": "Real-time PCR 原理"
+    "chapter": null,
+    "topic": null
    },
    "fixes": []
   },

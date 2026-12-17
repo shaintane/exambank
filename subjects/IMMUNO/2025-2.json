@@ -365,8 +365,8 @@
     "reviewed_at": null
    },
    "tags": {
-    "chapter": "免疫學基礎",
-    "topic": "AID 與抗體多樣性"
+    "chapter": null,
+    "topic": null
    },
    "fixes": [
     {
@@ -1128,14 +1128,14 @@
    },
    "media": [],
    "explanation": {
-    "text": "**重點**：ANCA 以間接免疫螢光法檢測，使用**乙醇固定**的嗜中性球：\n- **c-ANCA**（細胞質顆粒狀）：主要抗原是 **PR3**，見於肉芽腫併多發性血管炎（GPA）。\n- **p-ANCA**（核周型）：主要抗原是 **MPO**。MPO 帶正電，乙醇固定時會移動到帶負電的細胞核周圍，所以呈現核周型。見於顯微多發性血管炎（MPA）、嗜酸性肉芽腫併多發性血管炎（EGPA）。\n\n**選項分析**\n- A. 錯：MPO 抗體造成的是 p-ANCA。\n- B. ✔\n- C、D. 錯：MBP（myelin basic protein）是神經髓鞘的蛋白，不是嗜中性球的抗原，與 ANCA 無關。\n\n**記憶**：「C 對 P（c-ANCA = PR3），P 對 M（p-ANCA = MPO）」。",
+    "text": "**重點**：ANCA 以間接免疫螢光法檢測，使用**乙醇固定**的嗜中性球：\n- **c-ANCA**（細胞質顆粒狀）：主要抗原是 **PR3**，見於肉芽腫併多發性血管炎（GPA）。\n- **p-ANCA**（核周型）：主要抗原是 **MPO**。MPO 帶正電，乙醇固定時會移動到帶負電的細胞核周圍，所以呈現核周型。見於顯微多發性血管炎（MPA）、嗜酸性肉芽腫併多發性血管炎（EGPA）。\n\n**選項分析**\n- A. 錯：MPO 抗體造成的是 p-ANCA。\n- B. ✔\n- C、D. 錯：MBP（myelin basic protein）是神經髓鞘的蛋白，不是嗜中性球的抗原，與 ANCA 無關。",
     "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
    "tags": {
-    "chapter": "自體免疫",
-    "topic": "ANCA"
+    "chapter": null,
+    "topic": null
    },
    "fixes": []
   },
@@ -1772,8 +1772,8 @@
     "reviewed_at": null
    },
    "tags": {
-    "chapter": "病毒學",
-    "topic": "病毒細胞病變（CPE）"
+    "chapter": null,
+    "topic": null
    },
    "fixes": []
   },
