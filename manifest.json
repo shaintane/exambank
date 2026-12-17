@@ -1,6 +1,6 @@
 {
  "schema_version": "exambank-v1",
- "updated_at": "2026-12-17T15:05:54+08:00",
+ "updated_at": "2026-12-17T15:29:24+08:00",
  "subjects": [
   {
    "code": "IMMUNO",
@@ -17,8 +17,8 @@
      "active_count": 80,
      "media_count": 0,
      "explanations": {
-      "approved": 0,
-      "draft": 80,
+      "approved": 80,
+      "draft": 0,
       "none": 0
      }
     },
@@ -32,8 +32,8 @@
      "active_count": 79,
      "media_count": 1,
      "explanations": {
-      "approved": 0,
-      "draft": 79,
+      "approved": 79,
+      "draft": 0,
       "none": 1
      }
     },
@@ -47,8 +47,8 @@
      "active_count": 80,
      "media_count": 1,
      "explanations": {
-      "approved": 0,
-      "draft": 80,
+      "approved": 80,
+      "draft": 0,
       "none": 0
      }
     },
@@ -62,8 +62,8 @@
      "active_count": 80,
      "media_count": 0,
      "explanations": {
-      "approved": 0,
-      "draft": 80,
+      "approved": 80,
+      "draft": 0,
       "none": 0
      }
     },
@@ -77,8 +77,8 @@
      "active_count": 80,
      "media_count": 1,
      "explanations": {
-      "approved": 0,
-      "draft": 80,
+      "approved": 80,
+      "draft": 0,
       "none": 0
      }
     }

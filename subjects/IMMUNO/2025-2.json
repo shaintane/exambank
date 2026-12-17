@@ -35,9 +35,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：B 細胞的發育順序是：pro-B → **pre-B** → immature B → mature B。\n- **Pre-B 細胞**：表現 **pre-BCR**，由完成重組的 μ 重鏈加上替代輕鏈（VpreB、λ5）組成。\n- **Immature B 細胞**：輕鏈完成重組後，才在膜上表現完整的 **IgM**。\n\n**選項分析**\n- A. 正確：B 細胞發育的命名有兩套系統，分別是依階段直接命名，以及 Hardy 的細胞分群法（Fraction A–F）。\n- B. 正確：各發育階段對應免疫球蛋白基因不同的重組狀態。\n- C. 正確：一條重鏈重組成功並形成 pre-BCR 後，另一條重鏈就停止重組，這就是對偶基因互斥。\n- D. 錯 ✔：pre-B 細胞還沒有表現膜上的 IgM。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -71,9 +71,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：Naïve T 細胞在 **TGF-β** 加上**全反式 A 酸（ATRA）** 的作用下，會誘導 FOXP3 表現，分化成**誘導型調節 T 細胞（iTreg）**。腸道的 CD103⁺ 樹突細胞會產生 ATRA，有助於維持腸道的免疫耐受。\n\n**選項分析**\n- A. 毒殺型 T 細胞：由 CD8 T 細胞活化而來，不是這兩種因子誘導的。\n- B. 輔助型 T 細胞：範圍太廣，不是正確答案。\n- C. 調節型 T 細胞 ✔\n- D. Th17 細胞：由 TGF-β 加上 **IL-6** 誘導；ATRA 反而會抑制 Th17 分化。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -107,9 +107,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**交叉呈獻（cross-presentation）** 是指樹突細胞（主要是 cDC1）把攝入的**外源性**抗原，放到 **MHC class I** 上呈獻給 CD8 T 細胞。這讓 CD8 T 細胞即使沒有直接感染樹突細胞，也能對病毒和腫瘤產生反應。\n\n**選項分析**\n- A. 正確 ✔\n- B. 錯：外源性抗原經 MHC class II 活化 CD4 T 細胞，屬於一般的呈獻途徑。\n- C. 錯：內源性抗原經 MHC class I 活化 CD8 T 細胞，屬於一般的呈獻途徑。\n- D. 錯：外源性抗原經 MHC class II 活化 CD4 T 細胞，屬於一般的呈獻途徑。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -143,9 +143,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：小鼠的 MHC 稱為 **H-2**：\n- **H2-K、H2-D、H2-L**：第一型 MHC，相當於人類的 HLA-A、-B、-C。\n- H2-A（I-A）、H2-E（I-E）：第二型 MHC。\n\n**選項分析**\n- A. 第一型 MHC ✔\n- B. 第二型 MHC：由 H2-A、H2-E 表達。\n- C. 第三型 MHC：包括補體成分和 TNF 等。\n- D. β2 microglobulin：由 MHC 以外的基因編碼。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -179,9 +179,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：專業型抗原呈獻細胞有**樹突細胞、巨噬細胞和 B 細胞**，它們能表現 MHC class II 和共刺激分子。巨噬細胞屬於先天免疫，吞噬病原後又把抗原呈獻給 T 細胞，是連結先天和適應性免疫的橋樑。\n\n**選項分析**\n- A. CD4 T 細胞：是接受抗原呈獻的細胞，不是呈獻者。\n- B. 嗜中性球：不屬於專業型抗原呈獻細胞。\n- C. 巨噬細胞 ✔\n- D. 肥大細胞：不屬於專業型抗原呈獻細胞。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -215,9 +215,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：\n- **Papain** 在樞紐區雙硫鍵的上方切割，產生 **2 個 Fab** 和 **1 個 Fc**。\n- **Pepsin** 在雙硫鍵的下方切割，產生 **1 個 F(ab')₂**，Fc 則被分解成小片段。\n- **2-mercaptoethanol** 打斷雙硫鍵，使抗體分開成 2 條重鏈和 2 條輕鏈。\n\n**選項分析**\n- A. Pepsin：產生 F(ab')₂。\n- B. Papain ✔\n- C. Mercaptoethanol：使抗體分開成重鏈和輕鏈。\n- D. Trypsin：不是常用來切割抗體的酵素。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -251,9 +251,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**培氏斑塊（Peyer's patches）** 位於小腸黏膜，覆蓋的上皮中有 **M 細胞**。M 細胞沒有吸收營養的功能，專門把腸道中的抗原和微生物運送到下方的淋巴組織，引發黏膜免疫和 IgA 反應。\n\n**選項分析**\n- A. 紅髓：位於脾臟，負責過濾老化的紅血球。\n- B. 副皮質：淋巴結中的 T 細胞區。\n- C. 培氏斑塊 ✔\n- D. 髓質：淋巴結中漿細胞和巨噬細胞所在的區域。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -287,9 +287,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：偵測病毒雙股 RNA 的模式識別受體：\n- **RIG-I–like receptors（RLR）**：包括 RIG-I、MDA5，在**細胞質**中偵測病毒 RNA，誘導第一型干擾素。\n- **TLR3**：在內體中偵測雙股 RNA。\n\n**選項分析**\n- A. TLR4：辨識 LPS。\n- B. NOD1：辨識肽聚醣的 iE-DAP 片段。\n- C. RLR ✔\n- D. CLR：辨識醣類，例如黴菌的 β-glucan。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -323,9 +323,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**濾泡樹突細胞**會分泌 **CXCL13**，吸引表現 **CXCR5** 的 naïve B 細胞和 Tfh 細胞進入濾泡。T 細胞則依靠 CCR7 和它的配體 CCL19、CCL21，被吸引到 T 細胞區。\n\n**選項分析**\n- A. CXCL13 ✔\n- B. CCL21：配體是 CCR7，吸引 T 細胞到 T 細胞區。\n- C. CCL19：配體是 CCR7，吸引 T 細胞到 T 細胞區。\n- D. CXCL8（IL-8）：吸引嗜中性球。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -360,9 +360,9 @@
    "media": [],
    "explanation": {
     "text": "**本題為分項給分：A、C 均算對。**\n\n**重點**：AID（activation-induced cytidine deaminase）會把 DNA 上的 cytidine 去胺基變成 uracil，引發**體細胞高度突變（SHM）**與**類別轉換（CSR）**。它只能作用在**單股 DNA**，例如基因轉錄時打開的 R-loop。\n\n**選項分析**\n- A. 錯（給分）：AID 不只在生發中心表現，生發中心以外活化的 B 細胞（如 extrafollicular 反應）也會表現，所以「只有」的說法過於絕對。\n- B. 正確：AID 缺陷會造成 hyper-IgM syndrome type 2（體染色體隱性遺傳）。\n- C. 錯（給分）：AID 只作用於單股 DNA，不作用於雙股 DNA。\n- D. 正確：CSR 和 SHM 都由 AID 啟動。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -409,9 +409,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**SHP-1** 是一種酪胺酸去磷酸酶。它被 CD22、FcγRIIB 等抑制性受體上的 ITIM 招募，把訊號分子去磷酸化，**負向調控** BCR 的訊號。\n\n**選項分析**\n- A. SHP-1 ✔\n- B. Lyn：酪胺酸激酶，負責磷酸化。\n- C. Syk：酪胺酸激酶，負責磷酸化。\n- D. Btk：酪胺酸激酶，負責磷酸化；突變時會造成 X 性聯無γ球蛋白血症。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -445,9 +445,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：TCR 複合體的 ITAM 位於 **CD3（γ、δ、ε）和 ζ 鏈**的細胞內區域。**Igα（CD79a）和 Igβ（CD79b）** 則是 **BCR** 複合體的訊號分子。\n\n**選項分析**\n- A. 正確：ITAM 由 Lck 激酶磷酸化而活化。\n- B. 正確：ITAM 位於 CD3 的細胞內區域。\n- C. 錯 ✔：Igβ 屬於 BCR 複合體，不屬於 TCR 複合體。\n- D. 正確：CD45 是去磷酸酶，可以調控 TCR 的訊號傳遞。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -481,9 +481,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**CD14** 是 LPS 的共受體，主要表現在**單核球和巨噬細胞**上，一般不會表現在 B 細胞上。\n\n**選項分析**\n- A. CD14 ✔\n- B. CD20：B 細胞的標記，是 rituximab 的作用標的。\n- C. CD40：表現在 B 細胞上，與 T 細胞的 CD40L 結合，幫助類別轉換。\n- D. CD45：所有白血球都會表現。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -517,9 +517,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：抗原與抗體的結合是**可逆的非共價結合**，作用力包括氫鍵、離子鍵（靜電作用）、凡得瓦爾力和疏水性交互作用。抗原與抗體之間不形成共價鍵。\n\n**選項分析**\n- ① 氫鍵、③ 離子鍵、④ 凡得瓦爾力、⑤ 疏水性交互作用：都是影響結合的作用力。\n- ② 共價鍵：不參與抗原抗體結合。\n\n所以答案是 ①③④⑤，選 C ✔",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -553,9 +553,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：Ficoll-Hypaque 的比重約 1.077。離心後，比重較大的紅血球和顆粒球沉到底部，比重較小的**單核細胞**（淋巴球和單核球）停留在血漿和 Ficoll 的交界面，形成白色的細胞層。這是利用**比重梯度**分離細胞。\n\n**選項分析**\n- A. 錯：不是利用細胞吞噬同位素。\n- B. 正確 ✔\n- C. 錯：不是利用細胞釋放 ATP。\n- D. 錯：不是依細胞大小過濾分離。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -589,9 +589,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：慢性肉芽腫病（CGD）病人的 NADPH oxidase 有缺陷，無法產生呼吸爆發，**NBT 試驗**時不能把黃色的 NBT 還原成藍黑色的 formazan。現在也常用流式細胞儀的 DHR 試驗來檢測。\n\n**選項分析**\n- A. Mixed lymphocyte culture：評估 T 細胞對異體細胞的反應。\n- B. NBT 試驗 ✔\n- C. Frustrated phagocytosis：吞噬細胞遇到太大而無法吞入的目標時，把內容物釋放到細胞外的現象，不是 CGD 的診斷方法。\n- D. MPO 染色：偵測骨髓過氧化酶，用於 MPO 缺乏症或白血病分型。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -625,9 +625,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：流式細胞儀檢測細胞存活率，是用 **PI、7-AAD** 等無法進入活細胞的染料，染**未固定**的細胞，只有細胞膜受損的死細胞會被染色。如果先用酒精固定，所有細胞膜都會被打通，就無法分辨死活。\n\n**選項分析**\n- A. 正確：單核球有 Fc 受體，可能非特異性結合抗體，要先阻斷。\n- B. 正確：可以分析嗜中性球的功能，例如 DHR 呼吸爆發試驗。\n- C. 錯 ✔：存活率檢測不需要、也不應該先用酒精固定。\n- D. 正確：前方散射光反映細胞大小，側向散射光反映細胞的顆粒性。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -661,9 +661,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**競爭型（阻斷型）ELISA** 是讓檢體中的抗體和帶標記的試劑抗體**競爭**同一個抗原位置。檢體中的抗體先結合上去後，會**立體阻礙**標記抗體結合，所以訊號越低，代表檢體中的抗體越多。\n\n**選項分析**\n- A. 錯：不是靠結合受體產生致敏反應。\n- B. 錯：中和反應是另一種功能性試驗。\n- C. 正確 ✔\n- D. 錯：PCR 是核酸檢驗，與 ELISA 無關。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -697,9 +697,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**Procalcitonin（PCT）** 在**細菌感染**時，受到內毒素和 IL-6 等刺激會大量上升；病毒感染時，IFN-γ 反而會抑制它。所以 PCT 對細菌性敗血症的專一性比 CRP 高，也常用來決定抗生素要不要使用或停用。\n\n**選項分析**\n- A. CRP：發炎、組織傷害、病毒感染時都會上升，專一性較低。\n- B. α1-antitrypsin：屬於急性期蛋白，但沒有專一性。\n- C. Procalcitonin ✔\n- D. Ceruloplasmin：屬於急性期蛋白，但沒有專一性。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -733,9 +733,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：流感嗜血桿菌 b 型的**多醣莢膜**（PRP）能阻止吞噬細胞和補體結合到菌體上，抵抗吞噬作用，是主要的致病因子。Hib 疫苗就是用莢膜多醣接合蛋白製成的。\n\n**選項分析**\n- A. 鞭毛：流感嗜血桿菌沒有鞭毛。\n- B. 脂多醣體：引起發炎反應，但不是抵抗吞噬的主要結構。\n- C. 多醣莢膜 ✔\n- D. 纖毛：負責附著在黏膜上。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -769,9 +769,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：ASO 的定量檢測以**比濁法**（免疫比濁或散射比濁）最精確，可以自動化並得到連續的數值。乳膠凝集試驗屬於半定量的方法，精確性較差。\n\n**選項分析**\n- A. 正確：感染後 1–2 週開始上升，3–5 週達到高峰。\n- B. 正確：約 15–20% 的急性風濕熱病人 ASO 不會上升，需要合併檢測 anti-DNase B。\n- C. 錯 ✔\n- D. 正確：皮膚中的膽固醇會使 streptolysin O 失去活性，所以皮膚感染後 ASO 通常沒有明顯上升，要改測 anti-DNase B。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -805,9 +805,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：EBV 抗體的出現時間：\n- **EA-D 抗體**：在**急性期**出現，之後數個月內消失。\n- VCA-IgM：急性期出現。\n- VCA-IgG：急性期出現，之後終身存在。\n- EBNA 抗體：在恢復期以後（數週到數月）才出現。\n\n**選項分析**\n- A. 正確：嗜異性抗體在發病第 2–3 週的陽性率最高，約 80–90%。\n- B. 正確：4 歲以下的兒童約一半以上嗜異性抗體呈陰性，要改測 EBV 特異性抗體。\n- C. 正確：間接免疫螢光法是測 EBV 特異性抗體的參考方法。\n- D. 錯 ✔：EA-D 抗體在急性期出現，不是恢復期。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -841,9 +841,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：麻疹病毒培養要用含有**活細胞或病毒顆粒**的檢體，例如喉頭或鼻咽拭子、尿液（尿路上皮細胞會排出病毒）、全血中的單核球，腦炎時可以用腦脊髓液。**血清**不含細胞，而且出疹後已含有中和抗體，最不適合做病毒培養，主要用來檢測抗體。\n\n**選項分析**\n- A. 尿液：適合做培養。\n- B. 腦脊髓液：腦炎時可以用來培養。\n- C. 喉頭拭子：適合做培養。\n- D. 血清 ✔：最不適合。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -877,9 +877,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**IL-33** 屬於 IL-1 家族的警報素（alarmin）。上皮細胞受損或肥大細胞活化時會釋放 IL-33，透過 ST2 受體直接活化 **Th2 細胞和 ILC2**，產生 IL-5、IL-13，促進第二型過敏反應。\n\n**選項分析**\n- A. IL-2：T 細胞生長因子。\n- B. IL-12：促進 Th1 分化。\n- C. IL-33 ✔\n- D. IFN-γ：屬於第一型免疫反應，會抑制 Th2。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -913,9 +913,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：Anti-GBM 抗體對抗的是第四型膠原蛋白 α3 鏈，這個抗原同時存在於**腎絲球**和**肺泡微血管**的基底膜。所以 Goodpasture 症候群的病人會同時出現腎絲球腎炎和肺出血。\n\n**選項分析**\n- A. 肝臟星狀細胞：與肝纖維化有關。\n- B. 肺泡微血管 ✔\n- C. 甲狀腺：自體抗體是抗 TPO、抗 Tg。\n- D. 胃主細胞：惡性貧血的自體抗體對抗的是**壁細胞**和內在因子。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -949,9 +949,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：乳膠可以引起兩種過敏反應：\n- **第一型**：對乳膠蛋白（Hev b）產生 IgE，可能出現蕁麻疹，甚至過敏性休克。\n- **第四型**：對橡膠製程中添加的化學物質產生遲發型的**接觸性皮膚炎**。\n\n乳膠**不會**經常誘發第二型（抗體攻擊細胞）過敏反應。\n\n**選項分析**\n- A. 是原因：長期戴乳膠手套會引起第四型過敏反應。\n- B. 是原因：乳膠手套導致的皮膚發炎稱為接觸性皮膚炎。\n- C. 不是原因 ✔\n- D. 是原因：乳膠可以引起第一型過敏反應。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -985,9 +985,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：鎳、銅、鉻等**金屬**屬於半抗原，與皮膚蛋白結合後被 T 細胞辨識，引起**接觸性皮膚炎**，屬於第四型（遲發型）過敏反應。\n\n**選項分析**\n- A. 細菌污染的水：引起的是感染，或內毒素造成的發炎反應。\n- B. 不相容的輸血：屬於第二型過敏反應。\n- C. 銅 ✔\n- D. 血清病：屬於第三型過敏反應（免疫複合體）。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1021,9 +1021,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：Goodpasture 症候群的病人會產生**抗基底膜（anti-GBM）抗體**，對抗第四型膠原蛋白 α3 鏈，攻擊腎絲球和肺泡的基底膜，屬於第二型過敏反應。免疫螢光可以看到沿著基底膜的線狀 IgG 沉積。\n\n**選項分析**\n- A. 錯：主要機制是抗體，不是毒殺型 T 細胞。\n- B. 正確 ✔\n- C. 錯：與自然殺手細胞無關。\n- D. 錯：免疫複合物屬於第三型過敏反應，免疫螢光呈顆粒狀沉積，例如 SLE。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1057,9 +1057,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**分子相似（molecular mimicry）** 是指微生物抗原的結構和自體抗原很像。免疫系統對抗微生物時，產生的抗體或 T 細胞會交叉攻擊自身組織。例子包括：\n- 鏈球菌 M 蛋白與心肌肌凝蛋白：引起風濕熱。\n- 曲狀桿菌的脂寡醣與神經節苷脂：引起格林-巴利症候群。\n\n**選項分析**\n- A. 錯：分子相似會破壞免疫耐受，不是增強。\n- B. 正確 ✔\n- C. 錯：遺傳突變是另一種致病機制，例如 AIRE、FOXP3 突變。\n- D. 錯：分子相似會活化自體反應性 T 細胞，不是減少。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1093,9 +1093,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**抗髓鞘抗體**（例如抗 MBP、抗 MOG）與**多發性硬化症**等中樞神經的去髓鞘疾病有關。\n\n**選項分析**\n- A. 惡性貧血：相關抗體是抗壁細胞抗體和抗內在因子抗體。\n- B. 類風濕性關節炎：相關抗體是 RF、anti-CCP。\n- C. 多發性硬化症 ✔\n- D. 重症肌無力：相關抗體是抗 AChR 抗體。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1129,9 +1129,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：ANCA 以間接免疫螢光法檢測，使用**乙醇固定**的嗜中性球：\n- **c-ANCA**（細胞質顆粒狀）：主要抗原是 **PR3**，見於肉芽腫併多發性血管炎（GPA）。\n- **p-ANCA**（核周型）：主要抗原是 **MPO**。MPO 帶正電，乙醇固定時會移動到帶負電的細胞核周圍，所以呈現核周型。見於顯微多發性血管炎（MPA）、嗜酸性肉芽腫併多發性血管炎（EGPA）。\n\n**選項分析**\n- A. 錯：MPO 抗體造成的是 p-ANCA。\n- B. ✔\n- C、D. 錯：MBP（myelin basic protein）是神經髓鞘的蛋白，不是嗜中性球的抗原，與 ANCA 無關。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1165,9 +1165,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：眼睛（前房、水晶體、角膜）、腦、睪丸、胎盤等部位有物理屏障，會表現 FasL，並分泌 TGF-β 等抑制性因子，所以外來物或移植物在這些部位**不易引起免疫反應**，稱為**免疫豁免區**。\n\n**選項分析**\n- A. 免疫豁免區 ✔\n- B、C、D. 免疫排斥區、免疫延遲區、免疫生成區都不是正式的免疫學名詞。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1201,9 +1201,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：補體媒介毒殺試驗（CDC）用於 HLA 交叉配對。把**受贈者的血清**加上**捐贈者的淋巴球**和補體，如果受贈者體內有對抗捐贈者 **HLA 抗原**的抗體，淋巴球就會被溶解，代表有發生排斥的風險。\n\n**選項分析**\n- A. 病原菌：不是檢測標的。\n- B. 補體：是加入的試劑，不是檢測標的。\n- C. HLA 抗原 ✔\n- D. 急性期蛋白：不是檢測標的。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1237,9 +1237,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**狄喬治症候群**是 22q11.2 缺失，造成第三、四咽囊發育不全，**胸腺缺失或發育不良**，T 細胞因此缺乏。完全型的病人可以用**胸腺組織移植**治療。\n\n**選項分析**\n- A. X 連鎖型無伽瑪球蛋白血症：BTK 缺陷造成 B 細胞缺乏，以靜脈注射免疫球蛋白（IVIG）補充。\n- B. 狄喬治症候群 ✔\n- C. 慢性肉芽腫：吞噬細胞缺陷，以預防性抗生素、IFN-γ 或造血幹細胞移植治療。\n- D. 選擇性 IgA 缺乏症：多數不需要治療。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1273,9 +1273,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**Trastuzumab** 是針對 **HER-2/neu** 胞外區的人源化單株抗體，用於 HER2 過度表現的乳癌和胃癌。它的作用是抑制 HER2 的二聚化和下游訊號，並透過 ADCC 殺死腫瘤細胞。補充：HER2 本身其實沒有已知的配體，它是和其他 HER 家族受體形成二聚體來傳遞訊號。\n\n**選項分析**\n- A. HER-2/neu ✔\n- B. p53：細胞內的抑癌蛋白，抗體無法作用。\n- C. K-ras：細胞內的訊號蛋白，抗體無法作用。\n- D. c-myc：細胞核內的轉錄因子，抗體無法作用。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:27:16+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1309,9 +1309,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**Sipuleucel-T** 是一種自體細胞免疫療法。先從病人的周邊血取出單核細胞（主要是**抗原呈獻細胞／樹突細胞**），在體外和 PAP-GM-CSF 融合蛋白一起培養，讓這些細胞活化並呈獻前列腺酸性磷酸酶（PAP），再打回病人體內，活化對抗攝護腺癌的 T 細胞。\n\n**選項分析**\n- A. T 細胞：是最後被活化的細胞，不是取出來培養的細胞。\n- B. NK 細胞：不是取出來培養的細胞。\n- C. 樹突細胞 ✔\n- D. 癌細胞：不是取出來培養的細胞。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1345,9 +1345,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：NK 細胞的受體分成兩類：\n- **活化型受體 NKG2D**：辨識壓力誘導蛋白 **MICA/MICB**、ULBP，這些蛋白常出現在腫瘤或受感染的細胞上。\n- **抑制型受體 CD94/NKG2A**：辨識 HLA-E，傳遞抑制訊號。\n\n**選項分析**\n- A. 正確：NK 細胞會辨識不表現 MHC class I 的腫瘤細胞（missing-self）。\n- B. 正確：NK 細胞分泌 granzyme 和 perforin 毒殺腫瘤細胞。\n- C. 正確：IL-2、IL-15 可以活化 NK 細胞。\n- D. 錯 ✔：辨識 MIC 的是 NKG2D，不是 NKG2A；NKG2A 傳遞的是抑制訊號。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1381,9 +1381,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：脂質體（liposome）可以包裹蛋白質或 DNA。它和細胞膜融合後，可以把抗原送進**細胞質**，經蛋白酶體分解，再經 **TAP** 運送到內質網，由 **MHC class I** 呈獻，活化**毒殺型 T 細胞**。這是脂質體作為疫苗載體的優點，所以「一般利用 MHC class II 呈獻」不是它的特性。\n\n**選項分析**\n- A. 是特性：可以包裹蛋白質或 DNA。\n- B. 不是特性 ✔\n- C. 是特性：可以活化毒殺型 T 細胞。\n- D. 是特性：抗原可以經由 TAP 運送到內質網。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1417,9 +1417,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**Covovax（Novavax）** 是以昆蟲細胞表現的**重組棘蛋白**製成的奈米顆粒疫苗，搭配 Matrix-M 佐劑，屬於次單位蛋白疫苗。\n\n**選項分析**\n- A. Spikevax：mRNA 疫苗。\n- B. Comirnaty：mRNA 疫苗。\n- C. Covishield：腺病毒載體疫苗。\n- D. Covovax ✔",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1453,9 +1453,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**HBsAg** 是 B 型肝炎**病毒的表面抗原**，不是腫瘤細胞表現的抗原。CEA、AFP 屬於胚胎性抗原，HER-2 是過度表現的生長因子受體，都屬於腫瘤相關抗原。\n\n**選項分析**\n- A. HBsAg ✔：不屬於腫瘤相關抗原。\n- B. CEA：大腸直腸癌等。\n- C. AFP：肝細胞癌、生殖細胞瘤。\n- D. HER-2：乳癌、胃癌。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1489,9 +1489,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：HCV 篩檢的第一步是用 **ELISA（或化學冷光法）偵測 anti-HCV 抗體**，主要是 IgG。陽性的人再做 HCV RNA 檢驗，確認是否為現症感染。\n\n**選項分析**\n- A. 最適合 ✔\n- B. 不適合：臨床上沒有常規的 HCV IgM 檢驗，HCV IgM 也無法可靠地區分急性和慢性感染。\n- C. 不適合：「非特異性抗原」的快篩無法診斷 HCV 感染。\n- D. 不適合：西方墨點法（或過去的 RIBA）是確認試驗，偵測的是抗體，不是抗原，也不用於篩檢。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1546,9 +1546,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**Branched DNA（bDNA）** 不放大標的核酸，而是用多層分支的探針結合在標的上，讓每個標的分子帶上大量的酵素標記，以**放大訊號**的方式定量。\n\n**選項分析**\n- A. Branched DNA ✔\n- B. NASBA：屬於標的擴增法。\n- C. RPA：屬於標的擴增法。\n- D. TMA：屬於標的擴增法。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1582,9 +1582,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：快速診斷方法講求即時、操作簡便、減少人為錯誤，但仍**必須設計內部控制組**（例如快篩試紙上的 control line），確認試劑和操作流程有效，避免偽陰性。\n\n**選項分析**\n- A. 適當：快速診斷具有時效性。\n- B. 最不適當 ✔\n- C. 適當：會盡可能簡化操作流程。\n- D. 適當：會盡可能減少前處理步驟中發生錯誤的風險。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1618,9 +1618,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**麻疹**的典型病程是：先發燒，加上咳嗽、流鼻水、結膜炎（3C）；接著在頰黏膜出現**柯氏斑點（Koplik spots）**，是帶紅暈的白色小點；之後從耳後、臉部開始出現**斑丘疹**，向下擴散到全身。\n\n**選項分析**\n- A. 腸病毒 A71 型：引起手足口病、疱疹性咽峽炎，口腔病灶是潰瘍。\n- B. 麻疹病毒 ✔\n- C. 輪狀病毒：引起腸胃炎。\n- D. 諾羅病毒：引起腸胃炎。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1654,9 +1654,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：病毒細胞培養的優點是可以觀察細胞病變（CPE）、得到有感染力的病毒，也能放大病毒量做後續研究，例如分型、抗藥性測試。缺點是**費時**（數天到數週）、需要人力和專業技術，所以**比分子診斷慢**，整體成本也不一定比較便宜。\n\n**選項分析**\n- A. 錯 ✔\n- B. 正確：可以藉由觀察 CPE 做初步診斷。\n- C. 正確：分離出的病毒具有感染性。\n- D. 正確：可以放大病毒量，供進一步檢驗。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1690,9 +1690,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：常見 HPV 檢測方法的原理：\n- **Hybrid Capture II**：用 RNA 探針與 HPV DNA 雜交，再放大訊號，是第一個獲得 FDA 核准的 HPV 檢測。\n- **APTIMA**：以 **TMA**（轉錄媒介擴增）偵測高危險型 HPV 的 **E6/E7 mRNA**，不是用 PCR 擴增 DNA。\n- **Cobas**：以 real-time PCR 偵測 DNA，並分出 HPV16、18 型。\n\n**選項分析**\n- A. 適當：HC II 用 RNA 探針與 HPV DNA 雜交。\n- B. 適當：HC II 是第一個獲 FDA 核准的 HPV 檢測。\n- C. 最不適當 ✔\n- D. 適當：Cobas 以 real-time PCR 進行基因分型。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1726,9 +1726,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：Acyclovir 必須先由**病毒的胸苷激酶（TK）** 進行第一次磷酸化才能活化。如果 TK 基因突變（缺失或改變受質專一性），藥物就無法活化，這是 HSV 對 acyclovir 產生抗藥性最常見的機轉。病毒 DNA 聚合酶的突變則比較少見。\n\n**選項分析**\n- A. 胸苷激酶 ✔\n- B. 核糖核苷酸還原酶：不是 acyclovir 抗藥性的主要原因。\n- C. RNA 聚合酶：HSV 是 DNA 病毒，與 acyclovir 抗藥性無關。\n- D. 神經胺酸酶：屬於流感病毒的酵素。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1767,9 +1767,9 @@
    ],
    "explanation": {
     "text": "**看圖與臨床**：唇周的成串水泡是典型的**唇疱疹（herpes labialis）**，多由 HSV-1 引起。圖中細胞廣泛變圓、腫大、折光性增加，散布整個視野，這是 HSV 典型的細胞病變。HSV 生長很快，接種後約 24–48 小時就會出現 CPE。\n\n**選項分析**\n- A. 229E 冠狀病毒：造成普通感冒，不會引起皮膚黏膜水泡。\n- B. 腺病毒：細胞變圓後聚集成葡萄串狀，出現較慢（數天），臨床以呼吸道、結膜炎為主。\n- C. 單純疱疹病毒 ✔\n- D. RSV：在 HEp-2 細胞中的特徵是形成**融合細胞（syncytia）**，臨床為下呼吸道感染。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1803,9 +1803,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**小腦症**與先天性感染有關，例如**茲卡病毒**、CMV、德國麻疹、弓蟲，和 EBV 無關。EBV 相關的疾病包括傳染性單核球增多症、伯奇氏淋巴瘤、鼻咽癌、霍奇金淋巴瘤，以及約 10% 的胃癌。\n\n**選項分析**\n- A. 感染性單核球症：與 EBV 有關。\n- B. 胃癌：約 10% 與 EBV 有關。\n- C. 伯奇氏淋巴瘤：與 EBV 有關。\n- D. 小腦症 ✔：與 EBV 比較無關。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1839,9 +1839,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：登革熱**初次感染**的檢驗時機：\n- **NS1 抗原**：發病後第 1–9 天，可以在**血液**中測到。\n- **IgM**：約第 3–5 天開始出現，**14 天內**大多可以在血液中測到。\n- IgG：初次感染時較晚才出現；二次感染時，IgG 會快速大量上升。\n\n**選項分析**\n- A. 錯：NS1 抗原是用血液檢體檢測，不是呼吸道檢體。\n- B. 錯：IgG 不是初次感染的急性期指標。\n- C. 正確 ✔\n- D. 錯：快篩的靈敏度受採檢時間影響，單一次陰性不能排除感染。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1875,9 +1875,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**Dolutegravir** 屬於**嵌入酶（integrase）** 鏈轉移抑制劑（INSTI），阻止病毒 DNA 嵌入宿主的染色體，是目前 HIV 治療的首選藥物之一。同類藥物還有 raltegravir、bictegravir。\n\n**選項分析**\n- A. RNA polymerase：不是 HIV 藥物的作用標的。\n- B. Reverse transcriptase：是 NRTI、NNRTI 的作用標的。\n- C. Integrase ✔\n- D. Protease：是蛋白酶抑制劑（-navir）的作用標的。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1911,9 +1911,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：腮腺炎病毒屬於副黏液病毒科，是負向單股 RNA 病毒，只有一種血清型。預防腮腺炎用的是 MMR 中的**減毒活疫苗**，**沒有去活化疫苗**。\n\n**選項分析**\n- A. 正確：屬於副黏液病毒科。\n- B. 正確：基因體是負向單股 RNA。\n- C. 正確：只有一種血清型。\n- D. 錯 ✔",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1947,9 +1947,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**HPV 疫苗**是以 L1 殼蛋白在酵母菌或昆蟲細胞中表現，自行組裝成**類病毒顆粒（VLP）**。VLP 的外形和真正的病毒一樣，但不含 DNA，所以沒有感染力。\n\n**選項分析**\n- A. A 型肝炎疫苗：去活化疫苗。\n- B. 人類乳突病毒疫苗 ✔\n- C. 德國麻疹疫苗：減毒活疫苗。\n- D. 日本腦炎疫苗：目前台灣使用的是嵌合型減毒活疫苗。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -1983,9 +1983,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：HPV 疫苗是由 **L1** 主要殼蛋白組成的 VLP，不是 E1。E1 是病毒的解旋酶，屬於非結構蛋白，不會組裝成病毒顆粒。\n\n**選項分析**\n- A. 適當：HBV 疫苗是 HBsAg 重組蛋白。\n- B. 適當：SARS-CoV-2 有 S 蛋白的 mRNA 疫苗。\n- C. 最不適當 ✔\n- D. 適當：注射型流感疫苗是去活化疫苗。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2019,9 +2019,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：Acyclovir 要靠病毒的胸苷激酶活化，對 **HSV-1、HSV-2、VZV** 效果很好。**EBV** 的激酶很難有效磷酸化 acyclovir，而且潛伏期的 EBV 不靠病毒的 DNA 聚合酶複製，所以臨床上 acyclovir **無法有效治療** EBV 感染，例如傳染性單核球增多症。\n\n**選項分析**\n- A. HSV-1：可以用 acyclovir 治療。\n- B. HSV-2：可以用 acyclovir 治療。\n- C. VZV：可以用 acyclovir 治療，需要較高的劑量。\n- D. EB 病毒 ✔",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2055,9 +2055,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**BK 病毒**潛伏在腎臟和泌尿道上皮。器官移植或骨髓移植後，病毒可能再活化，造成 **BK 病毒腎病變**或**出血性膀胱炎**，這時尿液和血漿中都可以測到病毒。會造成腦部病變（PML）的是另一種多瘤病毒 **JC 病毒**。\n\n**選項分析**\n- A. 適當：感染後常進入潛伏狀態。\n- B. 適當：器官移植後常造成病毒再活化。\n- C. 最不適當 ✔：腦部病徵是 JC 病毒造成的。\n- D. 適當：再活化後可以在尿液中測到病毒。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2091,9 +2091,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**天花病毒**唯一的宿主是人類，所以能藉由全球接種疫苗而根除。其他痘病毒多屬人畜共通：牛痘病毒的宿主是囓齒類（會傳給牛和人），猴痘病毒的宿主是囓齒類和靈長類，痘苗病毒則可以感染多種動物。\n\n**選項分析**\n- A. 痘苗病毒：可以感染多種動物。\n- B. 天花病毒 ✔\n- C. 猴痘病毒：屬於人畜共通。\n- D. 牛痘病毒：屬於人畜共通。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2127,9 +2127,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：腺病毒的早期蛋白 **E1A** 會結合並抑制 Rb，**E1B** 則會抑制 p53，兩者合作讓細胞持續增生，具有**轉型能力**，例如 HEK293 細胞就是由腺病毒 E1 轉型而來。\n\n**選項分析**\n- A. E1A ✔\n- B. E2：負責病毒 DNA 複製。\n- C. Fiber protein：負責與細胞受體 CAR 結合。\n- D. Core protein：與病毒 DNA 結合，負責包裝基因體。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2163,9 +2163,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：判讀這組結果：\n- HBsAg 陽性、total anti-HBc 陽性、**IgM anti-HBc 陰性**、anti-HBs 陰性 → **慢性 B 型肝炎**。如果是急性感染，IgM anti-HBc 應為陽性。\n- HAV IgG 陽性 → 過去曾感染 A 型肝炎或接種過疫苗，具有免疫力。\n\n**選項分析**\n- A. 急性 A 型肝炎：應有 HAV IgM 陽性。\n- B. 急性 B 型肝炎：IgM anti-HBc 應為陽性。\n- C. 隱匿性 B 型肝炎：HBsAg 陰性，但測得到 HBV DNA。\n- D. 慢性 B 型肝炎 ✔",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2199,9 +2199,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：Parvovirus B19 以紅血球前驅細胞上的 **P 抗原（globoside）** 為主要受體。天生缺乏 P 抗原的人（p 血型）對 B19 有自然抵抗力。\n\n**選項分析**\n- A. P antigen ✔\n- B. Lewis antigen：與諾羅病毒、幽門螺旋桿菌的附著有關。\n- C. DAF：是部分腸病毒（如 EV-D70、部分克沙奇病毒）的受體。\n- D. Glycophorin：是瘧原蟲（*P. falciparum*）入侵紅血球的受體之一。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2235,9 +2235,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：本題官方答案為 A：先做子宮頸抹片，抹片異常再以 HPV 分子檢測分流。補充：近年的國際指引和台灣的政策，已逐漸改成以 HPV 檢測作為主要的篩檢工具。\n\n**選項分析**\n- A. 最適當 ✔（依官方答案）\n- B. 錯：HPV 檢測最常用的是 PCR 和 Hybrid Capture，不是 NASBA。\n- C. 錯：分子檢測主要偵測 HPV DNA（常以 L1 區域設計引子），或 E6/E7 mRNA，不是 L1 RNA。\n- D. 錯：HPV 疫苗也能預防肛門癌、陰道癌、外陰癌、口咽癌；四價和九價疫苗還能預防生殖器疣。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:27:17+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2271,9 +2271,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：HPV 疫苗是用 **L1 殼蛋白**組成的類病毒顆粒，不是 E 蛋白。E 蛋白（E1、E2、E6、E7 等）屬於非結構蛋白。\n\n**選項分析**\n- A. 正確：HPV 6、11 型是低危險型，造成約 90% 的生殖器疣。\n- B. 有爭議：口咽癌主要由高危險型 **HPV 16** 型造成，6、11 型主要造成復發性呼吸道乳突瘤，不是口咽癌。本題官方答案只採 D。\n- C. 正確：多數人感染 HPV 後沒有明顯症狀。\n- D. 錯 ✔",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:27:17+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2307,9 +2307,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：B19 只在紅血球前驅細胞中複製，**一般的細胞培養無法分離**，臨床上用 PCR 和 IgM、IgG 抗體檢測來診斷。\n\n**選項分析**\n- A. 正確 ✔\n- B. 錯：B19 主要經**呼吸道飛沫**傳染，也可以經由輸血和胎盤傳染，不是糞口傳染。\n- C. 錯：沒有抗病毒藥物。胎兒出現水腫時，可以考慮子宮內輸血。\n- D. 錯：目前沒有 B19 疫苗。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2343,9 +2343,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：HBV 的 DNA **可以嵌入宿主的染色體**。這種嵌入不是病毒複製必需的步驟，但會促進肝細胞癌的形成，嵌入的 S 基因也可以持續產生 HBsAg。\n\n**選項分析**\n- A. 適當：病毒顆粒內是部分雙股 DNA。\n- B. 適當：進入宿主細胞核後會形成 cccDNA。\n- C. 適當：複製時會產生前基因體 RNA（pgRNA），再反轉錄成 DNA。\n- D. 最不適當 ✔",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2379,9 +2379,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：HSV-1 和 HSV-2 造成的細胞病變（細胞變圓、腫大、形成融合細胞）**非常相似，無法明確區分**。區分兩型要用型別特異性的單株抗體做免疫螢光染色、PCR 分型，或用 gG-1、gG-2 抗原做血清學檢測。\n\n**選項分析**\n- A. 適當：可以根據對 gG 的特異性抗體區分兩型。\n- B. 適當：兩者都能在 HEp-2、HDF 等細胞株中培養。\n- C. 適當：常用免疫螢光染色區分。\n- D. 最不適當 ✔",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2415,9 +2415,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：漢他病毒（現在分類為布尼亞病毒目的漢他病毒科）以表面醣蛋白 **Gn 和 Gc**（舊稱 G1、G2）結合細胞上的 β3 integrin 等受體。**S1 是冠狀病毒棘蛋白**的次單位，不是漢他病毒的蛋白。\n\n**選項分析**\n- A. 錯 ✔\n- B. 正確：病毒存在於囓齒類的唾液、糞便和尿液中。\n- C. 正確：排泄物乾燥後，可以隨空氣中的微粒傳播。\n- D. 正確：全世界都有，屬於人畜共通疾病。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2451,9 +2451,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**HCoV-OC43** 屬於 β 冠狀病毒，病毒顆粒上有**血球凝集素酯酶（HE）**，以 **9-O-乙醯化唾液酸**為受體，主要造成普通感冒。以 **DPP4** 為受體的是 **MERS-CoV**。\n\n**選項分析**\n- A. 適當：可以感染上呼吸道。\n- B. 適當：屬於 betacoronavirus。\n- C. 最不適當 ✔\n- D. 適當：病毒顆粒上有 HE 蛋白。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2487,9 +2487,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：輪狀病毒**沒有套膜**，對環境和酒精的抵抗力很強，**70% 酒精的消毒效果有限**，應該使用含氯漂白水或加強洗手。\n\n**選項分析**\n- A. 適當：病人的糞便中有大量具感染性的病毒顆粒。\n- B. 適當：基因體是 11 段雙股 RNA，電泳時可以看到特徵性的條帶圖譜。\n- C. 最不適當 ✔\n- D. 適當：口服的減毒活疫苗可以引發良好的腸道黏膜 IgA 反應。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2523,9 +2523,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：流感病毒是少數在**細胞核**中進行 RNA 複製和轉錄的 RNA 病毒，它需要搶奪宿主 mRNA 的 5' cap（cap snatching）。在細胞質中形成「複製胞器」的，是冠狀病毒、腸病毒等正向 RNA 病毒。\n\n**選項分析**\n- A. 最不適當 ✔\n- B. 適當：外套膜上有 HA 和 NA。\n- C. 適當：M 基因片段經由剪接，同時產生 M1 和 M2 蛋白。\n- D. 適當：每段 RNA 都和 NP 蛋白及聚合酶複合體（PB1、PB2、PA）結合，形成 RNP。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2559,9 +2559,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：小 RNA 病毒科的傳染途徑不只糞口傳染：\n- 腸病毒、A 型肝炎病毒：糞口傳染。\n- 鼻病毒、EV-D68：**呼吸道飛沫**傳染。\n- EV-D70、克沙奇 A24：**接觸**傳染，引起急性出血性結膜炎。\n\n**選項分析**\n- A. 適當：病毒顆粒包裹一條正向單股 RNA。\n- B. 適當：克沙奇 A、B 型和 parechovirus 都屬於這一科。\n- C. 最不適當 ✔：糞口傳染不是唯一的傳染途徑。\n- D. 適當：腸病毒（如 EV-A71）耐胃酸，可以通過胃到達腸道。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2595,9 +2595,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：輪狀病毒的 **VP4** 是外殼上的棘突蛋白，負責**吸附細胞**；被胰蛋白酶切成 VP8* 和 VP5* 後，感染力會增強。造成腹瀉的主要因子是非結構蛋白 **NSP4**，它具有腸毒素的作用。\n\n**選項分析**\n- A. 正確 ✔\n- B. 錯：腹瀉的主因是 NSP4，不是 VP4。\n- C. 錯：造成幼兒腹瀉的主要是 **A 群**，不是 B 群。\n- D. 錯：治療以補充水分和電解質為主，不使用 ribavirin。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2631,9 +2631,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：HDV 是缺陷病毒，它的外套膜**直接借用 HBV 的 HBsAg**（L、M、S 三種形式），而且要靠 L-HBsAg 結合 NTCP 受體才能進入肝細胞。所以 **HBsAg 的突變**會直接影響 HDV 病毒顆粒的組裝和感染力。\n\n**選項分析**\n- A. HBsAg ✔\n- B. 錯：HDV 的核殼是由自己的 HDAg 組成，不是 HBcAg。\n- C. 錯：HDV 用宿主的 RNA 聚合酶 II 複製，不用 HBV 的聚合酶。\n- D. 錯：HDV 不需要 HBx 來調控複製。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2667,9 +2667,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：常見小 RNA 病毒與它們的受體：\n- Poliovirus：CD155（PVR）\n- EV-A71：SCARB2、PSGL-1\n- EV-D68：ICAM-5、唾液酸\n- **EV-D70：DAF（CD55）**、唾液酸\n- 鼻病毒 major group、克沙奇 A21：ICAM-1\n\n**選項分析**\n- A、B、C. 都是正確的配對。\n- D. 錯 ✔：EV-D70 的受體是 DAF，不是 ICAM-1。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2703,9 +2703,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：伊波拉病毒主要經由**直接接觸**病人或動物的血液、體液和分泌物傳播，例如照顧病人、處理遺體。它**不是經由空氣或氣膠傳播**。\n\n**選項分析**\n- A. 適當：屬於不分節的負向 RNA 病毒。\n- B. 適當：外套膜上有病毒醣蛋白構成的突起（peplomer）。\n- C. 適當：外套膜醣蛋白（GP）高度醣化，有助於逃避抗體。\n- D. 最不適當 ✔",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2739,9 +2739,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：這位病童住在登革熱流行的印尼，出現發燒、肌肉酸痛、關節痛和皮疹，檢驗發現**止血帶試驗陽性**、白血球和血小板下降，以及**血漿滲漏**的證據（白蛋白下降、血比容上升超過 20%），符合**登革出血熱**。\n\n**選項分析**\n- A. 拉薩熱：流行於西非，由囓齒類傳播。\n- B. 伊波拉出血熱：流行於非洲。\n- C. 登革出血熱 ✔\n- D. 屈公熱：以劇烈關節痛為主，較少出現血漿滲漏和嚴重的血小板下降。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2775,9 +2775,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**立百病毒（Nipah virus）** 的自然宿主是**果蝠**。人類可以經由吃到被果蝠唾液或尿液污染的水果、椰棗汁而感染，也可以經由接觸**生病豬隻**的分泌物感染（1998 年馬來西亞的大流行）。感染後會造成嚴重的腦炎，致死率很高。\n\n**選項分析**\n- A. 麻疹病毒：人傳人，不經動物傳播。\n- B. 副流感病毒：人傳人，不經動物傳播。\n- C. 人類偏肺病毒：人傳人，不經動物傳播。\n- D. 立百病毒 ✔",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2811,9 +2811,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：本洋病毒科就是布尼亞病毒（Bunyaviridae，現已升格為布尼亞病毒目），是有套膜、帶有**三段負向 RNA** 的病毒，會用 cap snatching 的方式合成病毒 mRNA。多數由蚊、蜱、白蛉傳播，但**漢他病毒是經由囓齒類傳播**，不是蟲媒。\n\n**選項分析**\n- A. 適當：具有套膜。\n- B. 適當：含有三段負向 RNA。\n- C. 適當：可以切割宿主 mRNA 的 5' cap 來合成病毒 mRNA。\n- D. 最不適當 ✔：並非全部都經由蟲媒傳播。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2847,9 +2847,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：用 Sanger 定序做 HIV 基因型抗藥性檢測，一般需要**病毒量至少 500–1,000 copies/mL**，才能成功擴增和定序。病毒量小於 100 copies/mL 時，通常無法偵測到突變。\n\n**選項分析**\n- A. 適當：出現抗藥性突變是病毒逃脫藥物抑制的機制之一。\n- B. 適當：一開始就感染到帶有抗藥性突變的病毒（傳播性抗藥），也會影響治療效果，所以建議在治療前先做抗藥性檢測。\n- C. 最不適當 ✔\n- D. 適當：基因型檢測比表現型檢測便宜，也比較快。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
@@ -2883,9 +2883,9 @@
    "media": [],
    "explanation": {
     "text": "**重點**：**目前沒有專門預防 HDV 的疫苗**。由於 HDV 必須依靠 HBV 才能感染，接種 **B 型肝炎疫苗**就可以間接預防 HDV。\n\n**選項分析**\n- A. 適當：被感染者會產生 anti-HDAg 抗體。\n- B. 最不適當 ✔\n- C. 適當：可能造成急性或慢性肝炎。與 HBV 同時感染多為急性；重疊感染在 HBV 帶原者身上，較容易變成慢性和重症。\n- D. 適當：HDV 的 RNA 在細胞核中，由宿主的 RNA 聚合酶 II 轉錄和複製。",
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewed_by": "teacher",
+    "reviewed_at": "2026-12-17T15:22:03+08:00"
    },
    "tags": {
     "chapter": null,
