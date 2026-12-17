@@ -34,8 +34,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**亞甲藍**是單一染劑的簡單染色法，菌體被染成**深藍色**，**背景則是淺藍色或接近無色**，不會呈淺綠色。它可以用來觀察腦脊髓液中的 *H. influenzae*、*N. meningitidis* 等細菌的形態，也可以看白喉桿菌的異染顆粒。\n\n**選項分析**\n- A、B、C. 正確。\n- D. 錯 ✔：背景不是淺綠色。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -70,8 +70,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- **焚化**能徹底破壞普利昂（prion）。\n- **濕熱**的穿透力比乾熱強，所需的時間和溫度都比較低。\n- **游離輻射**（γ 射線）可以用來處理導管、手套等拋棄式醫療器材。\n- **HEPA 濾網**能去除 **99.97%** 直徑 0.3 μm 以上的顆粒，但**無法**去除所有微生物，例如很小的病毒顆粒可能穿透。\n\n**選項分析**\n- A、B、C. 正確。\n- D. 錯 ✔：不能去除「所有」微生物。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -106,8 +106,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：*Salmonella* 和 *Shigella* 的**增菌培養液**：\n- **GN broth**：較適合 *Shigella*。\n- **Selenite broth**：適合 *Salmonella*。\n- **Tetrathionate broth**：適合 *Salmonella*。\n\n**Trypticase soy broth（TSB）** 是一般用途的營養培養液，**沒有選擇性**，不屬於增菌培養基。\n\n**選項分析**\n- A、B、D. 都是增菌培養基。\n- C. TSB ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -142,8 +142,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**線毛（fimbriae/pili）** 由 **pilin** 蛋白組成，比鞭毛**短而細**。\n- **一般線毛**：主要負責**黏附**宿主細胞，例如 UPEC 的 P 線毛。\n- **性線毛**：負責**接合作用**。\n\n細菌在液體中運動靠的是**鞭毛**。\n\n**選項分析**\n- A. 正確 ✔\n- B. 錯：一般線毛負責黏附，接合是性線毛的功能。\n- C. 錯：運動靠鞭毛。\n- D. 錯：線毛比鞭毛短而細。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -178,8 +178,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：Runyon 分類中，**光產色菌（photochromogen，第 I 群）** 包括 ***M. kansasii***、*M. marinum*。*M. kansasii* 的肺部疾病和結核病很像，常見於 HIV 和慢性肺病的病人。MAC 屬於**不產色菌**（第 III 群），雖然是 HIV 病人最常見的 NTM，但它不是光產色菌。\n\n**選項分析**\n- A. *M. kansasii* ✔\n- B. *M. haemophilum*：不產色，生長需要鐵。\n- C. MAC：屬於不產色菌。\n- D. *M. chelonae*：是快速生長型。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -214,8 +214,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***B. mallei*** 是 *Burkholderia* 屬中**唯一沒有運動性**的菌種，因為它沒有鞭毛。它是鼻疽的病原，和 *B. pseudomallei* 的親緣關係很近。\n\n**選項分析**\n- A. *B. pseudomallei*：有運動性。\n- B. *B. mallei* ✔\n- C. *B. cepacia* 複合群：有運動性。\n- D. *B. gladioli*：有運動性。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -250,8 +250,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***H. ducreyi*** 引起**軟性下疳**，在生殖器形成**疼痛性**潰瘍，常伴隨腹股溝淋巴結化膿。梅毒的硬性下疳則是無痛的。革蘭氏染色時，*H. ducreyi* 呈**魚群狀**排列。\n\n**選項分析**\n- A. *H. haemolyticus*：是上呼吸道的共生菌。\n- B. *H. ducreyi* ✔\n- C. *H. aphrophilus*（現名 *Aggregatibacter*）：屬於 HACEK 菌群。\n- D. *H. segnis*：是口腔的共生菌。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -286,8 +286,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***E. coli* O157:H7**（EHEC/STEC）的主要宿主是**牛**。**未煮熟的牛肉漢堡**、生乳和受污染的蔬菜是常見的感染來源，可能造成出血性腸炎，以及溶血性尿毒症候群（HUS）。\n\n**選項分析**\n- A. *S. pyogenes*：引起咽炎和皮膚感染。\n- B. *E. coli* O157:H7 ✔\n- C. 霍亂弧菌：經由受污染的水傳播。\n- D. *E. faecalis*：不是牛肉漢堡污染的常見病原。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -322,8 +322,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：痰液品質的評估（Bartlett 或 Murray-Washington 分級）：在低倍鏡（100X）下，**鱗狀上皮細胞 <10 個**、**嗜中性球 >25 個**，表示檢體來自下呼吸道，**品質良好**。如果鱗狀上皮細胞很多，表示檢體被口水污染，應該拒收或重新採檢。\n\n**選項分析**\n- A. 錯：嗜中性球太少。\n- B. 錯：鱗狀上皮細胞太多，表示被口水污染。\n- C. 正確 ✔\n- D. 錯：嗜中性球太少，鱗狀上皮細胞太多。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -358,8 +358,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：常見的**腹瀉病原菌**有 ***Salmonella*、*Campylobacter*、*Vibrio*、*Shigella***，以及致病性大腸桿菌、*C. difficile*。*Klebsiella* 和腸球菌是腸道的共生菌；*H. pylori* 會引起胃炎和消化性潰瘍，**不會**造成腹瀉。\n\n**選項分析**\n- B. ②③④⑤ ✔\n- A、C、D. 組合中含有不會引起腹瀉的菌。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -394,8 +394,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：用 **0.001 mL** 的定量接種環接種，長出 100 個菌落，換算成 100 × 1000 = **10⁵ CFU/mL**，而且只有**單一種菌**。這個結果符合**有意義的泌尿道感染**，應該進行**菌種鑑定和藥敏試驗**。\n\n**選項分析**\n- A. 錯：不是污染菌。\n- B. 正確 ✔\n- C. 錯：不是正常菌群。\n- D. 錯：不需要重新採檢。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -430,8 +430,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***Bacillus mycoides*** 的菌落非常有特色：扁平、向外擴散，呈**假根狀（rhizoid）** 或像毛髮一樣的放射狀，很像黴菌的菌落。\n\n**選項分析**\n- A. *B. cereus*：菌落大，呈毛玻璃狀，會溶血。\n- B. *B. thuringiensis*：菌落和 *B. cereus* 相似。\n- C. *B. anthracis*：不溶血，菌落呈「美杜莎頭」狀。\n- D. *B. mycoides* ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -466,8 +466,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：*M. leprae* 偏好**低溫**，主要侵犯**皮膚**和**周邊神經**（感染許旺細胞）。在潛伏的**靜默期（silent phase）**，菌在神經和皮膚中慢慢繁殖。最早出現、也最常見的病變是**皮膚**上感覺減退的色素脫失斑，之後才逐漸出現神經損傷。\n\n**選項分析**\n- A. 皮膚 ✔\n- B. 腦部：不是主要侵犯的部位。\n- C. 眼部：可能在病程後期受影響。\n- D. 肺部：不是主要侵犯的部位。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -502,8 +502,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**卡介苗**是用***牛型結核菌（M. bovis）*** 經過多次繼代培養、減毒後製成的活菌疫苗。\n\n**選項分析**\n- A. *M. bovis* ✔\n- B. *M. tuberculosis*：不是卡介苗的來源。\n- C. *M. avium*：不是卡介苗的來源。\n- D. *M. smegmatis*：不是卡介苗的來源。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -538,8 +538,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Runyon 分類**（非結核分枝桿菌）：\n- **I 群**：光產色菌，例如 *M. kansasii*、*M. marinum*。\n- **II 群**：暗產色菌，例如 *M. scrofulaceum*、*M. gordonae*。\n- **III 群**：不產色菌，例如 MAC。\n- **IV 群**：**快速生長菌**（7 天內長出菌落），例如 *M. abscessus*、*M. fortuitum*、*M. chelonae*。\n\n**選項分析**\n- D. IV 群 ✔\n- A、B、C. 都是生長緩慢的菌群。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -574,8 +574,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**一線抗結核藥物**：isoniazid（INH）、rifampicin（RMP）、pyrazinamide（PZA）、ethambutol（EMB）。**Kanamycin** 和 amikacin 屬於**二線**的注射藥物；依據 WHO 的新準則，kanamycin 已經不再建議使用。\n\n**選項分析**\n- A、C、D. 都是一線藥物。\n- B. Kanamycin ✔：不是一線藥物。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -610,8 +610,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**VRSA** 從腸球菌獲得了 ***vanA*** 基因群（位在 Tn1546 上），把細胞壁前驅物的末端從 **D-Ala-D-Ala 改成 D-Ala-D-Lac**，vancomycin 的結合力因此下降約 1000 倍。VISA 的機制則是細胞壁增厚。\n\n**選項分析**\n- A. 產生分解酵素：不是 VRSA 的機制。\n- B. 改變結合位 ✔\n- C. 改變細胞膜通透性：不是主要機制。\n- D. 外排幫浦：不是主要機制。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -646,8 +646,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**鏈球菌致熱性外毒素（SpeA、SpeC 等）** 屬於**超級抗原**，會引起**猩紅熱**的紅疹和**鏈球菌毒性休克症候群**，是 A 群鏈球菌的重要毒力因子。它們的基因主要由**溶源性噬菌體**攜帶（溶源性轉換），**不是**經由質體傳播。\n\n**選項分析**\n- A、C、D. 正確。\n- B. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -682,8 +682,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**類丹毒（erysipeloid）** 由 ***Erysipelothrix rhusiopathiae*** 引起，常見於接觸魚類、豬隻或家禽的職業族群，例如漁民和屠宰業者。手部會出現紫紅色、疼痛的局部病灶。這種菌是**對 vancomycin 天生抗藥**的革蘭氏陽性桿菌，在 TSI 中會產生 H₂S。\n\n**選項分析**\n- A. *Nocardia*：引起肺部和腦部感染。\n- B. *E. rhusiopathiae* ✔\n- C. *S. pyogenes*：引起**丹毒**（erysipelas），注意不要和類丹毒混淆。\n- D. *Listeria*：引起腦膜炎和敗血症。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -718,8 +718,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：腸球菌和 D 群鏈球菌（*S. bovis* 菌群）的膽汁七葉苷試驗都是陽性。區分兩者的方法：\n- **PYR 試驗**：腸球菌**陽性**，*S. bovis* **陰性**。\n- 6.5% NaCl 生長試驗：腸球菌能生長，*S. bovis* 不能。\n\n**選項分析**\n- A. PYR 試驗 ✔\n- B. Bacitracin：用於鑑定 A 群鏈球菌。\n- C. Lancefield 分群：兩者都屬於 D 群，無法區分。\n- D. CAMP 試驗：用於鑑定 B 群鏈球菌。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -754,8 +754,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：偵測 MRSA 的方法：\n- **cefoxitin 紙錠**或 MIC：是最主要的表現型檢測方法。\n- **含 cefoxitin 的顯色培養基**：用於篩檢。\n- **乳膠凝集法**偵測 PBP2a。\n- **PCR** 偵測 *mecA/mecC* 基因。\n\n免疫層析試紙（PBP2a lateral flow）雖然也有，但**不是臨床上主要使用**的方法。\n\n**選項分析**\n- A、B、D. 正確。\n- C. 不適當 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -790,8 +790,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：分枝桿菌的特性：\n- **嚴格需氧**。\n- 細胞壁結構屬於革蘭氏陽性型（但革蘭氏染色效果差），以**抗酸性**為特徵。\n- 結核菌的世代時間約 **18–24 小時**，生長很慢。\n- **16S rRNA 基因**定序（以及 *hsp65*、*rpoB*）可以用來鑑定分枝桿菌的菌種。\n\n**選項分析**\n- A. 最適當 ✔\n- B. 錯：是嚴格需氧菌，不是兼性厭氧。\n- C. 錯：不歸類為革蘭氏陰性菌。\n- D. 錯：約 18–24 小時才分裂一次。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -826,8 +826,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***Providencia*** 的**精胺酸雙水解酶、離胺酸脫羧酶、鳥胺酸脫羧酶都是陰性**，苯丙胺酸脫胺酶陽性；*P. rettgeri* 的尿素酶也是陽性。\n\n**選項分析**\n- A. *P. rettgeri* ✔\n- B. *K. aerogenes*：離胺酸和鳥胺酸陽性。\n- C. *S. sonnei*：鳥胺酸陽性。\n- D. *M. morganii*：鳥胺酸陽性。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -862,8 +862,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**囊狀纖維化**病人的慢性肺部感染，最具代表性的病原菌是**黏液型的 *P. aeruginosa***，它會大量產生藻酸鹽並形成生物膜。病程初期常見 *S. aureus* 和 *H. influenzae*，*Burkholderia cepacia* 複合群也很重要。\n\n**選項分析**\n- A. *H. influenzae*：常見於病程初期，但不是代表性的黏液型菌。\n- B. *K. pneumoniae*：不是代表性的病原菌。\n- C. *P. aeruginosa* ✔\n- D. 肺炎鏈球菌：不是代表性的病原菌。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -898,8 +898,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- ***N. gonorrhoeae***：只利用**葡萄糖**。\n- ***M. catarrhalis***：**不利用任何醣類**。\n\n所以**葡萄糖**就能區分兩者。兩者都不利用麥芽糖和乳糖，無法用來區分。\n\n**選項分析**\n- A. 葡萄糖 ✔\n- B. 麥芽糖：兩者都不利用。\n- C. 果糖：不用於這兩者的鑑別。\n- D. 乳糖：兩者都不利用。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -934,8 +934,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***Serratia marcescens*** 的特性：**吲哚陰性**、ONPG 陽性（乳糖延遲發酵）、蔗糖陽性、**DNase 陽性**、gelatinase 陽性、lipase 陽性、VP 陽性，部分菌株會產生紅色色素。\n\n**選項分析**\n- A、C、D. 都是它的特性。\n- B. 吲哚（＋）✔：不適當，應為陰性。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -970,8 +970,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：大多數 *E. coli* 能在 24 小時內發酵**山梨醇**，但 ***E. coli* O157:H7** **不發酵山梨醇**。在 **MacConkey-sorbitol（SMAC）** 培養基上，它的菌落呈**無色**，因此可以篩選出來，再用 O157 抗血清確認。加了 cefixime 和 tellurite 的 CT-SMAC 選擇性更好。\n\n**選項分析**\n- A. EMB：無法區分 O157:H7。\n- B. HE：無法區分 O157:H7。\n- C. CIN：用於 *Yersinia*。\n- D. MAC-SOR ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1006,8 +1006,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：會感染人類的巴斯德桿菌中，***P. pneumotropica***（現名 *Rodentibacter pneumotropicus*）是**尿素酶陽性**，來自囓齒類。最常見的 ***P. multocida*** 則是**尿素酶陰性**，吲哚陽性，經由貓狗咬傷感染。\n\n**選項分析**\n- A. *P. multocida*：尿素酶陰性。\n- B. *P. canis*：尿素酶陰性。\n- C. *P. stomatis*：尿素酶陰性。\n- D. *P. pneumotropica* ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1042,8 +1042,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：弧菌的特性：\n- **耐鹼**，能在 **pH 9** 左右的環境中生長。所以增菌時使用**鹼性蛋白腖水（APW，pH 8.4–8.6）**，TCBS 培養基的 pH 也約 8.6。\n- 兼性厭氧。\n- 有極鞭毛，鞭毛和運動性是致病因子。\n- 部分菌種有莢膜，例如 *V. vulnificus*、霍亂弧菌 O139。\n\n**選項分析**\n- A、B、D. 正確。\n- C. 錯 ✔：大部分弧菌能在 pH 9 下生存。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1078,8 +1078,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：*N. lactamica* 能利用**乳糖**，所以有 **β-半乳糖苷酶**，**ONPG 試驗陽性**。*N. meningitidis* 不能利用乳糖，ONPG 陰性。兩者都能利用葡萄糖和麥芽糖，也都能在 MTM 上生長。\n\n**選項分析**\n- A. 在 MTM 上生長：兩者都能生長，無法區分。\n- B. 硝酸鹽還原：兩者都是陰性，無法區分。\n- C. ONPG 試驗 ✔\n- D. 麥芽糖發酵：兩者都能發酵，無法區分。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1114,8 +1114,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：霍亂弧菌和 *Aeromonas hydrophila* 都是氧化酶陽性、吲哚陽性，也都能在不含鹽的培養液中生長。區分兩者的方法：\n- **精胺酸雙水解酶**：*A. hydrophila* **陽性**，霍亂弧菌**陰性**。\n- 對 **O/129** 的敏感性：弧菌多半敏感，*Aeromonas* 多半抗藥。\n- 在 TCBS 上的生長：弧菌能生長。\n\n**選項分析**\n- A. 氧化酶：兩者都是陽性，無法區分。\n- B. 精胺酸雙水解酶 ✔\n- C. 在 0% NaCl 中生長：兩者都能生長，無法區分。\n- D. 吲哚：兩者都是陽性，無法區分。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1150,8 +1150,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：*Proteus* 的特性：\n- **不發酵乳糖**，在 MacConkey 上菌落無色。\n- 會發酵葡萄糖，*P. vulgaris* 也能發酵蔗糖。\n- 會蔓延生長。\n- 尿素酶強陽性，容易形成鳥糞石結石。\n- *P. mirabilis* 是常見的泌尿道感染病原菌。\n\n**選項分析**\n- A、B、C. 正確。\n- D. 錯 ✔：*Proteus* 不發酵乳糖。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1186,8 +1186,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：*A. aphrophilus* 和 *A. actinomycetemcomitans* 都屬於 HACEK 菌群。區分兩者的方法：\n- ***A. aphrophilus***：**乳糖陽性**、蔗糖陽性、**觸酶陰性**。\n- ***A. actinomycetemcomitans***：**乳糖陰性**、蔗糖陰性、**觸酶陽性**。\n\n**選項分析**\n- A. 葡萄糖：兩者都能利用，無法區分。\n- B. 乳糖 ✔\n- C. 麥芽糖：不是主要的鑑別點。\n- D. 果糖：不是主要的鑑別點。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1222,8 +1222,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**XLD** 培養基含有木糖、乳糖、蔗糖，以**酚紅**為指示劑。*E. coli* 會發酵這些醣類產酸，所以菌落呈**黃色**。*Shigella* 不發酵木糖，菌落呈**紅色**；*Salmonella* 會使菌落呈**紅色帶黑心**（產生 H₂S）。\n\n**選項分析**\n- A. 紅色：是 *Shigella* 的菌落顏色。\n- B. 黃色 ✔\n- C. 綠色：不是 XLD 上的顏色。\n- D. 紫色：不是 XLD 上的顏色。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1258,8 +1258,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***B. pseudomallei*** 的特性：\n- **氧化酶陽性**。\n- **有運動性**。\n- **氧化**葡萄糖，不發酵。\n- 能在 **MacConkey** 上生長，菌落乾燥、有皺褶。\n- 對 gentamicin 和 colistin 抗藥，對 amoxicillin-clavulanate 敏感，這個組合可以作為鑑定的線索。\n\n**選項分析**\n- A. 錯：氧化酶陽性。\n- B. 正確 ✔\n- C. 錯：有運動性。\n- D. 錯：是氧化葡萄糖，不是發酵。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1294,8 +1294,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***P. multocida*** 的特性：\n- **革蘭氏陰性**球桿菌，觸酶陽性、氧化酶陽性。\n- **沒有運動性**。\n- 經由**動物咬傷或抓傷**感染。\n- **不能在 MacConkey 上生長**。\n\n**選項分析**\n- A. 錯：經由動物咬抓傷感染，不是經由食物或飲水。\n- B. 錯：沒有運動性。\n- C. 正確 ✔\n- D. 錯：是革蘭氏陰性菌，觸酶陽性。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1330,8 +1330,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- ***P. aeruginosa***：**有運動性**（極鞭毛），氧化酶陽性。\n- ***A. baumannii***：**沒有運動性**，氧化酶陰性。\n\n兩者都能在 42°C 下生長，也都能在 MacConkey 上生長，所以這兩項無法區分。\n\n**選項分析**\n- A. 在 42°C 生長：兩者都能生長，無法區分。\n- B. 運動性 ✔\n- C. 在 MacConkey 上生長：兩者都能生長，無法區分。\n- D. 水解 esculin：兩者都是陰性，無法區分。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1366,8 +1366,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：霍亂毒素的 B 次單元（5 個）和腸上皮細胞表面的 **GM1 神經節苷脂**結合。題目選項寫作 GM1 glycoprotein receptor，指的就是 GM1 受體。之後 A 次單元進入細胞，讓 cAMP 增加，造成**米湯樣的水瀉**。\n\n**選項分析**\n- A. LDL 受體：不是霍亂毒素的受體。\n- B. GM1 ✔\n- C. 類鐸受體：不是霍亂毒素的受體。\n- D. HDL 受體：不是霍亂毒素的受體。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1402,8 +1402,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：羊血中的 V 因子會被羊血中的 NADase 分解，而且紅血球沒有溶解，所以**需要 V 因子**的嗜血桿菌一般無法在羊血培養基上生長。***A. aphrophilus*** **不需要 X 因子和 V 因子**，所以可以在羊血培養基上生長。\n\n**選項分析**\n- A. *H. haemolyticus*：需要 X、V 因子。\n- B. *H. aegyptius*：需要 X、V 因子。\n- C. *A. aphrophilus* ✔\n- D. *A. segnis*：需要 V 因子。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1438,8 +1438,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：硝酸鹽還原試驗的判讀：\n1. 加入試劑 A、B 後**呈紅色**：表示有亞硝酸鹽，判定**陽性**。\n2. 如果**呈無色**，再加入**鋅粉**。鋅粉是**還原劑**，會把殘留的硝酸鹽還原成亞硝酸鹽：\n   - **呈紅色**：表示硝酸鹽還在，細菌沒有還原它，判定**陰性**。\n   - 仍然無色：表示硝酸鹽已經被還原成 N₂ 等產物，判定**陽性**。\n\n*B. fragilis* 的硝酸鹽還原試驗為陰性。\n\n**選項分析**\n- A. 錯：這個結果是陰性。\n- B. 錯：鋅粉是把**硝酸鹽**還原成亞硝酸鹽，不是結合亞硝酸鹽。\n- C. 錯：*B. fragilis* 為陰性。\n- D. 正確 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1481,8 +1481,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**CCFA 培養基**是 ***C. difficile*** 的選擇性培養基：cycloserine 和 cefoxitin 抑制雜菌，果糖是發酵的受質，指示劑是中性紅。*C. difficile* 的菌落呈**黃色、磨砂玻璃狀**，會散發**馬糞味**，在 UV 燈下發出**黃綠色螢光**。\n\n**選項分析**\n- A. *C. difficile* ✔\n- B、C、D. 都不是 CCFA 的目標菌。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1517,8 +1517,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**RPR** 和 VDRL 屬於**非螺旋體特異性**的梅毒試驗，偵測的是 **reagin 抗體**。這種抗體針對的是**心磷脂、卵磷脂和膽固醇**的複合物，這些脂質主要來自**受損的宿主細胞**，螺旋體本身也有少量。所以紅斑性狼瘡、懷孕、某些病毒感染等情況可能出現**生物性偽陽性**。\n\n**選項分析**\n- A. 人類細胞的物質 ✔\n- B. 梅毒螺旋體的表面抗原：是特異性試驗（例如 TPPA）偵測的對象。\n- C. 肺炎黴漿菌的黏附素：和 RPR 無關。\n- D. 立克次體的外膜蛋白：和 RPR 無關。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1553,8 +1553,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- **Weil 病**：重症的鉤端螺旋體病，由 *Leptospira* 引起。\n- **梅毒**：由 *T. pallidum* 引起。\n- **結核病**：由 *M. tuberculosis* 引起。\n- **Sodoku**：一種鼠咬熱，由 *Spirillum minus* 引起。\n\n**選項分析**\n- A. 錯：*Sporothrix* 引起孢子絲菌病。\n- B. 正確 ✔\n- C. 錯：肺炎黴漿菌引起非典型肺炎。\n- D. 錯：*M. leprae* 引起漢生病。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1589,8 +1589,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***Rickettsia prowazekii*** 會引起**流行性斑疹傷寒**，由**體蝨**傳播；復發的形式稱為 Brill-Zinsser 病。它是革蘭氏陰性的小桿菌，屬於**絕對細胞內寄生**，以二分裂法繁殖，**無法在血液培養基上生長**，所以不會有溶血現象。\n\n**選項分析**\n- A、B、C. 正確。\n- D. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1625,8 +1625,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***Chlamydia*** 是**絕對細胞內寄生菌**，必須用 **McCoy** 或 HeLa 等細胞培養，無法在血液培養基等人工培養基上生長。其他三種都能在血液培養基上生長。\n\n**選項分析**\n- A. *C. trachomatis* ✔\n- B、C、D. 都能在血液培養基上生長。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1661,8 +1661,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：在長波紫外光（365 nm）下：\n- ***C. difficile***：菌落發出**黃綠色（chartreuse）螢光**。\n- **產色素的 *Prevotella*、*Porphyromonas***：在產生黑色素之前，常發出**磚紅色**螢光。\n- ***Veillonella***：發出**紅色**螢光（但會很快褪去）。\n\n**選項分析**\n- A. *C. difficile* ✔\n- B、C、D. 都發出紅色系的螢光。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1697,8 +1697,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：和**黴漿菌**有關的試驗：\n- 在 **PPLO**、SP-4 等培養基上生長。\n- ***M. pneumoniae*** 的**紅血球吸附試驗**（hemadsorption）陽性，也能**還原 tetrazolium**。\n\n**Porphyrin 試驗**則用來判斷**嗜血桿菌**是否**需要 X 因子**：能自行合成紫質的菌（陽性）不需要 X 因子。\n\n**選項分析**\n- A、B、C. 都和黴漿菌有關。\n- D. Porphyrin 試驗 ✔：和黴漿菌最無關。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1733,8 +1733,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Weil 病**是**鉤端螺旋體病**的重症型，由 ***Leptospira interrogans***（例如 Icterohaemorrhagiae 血清型）引起。症狀有黃疸、腎衰竭和出血。人類因為接觸被**鼠尿**污染的水或土壤而感染，常在颱風、淹水之後發生。\n\n**選項分析**\n- A. *Treponema carateum*：引起品他病（pinta）。\n- B. *Borrelia garinii*：引起歐洲型萊姆病。\n- C. *L. interrogans* ✔\n- D. *Brachyspira aalborgi*：引起腸道螺旋體病。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1769,8 +1769,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：常見的 β-內醯胺酶抑制劑組合：\n- **Amoxicillin + clavulanic acid**（Augmentin）\n- Ampicillin + sulbactam（Unasyn）\n- Piperacillin + tazobactam\n- Ceftazidime + avibactam\n- Meropenem + vaborbactam\n\n**選項分析**\n- A. Clavulanic acid ✔\n- B. Sulbactam：搭配 ampicillin。\n- C. Avibactam：搭配 ceftazidime。\n- D. Vaborbactam：搭配 meropenem。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1805,8 +1805,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**OprD** 是綠膿桿菌外膜上的一種孔蛋白，是 **imipenem** 進入細胞的**專屬通道**。OprD 流失或突變，是綠膿桿菌對 **imipenem 抗藥**最常見的機制（對 meropenem 的影響較小）。\n\n**選項分析**\n- A. Penicillin：綠膿桿菌對它天生抗藥。\n- B. Cefoxitin：綠膿桿菌對它天生抗藥。\n- C. Imipenem ✔\n- D. Aztreonam：抗藥性和 OprD 無關。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1846,8 +1846,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：這是**時間殺菌曲線**：\n- C 藥單獨使用：效果很小，曲線接近沒有加藥的對照組。\n- D 藥單獨使用：抑菌，菌量持平。\n- C + D 合併使用：菌量大幅下降。\n\n合併使用時，菌量比單獨使用最有效的藥物**減少 ≥2 log**，判定為**協同作用**。\n\n**選項分析**\n- A. 協同作用 ✔\n- B. 無效性作用：合併效果和單一藥物差不多。\n- C. 拮抗作用：合併效果反而變差。\n- D. 容忍作用：是 MBC 遠大於 MIC 的現象，不是藥物的交互作用。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1882,8 +1882,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：抑制細胞壁合成的藥物：\n- **D-cycloserine**：抑制 D-Ala 的消旋酶和連接酶。\n- **Bacitracin**：抑制脂質載體（bactoprenol）的去磷酸化回收。\n- **Teicoplanin**：屬於醣胜肽類，和 D-Ala-D-Ala 結合。\n\n**Clavulanate** 是 **β-內醯胺酶抑制劑**，本身的抗菌活性很弱，主要作用是保護和它合併使用的 β-lactam 不被分解。\n\n**選項分析**\n- A. Clavulanate ✔\n- B、C、D. 都抑制細胞壁合成。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1923,8 +1923,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**MIC** 是**沒有肉眼可見生長的最低藥物濃度**。第 1、2 孔（1、2 μg/mL）有細菌生長，第 3 孔（4 μg/mL）開始沒有生長，所以 MIC = **4 μg/mL**。\n\n**選項分析**\n- A. 1 μg/mL：有細菌生長。\n- B. 2 μg/mL：有細菌生長。\n- C. 4 μg/mL ✔\n- D. 8 μg/mL：不是最低的無生長濃度。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1960,8 +1960,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- **Levofloxacin**（fluoroquinolone）是殺菌型抗生素。\n- **Trimethoprim-sulfamethoxazole**：兩種藥物單獨使用時都是抑菌型，但**合併使用時**阻斷葉酸代謝的兩個步驟，通常被視為**殺菌型**。\n- Erythromycin 和 tetracycline 是抑菌型。\n\n本題原本的答案是 C，後來 **B、C 都給分**。\n\n**選項分析**\n- A. Erythromycin：抑菌型。\n- B. ✔（給分）\n- C. ✔（原答案）\n- D. Tetracycline：抑菌型。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1996,8 +1996,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**ESBL** 可以水解青黴素類、**第三代頭孢菌素**（例如 **cefixime**、ceftriaxone、cefotaxime、ceftazidime）、第四代頭孢菌素和 aztreonam。Ciprofloxacin、kanamycin、rifampin 都**不是 β-lactam**，ESBL 無法水解。\n\n**選項分析**\n- A. Cefixime ✔\n- B、C、D. 都不是 β-lactam。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2032,8 +2032,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：依照 CLSI 規範，*N. meningitidis* 的藥敏試驗：\n- 瓊脂稀釋法和紙錠擴散法：**MH 加 5% 羊血**。\n- 液體稀釋法：CAMHB 加 2.5–5% 溶血馬血。\n\n都要在 5% CO₂ 下培養，並且在**生物安全櫃**中操作。\n\n**選項分析**\n- A. 5% 羊血 ✔\n- B. 5% 溶血馬血：用於液體稀釋法。\n- C. 2% NaCl：用於葡萄球菌的 oxacillin 試驗。\n- D. 不含半胱胺酸的補充劑：不是腦膜炎雙球菌使用的添加物。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2068,8 +2068,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Colistin** 只對**革蘭氏陰性菌**有效，*S. aureus* 對它天生抗藥。治療 *S. aureus* 感染的藥物有 methicillin、oxacillin（對 MSSA），vancomycin（對 MRSA），部分 fluoroquinolones 也可以使用。\n\n**選項分析**\n- A. Colistin ✔：最不建議。\n- B、C、D. 都可用於治療 *S. aureus*。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2104,8 +2104,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**5-FC** 在真菌細胞內被胞嘧啶脫胺酶轉換成 5-FU，**干擾嘧啶代謝**，阻斷 DNA 和 RNA 的合成。\n\n**選項分析**\n- A. 5-FC ✔\n- B. Echinocandins：抑制細胞壁的葡聚醣合成。\n- C. Allylamines：抑制角鯊烯環氧酶，影響麥角固醇合成。\n- D. Griseofulvin：抑制微管和有絲分裂。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2140,8 +2140,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Isoniazid（INH）** 是前驅藥，要先被結核菌的 **KatG**（觸酶－過氧化酶）活化，之後抑制 **InhA**（烯醯基還原酶），**阻斷分枝菌酸的合成**。INH 抗藥性主要和 *katG* 或 *inhA* 的突變有關。\n\n**選項分析**\n- A. 抑制 RNA 聚合酶：是 rifampin 的作用。\n- B. 抑制分枝菌酸合成 ✔\n- C. 抑制蛋白質合成：例如胺基醣苷類。\n- D. 抑制 DNA 合成：例如 fluoroquinolones。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2176,8 +2176,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：常見的**醫療照護相關感染**主要有四大類：\n- **導管相關泌尿道感染**\n- **中心導管相關血流感染**\n- **呼吸器相關肺炎**\n- **手術部位感染**\n\n腦脊髓液感染（例如腦室引流相關感染）比較少見。\n\n**選項分析**\n- A、B、D. 都是常見的醫療照護相關感染。\n- C. 腦脊髓液感染 ✔：較不常見。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2212,8 +2212,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：這株菌的特徵：從腦脊髓液分離，在羊血培養基上**不生長**，在巧克力培養基上生長，是革蘭氏陰性的小桿菌，而且**需要 X 和 V 因子**。這符合 ***H. influenzae***。\n\n各種嗜血桿菌的需求：\n- *H. influenzae*：需要 X 和 V。\n- *H. parainfluenzae*：只需要 V。\n- *H. ducreyi*：只需要 X。\n- *H. parahaemolyticus*：只需要 V。\n\n**選項分析**\n- A. *H. influenzae* ✔\n- B、C、D. 生長因子需求不符。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2248,8 +2248,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**天生對 vancomycin 抗藥**的革蘭氏陽性菌有 ***Leuconostoc***、***Pediococcus***、部分 *Lactobacillus*、*Erysipelothrix*，以及 *E. gallinarum* 和 *E. casseliflavus*（*vanC*）。原因是它們的細胞壁前驅物末端是 D-Ala-D-Lac 或 D-Ala-D-Ser。\n\n**選項分析**\n- A. *Leuconostoc* ✔\n- B. *Abiotrophia*：對 vancomycin 敏感。\n- C. *Porphyromonas*：對 vancomycin 敏感，可以利用這點作為鑑定依據。\n- D. *Staphylococcus*：一般對 vancomycin 敏感。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2284,8 +2284,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：這株菌是觸酶陰性的革蘭氏陽性球菌，能在 **6.5% NaCl** 中生長，而且能**水解 esculin**，所以是**腸球菌**。使用抗生素後發生的院內泌尿道感染，最常見的就是 ***E. faecalis***。\n\n**選項分析**\n- A. *E. faecalis* ✔\n- B. *S. bovis*：不能在 6.5% NaCl 中生長。\n- C. *Gemella*：不符合這些特徵。\n- D. *S. aureus*：觸酶陽性。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2320,8 +2320,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：細菌性腦膜炎的主要病原菌：\n- ***H. influenzae***（尤其是 b 型）\n- **腦膜炎雙球菌**\n- **B 群鏈球菌**（新生兒）\n- 肺炎鏈球菌\n- *Listeria*\n\n**A 群鏈球菌**主要引起咽炎、皮膚軟組織感染和毒性休克，**很少**引起腦膜炎。\n\n**選項分析**\n- A、B、C. 都是腦膜炎的主要病原菌。\n- D. A 群鏈球菌 ✔：較少引起腦膜炎。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2356,8 +2356,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：抗真菌藥的分類和代表藥物：\n- **Polyene**：amphotericin B、nystatin。\n- **Azole**：fluconazole、voriconazole、posaconazole。\n- **Allylamine**：terbinafine、naftifine。\n- **Echinocandin**：caspofungin、micafungin、anidulafungin。\n\n**Flucytosine** 是**嘧啶類似物**，不屬於 azole。\n\n**選項分析**\n- A、C、D. 連結正確。\n- B. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2392,8 +2392,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：在腦脊髓液中，用乳膠凝集法或側流免疫層析法（LFA）偵測**莢膜多醣抗原**，就是**隱球菌抗原（CrAg）** 檢測，可以用來診斷隱球菌腦膜炎。***C. neoformans*** 和 ***C. gattii*** 都有莢膜多醣（glucuronoxylomannan, GXM），都會呈陽性。*C. gattii* 也可能感染免疫正常的人。\n\n**選項分析**\n- A. 麴菌：沒有莢膜多醣。\n- B. *C. gattii* ✔\n- C. *Blastomyces*：沒有莢膜多醣。\n- D. *Coccidioides*：沒有莢膜多醣。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2458,8 +2458,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：圖中的大分生孢子呈**紡錘形**，**壁厚、表面有鋸齒狀的刺**，有 6–10 個隔間，末端稍微變尖。這是 ***Microsporum canis*** 的典型形態。\n\n**選項分析**\n- A. *T. rubrum*：大分生孢子少見，呈鉛筆狀、平滑。\n- B. *T. mentagrophytes*：大分生孢子呈雪茄狀、平滑、薄壁。\n- C. *E. floccosum*：大分生孢子呈棍棒狀、平滑。\n- D. *M. canis* ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2494,8 +2494,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**皮癬菌**（*Trichophyton*、*Microsporum*、*Epidermophyton* 等）能分泌**角蛋白酶**，以皮膚、毛髮、指甲中的**角蛋白**作為營養來源，所以只感染這些角質化的組織。\n\n**選項分析**\n- A. 毛黴目：不以角蛋白為氮源。\n- B. 皮癬菌 ✔\n- C. 蟲黴目：不以角蛋白為氮源。\n- D. 蛙糞黴目：不以角蛋白為氮源。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2530,8 +2530,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**汗斑（花斑癬）** 由 ***Malassezia furfur*** 等嗜脂性酵母菌引起。直接鏡檢可以看到短菌絲和圓形酵母混在一起，呈「**義大利麵和肉丸**」的樣子。\n\n**選項分析**\n- A. *T. rubrum*：引起足癬、體癬。\n- B. *M. furfur* ✔\n- C. *Piedraia hortae*：引起黑色毛結節菌病。\n- D. *Hortaea werneckii*：引起黑癬。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2566,8 +2566,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***Pseudallescheria boydii***（無性型是 *Scedosporium apiospermum* 複合群）是**子囊菌門**的真菌，會形成閉囊殼（cleistothecia）。它是**真菌性足菌腫**的常見病原，會形成白色顆粒，也可能造成溺水後的肺部或腦部感染。\n\n**選項分析**\n- A. 接合菌門：例如毛黴菌。\n- B. 子囊菌門 ✔\n- C. 擔子菌門：例如隱球菌。\n- D. 不完全菌門：只用來歸類尚未發現有性世代的真菌；*P. boydii* 已知有性世代，屬於子囊菌。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2602,8 +2602,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**甲癬**的病原：\n- **皮癬菌**：*T. rubrum*（最常見）、*T. interdigitale*。\n- **酵母菌**：*Candida albicans*。\n- **非皮癬菌的黴菌**：*Scopulariopsis*、*Fusarium*、*Neoscytalidium* 等。\n\n***Blastomyces*** 是**雙形性真菌**，經由吸入感染，引起肺部和全身性的芽生菌病，不會引起甲癬。\n\n**選項分析**\n- A、B、C. 都可能引起甲癬。\n- D. *Blastomyces* ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2638,8 +2638,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：*C. neoformans* 的特性：\n- 存在於環境中（鴿糞），**不是**人體的正常菌叢。\n- 具有**多醣莢膜**。\n- 有**酚氧化酶**，在 **Niger seed（bird seed）agar** 上呈**褐色**菌落。\n- 主要引起肺部感染和腦膜炎，不會引起陰道炎。\n\n**選項分析**\n- A. 錯：不是正常菌叢。\n- B. 錯：會產生莢膜。\n- C. 正確 ✔\n- D. 錯：不會引起陰道炎。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2674,8 +2674,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**細菌性陰道病**是陰道菌叢失衡：乳酸桿菌減少，***Gardnerella vaginalis*** 和厭氧菌（例如 *Mobiluncus*、*Prevotella*）大量增加。診斷依據 **Amsel 標準**（線索細胞、pH >4.5、胺臭味試驗陽性、稀薄均勻的分泌物），或 **Nugent** 革蘭氏染色評分。\n\n**選項分析**\n- A. *G. vaginalis* ✔\n- B. 淋病雙球菌：引起子宮頸炎和尿道炎。\n- C. *H. ducreyi*：引起軟性下疳。\n- D. B 群鏈球菌：孕婦篩檢的對象，不是細菌性陰道病的病原。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2710,8 +2710,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**超級抗原**不需要經過抗原處理，就能直接把 MHC II 和 T 細胞受體的 Vβ 區段連結起來，非專一地活化大量 T 細胞，引起細胞激素風暴。常見的超級抗原有：\n- **葡萄球菌腸毒素**（SEA、SEB 等）\n- **TSST-1**\n- **鏈球菌致熱性外毒素**（SpeA、SpeC）\n\n**選項分析**\n- A. 表皮剝脫毒素 B：是蛋白酶，切割 desmoglein-1。\n- B. 葡萄球菌腸毒素 A ✔\n- C. 志賀毒素：抑制蛋白質合成。\n- D. 炭疽毒素：屬於 A-B 型毒素。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2746,8 +2746,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：*S. pyogenes* 可能引起：\n- 咽炎、膿痂疹、猩紅熱、壞死性筋膜炎、毒性休克症候群。\n- 感染後的併發症：**風濕熱**、**急性腎絲球腎炎**。\n\n**偽膜性腸炎**是 *C. difficile* 引起的。\n\n**選項分析**\n- A、C、D. 都可能由 *S. pyogenes* 引起。\n- B. 偽膜性腸炎 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2782,8 +2782,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：這株菌的特徵：兼性厭氧、**觸酶陽性**、**凝固酶陽性**、**耐受 6.5% NaCl**，從化膿的皮膚傷口分離。這符合 ***S. aureus***。它能耐高鹽，所以可以用甘露醇鹽培養基分離。\n\n**選項分析**\n- A. *S. aureus* ✔\n- B. 淋病雙球菌：是革蘭氏陰性雙球菌。\n- C. *B. cereus*：是桿菌，凝固酶陰性。\n- D. *C. perfringens*：是厭氧菌，觸酶陰性。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2818,8 +2818,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***H. pylori*** 是微需氧的螺旋形革蘭氏陰性菌。它利用強大的**尿素酶**中和胃酸，在胃黏膜中定殖，引起**慢性胃炎**和**消化性潰瘍**，也和胃癌、MALT 淋巴瘤有關。\n\n**選項分析**\n- A. *S.* Typhi：引起傷寒。\n- B. *Y. enterocolitica*：引起腸炎和假性闌尾炎。\n- C. *C. jejuni*：引起腸炎。\n- D. *H. pylori* ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2854,8 +2854,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：和**葡萄糖發酵**有關的試驗：\n- **KIA、TSI**：觀察醣類發酵產酸的情形。\n- **甲基紅（MR）試驗**：偵測葡萄糖經**混合酸發酵**產生的大量酸。\n- **VP 試驗**：偵測葡萄糖經**丁二醇發酵**產生的 acetoin。\n\n**吲哚試驗**偵測的是**色胺酸**被分解的情形，和醣類發酵無關。\n\n**選項分析**\n- A、C、D. 都和葡萄糖發酵有關。\n- B. 吲哚試驗 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2890,8 +2890,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：MALDI-TOF MS 的原理：雷射讓蛋白質離子化，產生以**帶正電荷**為主的離子，再依據飛行時間計算**質荷比（m/z）**。它**可以鑑定細菌、酵母菌，也可以鑑定黴菌**（需要適當的萃取方法和資料庫）和分枝桿菌，並且逐步應用在**菌株分型**和**抗藥性偵測**，例如偵測碳青黴烯酶的水解產物。\n\n**選項分析**\n- A、C、D. 正確。\n- B. 錯 ✔：可以鑑定真菌。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2926,8 +2926,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：糞便檢體應該在 1–2 小時內接種。如果無法立即處理，要**冷藏在 4°C**，或放進 **Cary-Blair 運送培養基**，以免雜菌過度生長、病原菌死亡。注意，*Shigella* 對低溫和酸都比較敏感。\n\n**選項分析**\n- A. 4°C 冰箱 ✔\n- B. 室溫：雜菌會過度生長。\n- C. 35°C 培養箱：雜菌會過度生長。\n- D. 厭氧運送培養基：除非要做厭氧培養，否則不需要。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
