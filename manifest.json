@@ -1,0 +1,88 @@
+{
+ "schema_version": "exambank-v1",
+ "updated_at": "2026-12-17T14:44:24+08:00",
+ "subjects": [
+  {
+   "code": "IMMUNO",
+   "name": "臨床血清免疫學",
+   "active_total": 399,
+   "exams": [
+    {
+     "file": "subjects/IMMUNO/2026-1.json",
+     "exam_id": "MT-2026-1-IMMUNO",
+     "year_roc": 115,
+     "year_ad": 2026,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 0,
+     "explanations": {
+      "approved": 0,
+      "draft": 1,
+      "none": 79
+     }
+    },
+    {
+     "file": "subjects/IMMUNO/2025-2.json",
+     "exam_id": "MT-2025-2-IMMUNO",
+     "year_roc": 114,
+     "year_ad": 2025,
+     "session": 2,
+     "question_count": 80,
+     "active_count": 79,
+     "media_count": 1,
+     "explanations": {
+      "approved": 0,
+      "draft": 3,
+      "none": 77
+     }
+    },
+    {
+     "file": "subjects/IMMUNO/2025-1.json",
+     "exam_id": "MT-2025-1-IMMUNO",
+     "year_roc": 114,
+     "year_ad": 2025,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 1,
+     "explanations": {
+      "approved": 0,
+      "draft": 1,
+      "none": 79
+     }
+    },
+    {
+     "file": "subjects/IMMUNO/2024-2.json",
+     "exam_id": "MT-2024-2-IMMUNO",
+     "year_roc": 113,
+     "year_ad": 2024,
+     "session": 2,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 0,
+     "explanations": {
+      "approved": 0,
+      "draft": 1,
+      "none": 79
+     }
+    },
+    {
+     "file": "subjects/IMMUNO/2024-1.json",
+     "exam_id": "MT-2024-1-IMMUNO",
+     "year_roc": 113,
+     "year_ad": 2024,
+     "session": 1,
+     "question_count": 80,
+     "active_count": 80,
+     "media_count": 1,
+     "explanations": {
+      "approved": 0,
+      "draft": 4,
+      "none": 76
+     }
+    }
+   ]
+  }
+ ]
+}
