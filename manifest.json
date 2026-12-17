@@ -1,6 +1,6 @@
 {
  "schema_version": "exambank-v1",
- "updated_at": "2026-12-17T14:51:23+08:00",
+ "updated_at": "2026-12-17T14:55:08+08:00",
  "subjects": [
   {
    "code": "IMMUNO",
@@ -63,8 +63,8 @@
      "media_count": 0,
      "explanations": {
       "approved": 0,
-      "draft": 1,
-      "none": 79
+      "draft": 80,
+      "none": 0
      }
     },
     {
