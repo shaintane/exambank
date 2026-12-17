@@ -196,9 +196,9 @@
    "exclude_reason": null,
    "stem": "下列何種蛋白質係由腎小管上皮細胞所製造？",
    "options": {
-    "A": "lbumin",
+    "A": "Albumin",
     "B": "β2-Microglobulin",
-    "C": "ence-Jones protein",
+    "C": "Bence-Jones protein",
     "D": "Uromodulin（Tamm-Horsfall protein）"
    },
    "answer": {
@@ -223,7 +223,20 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "lbumin",
+     "to": "Albumin",
+     "reason": "轉檔掉字：字首 A 遺失"
+    },
+    {
+     "field": "C",
+     "from": "ence-Jones",
+     "to": "Bence-Jones",
+     "reason": "轉檔掉字：字首 B 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-2-MOLECULAR-007",
@@ -423,7 +436,7 @@
    "stem": "糞便潛血檢測時可透過呈色劑的氧化而判別陽性反應，下列何種呈色劑的敏感度最高？",
    "options": {
     "A": "Guaiac",
-    "B": "enzidine",
+    "B": "Benzidine",
     "C": "o-Toluidine",
     "D": "Ehrlich aldehyde"
    },
@@ -449,7 +462,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "B",
+     "from": "enzidine",
+     "to": "Benzidine",
+     "reason": "轉檔掉字：字首 B 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-2-MOLECULAR-013",

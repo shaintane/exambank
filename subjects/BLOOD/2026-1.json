@@ -2333,7 +2333,7 @@
    "exclude_reason": null,
    "stem": "抗體篩檢結果如下表，則下列何種檢驗可確認其抗體種類？",
    "options": {
-    "A": "nti-C3d 單株抗人類球蛋白試驗（monoclonal anti-human globulin test）",
+    "A": "Anti-C3d 單株抗人類球蛋白試驗（monoclonal anti-human globulin test）",
     "B": "抗體鑑定試驗（antibody identification test）",
     "C": "交叉試驗（crossmatch）",
     "D": "紅血球凝集抑制試驗（hemagglutination-inhibition test）"
@@ -2365,7 +2365,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "nti-C3d",
+     "to": "Anti-C3d",
+     "reason": "轉檔掉字：字首 A 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2026-1-BLOOD-065",

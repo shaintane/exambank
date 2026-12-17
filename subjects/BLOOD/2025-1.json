@@ -18,7 +18,7 @@
    "options": {
     "A": "α-spectrin",
     "B": "β-spectrin",
-    "C": "nkyrin-1",
+    "C": "Ankyrin-1",
     "D": "Band 3"
    },
    "answer": {
@@ -49,6 +49,12 @@
      "from": "and",
      "to": "Band",
      "reason": "轉檔掉字：字首 B 遺失"
+    },
+    {
+     "field": "C",
+     "from": "nkyrin-1",
+     "to": "Ankyrin-1",
+     "reason": "轉檔掉字：字首 A 遺失"
     }
    ]
   },
@@ -851,8 +857,8 @@
    "exclude_reason": null,
    "stem": "藉由如下圖所示的細胞型態和peroxidase（PO）特殊染色，則初步診斷最可能是下列何者？",
    "options": {
-    "A": "cute myeloid leukemia",
-    "B": "cute lymphoblastic leukemia",
+    "A": "Acute myeloid leukemia",
+    "B": "Acute lymphoblastic leukemia",
     "C": "Chronic myeloid leukemia",
     "D": "Chronic lymphocytic leukemia"
    },
@@ -895,6 +901,18 @@
      "from": "hronic",
      "to": "Chronic",
      "reason": "轉檔掉字：字首 C 遺失"
+    },
+    {
+     "field": "A",
+     "from": "cute",
+     "to": "Acute",
+     "reason": "轉檔掉字：字首 A 遺失"
+    },
+    {
+     "field": "B",
+     "from": "cute",
+     "to": "Acute",
+     "reason": "轉檔掉字：字首 A 遺失"
     }
    ]
   },
@@ -1307,7 +1325,7 @@
    "stem": "圖中箭號所指細胞為何？",
    "options": {
     "A": "Metamyelocyte",
-    "B": "last",
+    "B": "Blast",
     "C": "Monocyte",
     "D": "Reactive lymphocyte"
    },
@@ -1338,7 +1356,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "B",
+     "from": "last",
+     "to": "Blast",
+     "reason": "轉檔掉字：字首 B 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-1-BLOOD-037",
@@ -1383,8 +1408,8 @@
    "exclude_reason": null,
    "stem": "下圖最可能是下列何種血液腫瘤病人的周邊血液抹片？",
    "options": {
-    "A": "cute myeloid leukemia",
-    "B": "cute lymphoblastic leukemia",
+    "A": "Acute myeloid leukemia",
+    "B": "Acute lymphoblastic leukemia",
     "C": "Chronic myeloid leukemia",
     "D": "Chronic lymphoid leukemia"
    },
@@ -1427,6 +1452,18 @@
      "from": "hronic",
      "to": "Chronic",
      "reason": "轉檔掉字：字首 C 遺失"
+    },
+    {
+     "field": "A",
+     "from": "cute",
+     "to": "Acute",
+     "reason": "轉檔掉字：字首 A 遺失"
+    },
+    {
+     "field": "B",
+     "from": "cute",
+     "to": "Acute",
+     "reason": "轉檔掉字：字首 A 遺失"
     }
    ]
   },
@@ -1603,7 +1640,7 @@
    "stem": "若血漿中含有coagulation inhibitor，則一小時混合反應之mixing APTT 檢驗結果（mixing APTT, 1hr），下列判讀何者正確？",
    "options": {
     "A": "Not corrected",
-    "B": "orrected",
+    "B": "Corrected",
     "C": "Within normal range",
     "D": "Shorter than normal range"
    },
@@ -1629,7 +1666,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "B",
+     "from": "orrected",
+     "to": "Corrected",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-1-BLOOD-045",
@@ -2565,10 +2609,10 @@
    "exclude_reason": null,
    "stem": "下表血型抗體鑑定之結果最可能為何？",
    "options": {
-    "A": "nti-C",
-    "B": "nti-Cʷ",
-    "C": "nti-Luᵃ",
-    "D": "nti-Fyᵇ"
+    "A": "Anti-C",
+    "B": "Anti-Cʷ",
+    "C": "Anti-Luᵃ",
+    "D": "Anti-Fyᵇ"
    },
    "answer": {
     "accepted": [
@@ -2597,7 +2641,32 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "nti-C",
+     "to": "Anti-C",
+     "reason": "轉檔掉字：字首 A 遺失"
+    },
+    {
+     "field": "B",
+     "from": "nti-Cʷ",
+     "to": "Anti-Cʷ",
+     "reason": "轉檔掉字：字首 A 遺失"
+    },
+    {
+     "field": "C",
+     "from": "nti-Luᵃ",
+     "to": "Anti-Luᵃ",
+     "reason": "轉檔掉字：字首 A 遺失"
+    },
+    {
+     "field": "D",
+     "from": "nti-Fyᵇ",
+     "to": "Anti-Fyᵇ",
+     "reason": "轉檔掉字：字首 A 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-1-BLOOD-071",

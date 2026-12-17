@@ -100,7 +100,7 @@
    "exclude_reason": null,
    "stem": "葉酸以下列何種形式於血液中輸送至細胞？",
    "options": {
-    "A": "ihydrofolate",
+    "A": "Dihydrofolate",
     "B": "Tetrahydrofolate",
     "C": "Methyl tetrahydrofolate",
     "D": "Methylene tetrahydrofolate"
@@ -127,7 +127,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "ihydrofolate",
+     "to": "Dihydrofolate",
+     "reason": "轉檔掉字：字首 D 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-1-BLOOD-004",
@@ -1219,7 +1226,7 @@
     "A": "Monocyte",
     "B": "Reactive lymphocyte",
     "C": "Promyelocyte",
-    "D": "last"
+    "D": "Blast"
    },
    "answer": {
     "accepted": [
@@ -1248,7 +1255,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "D",
+     "from": "last",
+     "to": "Blast",
+     "reason": "轉檔掉字：字首 B 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-1-BLOOD-035",
@@ -1447,9 +1461,9 @@
    "stem": "25 歲女性因貧血易生瘀青就醫，CBC 10^9/L，骨髓抹片染色如圖，依序回答",
    "options": {
     "A": "Chronic myeloid leukemia",
-    "B": "cute promyelocytic leukemia",
+    "B": "Acute promyelocytic leukemia",
     "C": "Chronic lymphocytic leukemia",
-    "D": "cute lymphoblastic leukemia"
+    "D": "Acute lymphoblastic leukemia"
    },
    "answer": {
     "accepted": [
@@ -1490,6 +1504,18 @@
      "from": "hronic",
      "to": "Chronic",
      "reason": "轉檔掉字：字首 C 遺失"
+    },
+    {
+     "field": "B",
+     "from": "cute",
+     "to": "Acute",
+     "reason": "轉檔掉字：字首 A 遺失"
+    },
+    {
+     "field": "D",
+     "from": "cute",
+     "to": "Acute",
+     "reason": "轉檔掉字：字首 A 遺失"
     }
    ]
   },
@@ -1536,7 +1562,7 @@
    "exclude_reason": null,
    "stem": "下列那種藥物最適合用於此病例？",
    "options": {
-    "A": "ytosine arabinoside",
+    "A": "Cytosine arabinoside",
     "B": "TRA（all-trans retinoic acid）",
     "C": "Tyrosine kinase inhibitor（Gleevec)",
     "D": "FLT3 inhibitor（midostaurin）"
@@ -1563,7 +1589,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "ytosine",
+     "to": "Cytosine",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-1-BLOOD-043",
@@ -1572,9 +1605,9 @@
    "exclude_reason": null,
    "stem": "下列四種口服抗凝血劑，何者主要不是抑制活化型第十凝血因子？",
    "options": {
-    "A": "abigatran",
+    "A": "Dabigatran",
     "B": "Rivaroxaban",
-    "C": "pixaban",
+    "C": "Apixaban",
     "D": "Edoxaban"
    },
    "answer": {
@@ -1599,7 +1632,20 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "abigatran",
+     "to": "Dabigatran",
+     "reason": "轉檔掉字：字首 D 遺失"
+    },
+    {
+     "field": "C",
+     "from": "pixaban",
+     "to": "Apixaban",
+     "reason": "轉檔掉字：字首 A 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-1-BLOOD-044",
@@ -1717,7 +1763,7 @@
    "stem": "有關factor XIII 的檢測，下列何者最適當？",
    "options": {
     "A": "Factor XIII 缺乏的病人會有APTT正常、PT 延長的現象",
-    "B": "lot solubility test 是目前臨床上唯一可以檢測 factor XIII的方法",
+    "B": "Clot solubility test 是目前臨床上唯一可以檢測 factor XIII的方法",
     "C": "正常人血液檢體所形成的clot 在5M Urea 溶液中反應，應在 2小時內溶解",
     "D": "可以使用1% monochloroacetic acid 或 2% acetic acid 進行 clot 溶解試驗"
    },
@@ -1743,7 +1789,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "B",
+     "from": "lot",
+     "to": "Clot",
+     "reason": "轉檔掉字：字首 C 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-1-BLOOD-048",

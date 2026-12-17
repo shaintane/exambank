@@ -1291,7 +1291,7 @@
    "exclude_reason": null,
    "stem": "下圖是某人嚴重感染時的周邊血抹片染色，下列何者最能敘述圖中白血球發生的異常狀況？",
    "options": {
-    "A": "lder-Reilly anomaly",
+    "A": "Alder-Reilly anomaly",
     "B": "May-Hegglin anomaly",
     "C": "toxic changes",
     "D": "megaloblastic change"
@@ -1323,7 +1323,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "A",
+     "from": "lder-Reilly",
+     "to": "Alder-Reilly",
+     "reason": "轉檔掉字：字首 A 遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-2-BLOOD-037",
