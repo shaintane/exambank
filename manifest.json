@@ -1,6 +1,6 @@
 {
  "schema_version": "exambank-v1",
- "updated_at": "2026-12-17T15:35:16+08:00",
+ "updated_at": "2026-12-17T15:38:32+08:00",
  "subjects": [
   {
    "code": "PATHO",
@@ -451,8 +451,8 @@
      "media_count": 1,
      "explanations": {
       "approved": 0,
-      "draft": 0,
-      "none": 80
+      "draft": 80,
+      "none": 0
      }
     },
     {
