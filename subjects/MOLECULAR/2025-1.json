@@ -2537,7 +2537,7 @@
     "A": "泰國型（THAI type）",
     "B": "菲律賓型（FIL type）",
     "C": "東南亞型（SEA type）",
-    "D": "右端缺失型（-α"
+    "D": "右端缺失型（-α3.7）"
    },
    "answer": {
     "accepted": [
@@ -2561,7 +2561,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "options.D",
+     "from": "右端缺失型（-α",
+     "to": "右端缺失型（-α3.7）",
+     "reason": "轉檔掉字：括號內容遺失"
+    }
+   ]
   },
   {
    "id": "MT-2025-1-MOLECULAR-071",

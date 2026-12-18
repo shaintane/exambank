@@ -34,8 +34,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：實際視野直徑 = 視野數（FN）÷ 物鏡倍率。目鏡的倍率已經包含在視野數的定義裡，所以不必再除以目鏡倍率。\n\n本題：20 ÷ 40 = **0.5 mm**。\n\n**選項分析**\n- A. 2：是 20 ÷ 10，誤把目鏡倍率當成除數。\n- B. 0.05：是 20 ÷ 400，誤用總倍率去除。\n- C. 20：直接把視野數當成答案。\n- D. 0.5 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -70,8 +70,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：視野直徑和放大倍率成反比；面積和直徑的平方成正比。\n\n本題：倍率變成原來的 4 倍，所以直徑變成 1/4，面積變成 (1/4)² = **1/16**。\n\n**選項分析**\n- A. 4：方向錯了，倍率越高，視野越小。\n- B. 1/4：這是直徑的變化，不是面積。\n- C. 16：方向錯了。\n- D. 1/16 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -106,8 +106,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**安尼線蟲**的人類感染多半來自生食海魚或魷魚（例如生魚片）。幼蟲會鑽進**胃壁**，引起劇烈的上腹痛。糞便裡找不到蟲卵，所以要靠**胃鏡**直接看到蟲體並夾出，才能確診和治療。\n\n**選項分析**\n- A. 蟯蟲：用透明膠帶肛門黏貼法診斷。\n- B. 麥地那線蟲：雌蟲從皮膚潰瘍處露出，可以直接看到。\n- C. 馬來絲蟲：抽血找微絲蚴。\n- D. 安尼線蟲 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -142,8 +142,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：瘧疾發燒的週期：\n- **三日瘧**（*P. malariae*）：每 **72 小時**一次。\n- 間日瘧、卵形瘧：每 48 小時一次。\n- 惡性瘧：週期不規則，大約 36–48 小時。\n\n**選項分析**\n- A. 三日瘧 ✔\n- B、D. 每 48 小時發燒一次。\n- C. 週期不規則。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -178,8 +178,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**衛氏肺吸蟲**寄生在肺部。可以在**痰液**中找到蟲卵；痰被吞下去之後，**糞便**裡也找得到。**胸部 X 光**會看到結節或空洞。寄生蟲感染時，白血球的變化是**嗜酸性球**增加，不是嗜中性球，所以檢查嗜中性球對診斷沒有幫助。\n\n**選項分析**\n- A、C、D. 對診斷都有幫助。\n- B. 嗜中性白血球檢查 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -214,8 +214,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：成熟囊體的核數：\n- **大腸阿米巴**（*E. coli*）：**8 個核**，偶爾更多。\n- 痢疾阿米巴：4 個核。\n- 梨形鞭毛蟲：4 個核。\n- 嗜碘阿米巴：1 個核，而且有明顯的肝醣泡。\n\n**選項分析**\n- A. 4 個核。\n- B. 1 個核。\n- C. 大腸阿米巴 ✔\n- D. 4 個核。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -250,8 +250,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：球蟲類的卵囊具有**抗酸性**，用**改良式抗酸染色**時會被染成**紅色**。這類球蟲包括 *Cystoisospora belli*（舊名 *Isospora belli*）、隱孢子蟲、環孢子蟲。\n\n**選項分析**\n- A. 三色染色：適合腸道原蟲的滋養體和囊體。\n- B. Giemsa 染色：適合血液寄生蟲。\n- C. 改良式抗酸染色 ✔\n- D. 伊紅染色：不是球蟲卵囊的常規染色。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -286,8 +286,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**采采蠅**（*Glossina*）傳播**非洲錐蟲**（*T. brucei gambiense* 和 *rhodesiense*），引起**非洲睡眠病**。\n\n其他寄生蟲的病媒：\n- 蟠尾絲蟲：蚋（黑蠅）。\n- 巴貝西亞原蟲：硬蜱。\n- 利什曼原蟲：白蛉。\n- 克氏錐蟲（Chagas 病）：錐蝽。\n\n**選項分析**\n- A. 岡比亞錐蟲 ✔\n- B、C、D. 病媒都不是采采蠅。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -322,8 +322,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：各種體液的蛋白質參考值：\n- **關節液**：約 **1–3 g/dL**，大約是血漿的 1/3。\n- 腦脊髓液：15–45 **mg/dL**。\n- 尿液：<150 mg/天。\n- 羊水：蛋白質含量低，會隨妊娠週數改變。\n\n**選項分析**\n- A、B、D. 蛋白質濃度都比 1–3 g/dL 低得多。\n- C. 關節液 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -358,8 +358,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- **尿液潛血試紙**是利用血紅素的**類過氧化酶**活性進行化學呈色，**不是免疫反應**。\n- 免疫法糞便潛血（FIT）使用抗人類血紅素抗體。\n- 自體抗體和抗精蟲抗體的檢測，本身就是抗原抗體反應。\n\n**選項分析**\n- A. 尿液潛血 ✔\n- B、C、D. 都使用免疫反應。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -394,8 +394,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：漿膜腔積液（例如腹水、肋膜液）的檢體分配：\n- **微生物**檢查：用**無菌、含肝素**（或不含抗凝劑）的容器。\n- **細胞計數**：用 **EDTA** 管。\n- 生化檢查：用肝素管或不加抗凝劑。\n\n本題的標準答案是肝素。EDTA 和檸檬酸鹽有抑菌作用，不適合做培養。\n\n**選項分析**\n- A. 肝素 ✔\n- B. 檸檬酸：有抑菌作用。\n- C. EDTA：有抑菌作用，用於細胞計數。\n- D. 不用添加：不是本題的標準答案。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -430,8 +430,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- 腦脊髓液的總蛋白參考值是 **15–45 mg/dL**，題目寫成 g/dL，**單位錯了**。\n- Pandy 試驗用石炭酸沉澱蛋白質。\n- 墨汁染色可以看到新型隱球菌的莢膜。\n- 腫瘤、感染、發炎常造成**滲出液**。\n\n**選項分析**\n- A、C、D. 正確。\n- B. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -466,8 +466,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Clinitest** 用**銅還原法**，可以檢測所有**還原糖**，例如葡萄糖、半乳糖、乳糖、果糖。\n- **抗壞血酸**（維生素 C）和 **cephalosporins** 等還原物質會造成**偽陽性**。\n- **蔗糖**是**非還原糖**，不會反應。\n\n**選項分析**\n- A. 半乳糖：是還原糖，會呈陽性。\n- B. 蔗糖 ✔\n- C、D. 是還原物質，會造成偽陽性。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -502,8 +502,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**清晨第一次尿液**在膀胱中停留最久，**濃縮**、偏酸，所以圓柱體、細胞等有形成分最多，也最不容易被破壞，最適合做尿沉渣檢查。24 小時尿液適合做定量分析；三杯尿液用來判斷出血或感染的部位。\n\n**選項分析**\n- A. 清晨第一次尿液 ✔\n- B. 24 小時尿液：用於定量分析。\n- C. 三杯尿液：用於定位。\n- D. 隨機尿液：比較稀，有形成分較少。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -538,8 +538,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：尿蛋白試紙利用的是**指示劑的蛋白誤差**：在固定的 pH（緩衝在 pH 3）下，**酸鹼指示劑**（例如 tetrabromophenol blue）與蛋白質（主要是**白蛋白**）結合後會變色。尿液**強鹼**時，可能造成偽陽性。\n\n**選項分析**\n- A. 重氮鹽呈色：用於膽紅素、亞硝酸鹽、白血球酯酶。\n- B. 單一酵素呈色：不是尿蛋白的原理。\n- C. 雙重酵素呈色：用於葡萄糖（GOD/POD）。\n- D. 酸鹼指示劑 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -574,8 +574,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：尿液潛血試紙利用血紅素和肌紅素的**類過氧化酶活性**：催化過氧化物分解，讓色原 TMB 氧化變色。高濃度的**維生素 C** 會造成偽陰性；漂白水等氧化劑會造成偽陽性。\n\n**選項分析**\n- A. 水解酶：不是。\n- B. 脫氫酶：不是。\n- C. 過氧化酶 ✔\n- D. 還原酶：不是。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -615,8 +615,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：圖中箭頭所指的是**透明圓柱體**。所有圓柱體都是在**腎小管**（主要是遠曲小管和集尿管）中形成的，基質是 **Tamm-Horsfall 蛋白**（uromodulin）。少量透明圓柱體可以出現在**運動後、脫水**等生理狀況，**不一定**代表腎臟疾病。\n\n**選項分析**\n- A. 錯：和細菌感染無關。\n- B. 正確 ✔\n- C. 錯：在腎小管形成，不是膀胱。\n- D. 錯：不一定和腎臟疾病有關。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -651,8 +651,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：尿酮體試紙用 **nitroprusside 反應**（Legal 試驗）：**乙醯乙酸**（加入甘胺酸後也包括丙酮）和硝普鈉反應，生成**紫色**。這個方法**不會**和 β-羥基丁酸反應。Ehrlich 試劑用來檢測尿膽素原。\n\n**選項分析**\n- A、B. 錯：Ehrlich 試劑用於尿膽素原。\n- C. 錯：顏色是紫色，不是綠色。\n- D. 正確 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -687,8 +687,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**維生素 C** 是強還原劑，對尿液檢驗的影響：\n- **銅還原法**（Benedict、Clinitest）：會造成**偽陽性**。\n- 試紙法的葡萄糖、潛血、膽紅素、亞硝酸鹽（這些都是氧化呈色反應）：會造成**偽陰性**。\n\n**選項分析**\n- A. Benedict 法 ✔\n- B. 錯：會造成偽陰性。\n- C、D. 錯：主要不是造成偽陽性。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -723,8 +723,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：尿糖試紙使用**雙酵素法**：\n1. **葡萄糖氧化酶**把葡萄糖氧化，產生葡萄糖酸和 H₂O₂。\n2. **過氧化酶**利用 H₂O₂ 氧化色原，產生顏色。\n\n這個方法**只對葡萄糖**有專一性。\n\n**選項分析**\n- A. ①③ ✔\n- B、C、D. 組合錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -759,8 +759,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：區分尿沉渣中外觀相似的成分：\n- **酵母菌**：有**出芽**的特徵，大小不一，**加醋酸不會溶解**。\n- **紅血球**：**加 2% 醋酸會溶解**。\n- **油滴**：折光性很強，大小差異大，可以用 Sudan 染色。\n\n**雙折光性**（在偏光顯微鏡下）是**脂肪中的膽固醇酯**（馬爾他十字）和部分結晶的特徵，酵母菌沒有。\n\n**選項分析**\n- A、B、D. 都是區分的方法。\n- C. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -795,8 +795,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：腎小管會**分泌 H⁺**來酸化尿液，所以最終尿液的 pH（平均約 6）**比腎絲球濾液**（pH 約 7.4，和血漿相近）**低**，也就是**氫離子濃度比較高**。\n\n其他選項的問題：\n- 尿液可以被濃縮或稀釋，比重和顏色**不一定**比濾液小或淡。\n- 腎小管會**再吸收蛋白質**，但尿液經過濃縮，濃度**不一定**比較低。\n\n**選項分析**\n- A、C、D. 「一定」的說法不成立。\n- B. 正確 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -831,8 +831,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：會讓糞便變**黑色**的原因：上消化道出血（黑便）、**鐵劑**、**鉍鹽**、**活性碳**。**Rifampin** 會讓尿液、淚液、汗水、糞便變成**橘紅色**，不是黑色。\n\n**選項分析**\n- A、B、D. 都會讓糞便變黑。\n- C. Rifampin ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -867,8 +867,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**乳糖不耐症**的病人無法分解乳糖，未吸收的**還原糖**進入糞便，所以用 **Clinitest**（銅還原法）檢測糞便中的還原物質，>0.5 g/dL 為異常。這個方法常用於嬰幼兒。\n\n**選項分析**\n- A. Clinitest ✔\n- B. APT 試驗：區分胎兒和母體的血紅素。\n- C. Löffler 亞甲藍染色：看糞便白血球。\n- D. 伊紅染色：不是用於乳糖不耐症。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -903,8 +903,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Fouchet 試劑**（三氯醋酸加三氯化鐵）會把**膽紅素氧化成膽綠素**，呈綠色，可以用於尿液或糞便的膽紅素檢測。\n- Watson-Schwartz 試驗：區分尿膽素原和紫質原。\n- Ehrlich 醛試劑：檢測尿膽素原。\n- APT 試驗：區分胎兒血紅素。\n\n**選項分析**\n- A、B、D. 都不是檢測膽紅素的方法。\n- C. Fouchet ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -939,8 +939,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**慢性支氣管炎**、**肺結核**、**肺膿瘍**、支氣管擴張症都會讓痰量明顯增加，甚至大量膿痰。**急性支氣管炎**初期多是乾咳，痰量少。本題的標準答案是 B。\n\n**選項分析**\n- A、C、D. 痰量明顯增加。\n- B. 急性支氣管炎 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -975,8 +975,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**心衰竭細胞**是吞噬了紅血球的**肺泡巨噬細胞**，細胞質內含有**血鐵質**（金褐色顆粒）。它見於肺鬱血（例如左心衰竭）或肺出血病人的痰液。血鐵質要用**普魯士藍**（Prussian blue）染色，會呈藍色；**甲基藍**不能用來染血鐵質。\n\n**選項分析**\n- A、B、C. 正確。\n- D. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1011,8 +1011,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Dittrich 氏栓子**的特徵：\n- 外觀：黃色或灰白色、乾酪狀的小顆粒，大小像針頭，壓碎後有**惡臭**。\n- 成分：細胞碎屑、**脂肪酸結晶**、細菌。\n- 見於：**支氣管擴張症**、肺膿瘍、肺壞疽。\n\nDittrich 氏栓子**不是鈣化物**。鈣化形成的是**支氣管結石**（肺石）。\n\n**選項分析**\n- A、C、D. 正確。\n- B. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1047,8 +1047,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：腦組織**缺氧**時，會改走**無氧糖解**，使腦脊髓液中的**乳酸**上升。腦脊髓液乳酸的臨床用途：\n- 監測腦部缺氧、缺血。\n- 鑑別細菌性和病毒性腦膜炎：細菌性腦膜炎的乳酸 >35 mg/dL；病毒性通常正常。\n\n**選項分析**\n- A. 葡萄糖：不是監測腦部缺氧的指標。\n- B. 膽固醇：不是監測腦部缺氧的指標。\n- C. 尿酸：不是監測腦部缺氧的指標。\n- D. 乳酸 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1083,8 +1083,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：腦脊髓液的採集：\n- 一般用**腰椎穿刺**，採集到**無菌、有蓋**的試管中，通常分成 3–4 管：\n  - 第 1 管：化學和免疫檢查。\n  - 第 2 管：微生物檢查。\n  - 第 3 管：細胞計數。\n- **不需要加抗凝劑**。\n- 應該儘快送檢：細胞在採集後約 **1 小時開始溶解**。\n\n**選項分析**\n- A、B、D. 正確。\n- C. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1119,8 +1119,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：測定胸水的 **pH** 時，檢體要像血液氣體分析一樣處理：用**肝素化**的注射筒，在**厭氧**的條件下採集，並**冰浴**送檢，以免 CO₂ 散失造成 pH 偏高。胸水 pH <7.2 時，表示可能是**膿胸**，需要引流。\n\n**選項分析**\n- A. 肝素 ✔\n- B. EDTA：不適合測 pH。\n- C. 不含抗凝劑：不適合測 pH。\n- D. NaF：用於血糖檢測。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1155,8 +1155,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：胸水的 **ADA（腺苷去胺酶）> 40 U/L**，而且以**淋巴球**為主，強烈提示**結核性肋膜炎**。ADA 主要來自活化的 T 淋巴球。淋巴瘤和類風濕性肋膜炎的 ADA 也可能偏高。\n\n**選項分析**\n- A. 肺結核 ✔\n- B. 肝炎：不符合。\n- C. 胰臟炎：胸水的特徵是澱粉酶升高。\n- D. 腎病症候群：造成漏出液。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1191,8 +1191,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：胸水 **LDH** 的意義：\n- 用於 **Light's criteria**（區分滲出液和漏出液）。符合以下任一項即為滲出液：\n  - 胸水 LDH / 血清 LDH > 0.6。\n  - 胸水 LDH 大於血清 LDH 正常上限的 2/3。\n  - 胸水蛋白 / 血清蛋白 > 0.5。\n- LDH 濃度越高，表示**肋膜發炎越嚴重**。\n\n區分真性和假性乳糜胸要看**三酸甘油酯**、**膽固醇**和**乳糜微粒**，不是 LDH。\n\n**選項分析**\n- A. 正確 ✔\n- B. 錯：乳糜胸要看三酸甘油酯等指標。\n- C. 錯：寄生蟲感染要看嗜酸性球。\n- D. 錯：乳糜胸要看三酸甘油酯。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1227,8 +1227,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：關節液中的**玻尿酸**由**滑膜細胞**（B 型、類纖維母細胞的滑膜細胞）分泌，讓關節液具有**高黏稠度**，有潤滑作用。關節發炎時，玻尿酸被分解，黏稠度會下降，可以用**拉絲試驗**和 Ropes 黏蛋白凝塊試驗評估。\n\n**選項分析**\n- A. 巨噬細胞：不分泌玻尿酸。\n- B. 滑膜細胞 ✔\n- C. 嗜中性白血球：不分泌玻尿酸。\n- D. 紅血球：不分泌玻尿酸。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1263,8 +1263,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：關節液很黏，計數前可以加入**玻尿酸酶**（約 0.05%，或少量粉末）分解玻尿酸，讓黏度下降，方便計數和過濾。稀釋關節液時**不能用醋酸**，因為醋酸會讓玻尿酸和蛋白質形成**黏蛋白凝塊**，反而讓細胞聚集；應該改用生理食鹽水，或含 saponin 的稀釋液。\n\n**選項分析**\n- A. 錯：醋酸會形成黏蛋白凝塊。\n- B. 錯：乳酸脫氫酶不會分解玻尿酸。\n- C. 錯：蒸餾水不會分解玻尿酸。\n- D. 玻尿酸酶 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1299,8 +1299,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：評估精液各個腺體的分泌功能：\n- **前列腺**：**鋅**、檸檬酸、酸性磷酸酶。\n- **儲精囊**：**果糖**。\n- **副睪**：α-葡萄糖苷酶、肉鹼。\n\n**選項分析**\n- A. 鐵：不是前列腺的標記。\n- B. 鋅 ✔\n- C. 鎂：不是前列腺的標記。\n- D. 錳：不是前列腺的標記。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1335,8 +1335,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Makler 計數盤**有 10×10 共 100 個小格，計數方式：\n- 一般計數**一排 10 格**的精蟲數，直接得到每毫升的百萬個數（×10⁶/mL）。\n- 精蟲數很少時，要把 **100 格全部計數**，以減少統計誤差，再換算濃度。\n\n**選項分析**\n- A. 放置時間過久：不是要計數 100 格的原因。\n- B. 精液太黏稠：不是要計數 100 格的原因。\n- C. 精蟲數不多 ✔\n- D. 檢體數不多：不是要計數 100 格的原因。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1371,8 +1371,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：精液的組成比例：\n- **儲精囊**分泌：約 **60–70%**（含果糖，呈鹼性）。\n- **前列腺**分泌：約 **20–30%**（呈酸性，含鋅、酸性磷酸酶、PSA）。\n- **精子**（來自睪丸和副睪）：約 **<5%**。\n- 尿道球腺：少量。\n\n本題的標準答案是 A（<5%；20%）。\n\n**選項分析**\n- A. ✔\n- B、C、D. 比例和標準答案不符。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1407,8 +1407,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- **驗孕**：常用**母親的尿液**驗 hCG（家用驗孕試紙），也可以抽血。\n- **唐氏症篩檢**：使用**母親的血清**，例如第一孕期的 free β-hCG 加 PAPP-A，或第二孕期的四指標篩檢（AFP、hCG、uE3、inhibin A）。羊水和臍帶血屬於**診斷性**的侵入性檢查，不是篩檢。\n\n**選項分析**\n- A. 錯：唐氏症篩檢不使用胎兒血液。\n- B. ✔\n- C. 錯：臍帶血是侵入性檢查。\n- D. 錯：羊水是侵入性檢查。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1443,8 +1443,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：正常懷孕時，hCG 在約 **8–10 週**達到**高峰**，之後逐漸下降並維持平穩。如果**超過 10 週後 hCG 仍持續上升**或異常偏高，要懷疑**妊娠滋養層疾病**，例如**葡萄胎**或絨毛膜癌。多胞胎和唐氏症胎兒的 hCG 也可能偏高。\n\n**選項分析**\n- A. 胎兒生長遲滯：不會讓 hCG 持續上升。\n- B. 胎兒生長快速：不會讓 hCG 持續上升。\n- C. 胎盤功能不佳：hCG 通常偏低。\n- D. 滋養層腫瘤 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1479,8 +1479,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：真核生物 mRNA 加工的順序：\n1. **5′ 端加帽**：RNA 長到約 20–30 nt 時進行，由 **guanylyltransferase** 加上 7-甲基鳥糞嘌呤帽。\n2. **剪接**：**U2AF** 辨識 3′ 剪接位附近的多嘧啶區，幫助 U2 snRNP 結合。\n3. **3′ 端切割和加尾**：CPSF 辨識 AAUAAA，**CstF** 結合下游富含 GU 的區域，然後切割並加上 poly(A)。\n\n所以順序是 ②→③→①。\n\n**選項分析**\n- B. ②③① ✔\n- A、C、D. 順序錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1515,8 +1515,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**胺醯-tRNA 合成酶**負責把正確的胺基酸接到對應的 tRNA 上。它有兩個步驟確保正確：\n1. **辨識**：活化位點辨識正確的胺基酸。\n2. **校正**：**editing pocket（校正位點）** 把接錯的胺基酸水解掉，例如 IleRS 會把誤接的 Val 切除。\n\n這種「雙重篩選」讓錯誤率降到約萬分之一。\n\n**選項分析**\n- A. 正確 ✔\n- B. D-loop：和 tRNA 的結構與辨識有關，但不負責校正。\n- C. CCA 端：是胺基酸接上去的位置，但不決定接哪一種胺基酸。\n- D. 18S rRNA：參與密碼子和反密碼子配對的監控，不負責胺基酸和 tRNA 的配對。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1551,8 +1551,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**限制酶**：\n- 主要來自**細菌**（原核生物），是細菌抵抗噬菌體的防禦系統，搭配甲基化酶保護自身的 DNA。\n- 常用的第 II 型限制酶會辨識特定的**迴文序列**。\n- 不同的酶有不同的最適溫度，例如 *Taq*I 是 65°C。\n- **RFLP** 必須使用限制酶。\n\n**選項分析**\n- A、B、C. 正確。\n- D. 錯 ✔：主要來自細菌，不是真核生物。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1587,8 +1587,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：AML 常見的重現性染色體異常：\n- **t(8;21)** *RUNX1::RUNX1T1*：常見於 M2。\n- **t(15;17)** *PML::RARA*：M3（APL）。\n- **inv(16) 或 t(16;16)** *CBFB::MYH11*：見於 **M4Eo**（骨髓單核球性白血病合併異常嗜酸性球）。\n- t(9;11) *KMT2A*：常見於 M5。\n\nt(12;21) *ETV6::RUNX1* 見於兒童的 **B-ALL**。\n\n**選項分析**\n- A. t(8;21)：主要見於 M2。\n- B. t(12;21)：見於兒童 B-ALL。\n- C. t(15;17)：見於 M3。\n- D. inv(16) ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1623,8 +1623,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：各種方法偵測**微量殘存疾病（MRD）** 的敏感度：\n- 傳統染色體分析：約 10⁻²（5%）。\n- FISH：約 10⁻²–10⁻³。\n- 流式細胞儀：約 10⁻⁴（次世代流式可達 10⁻⁵–10⁻⁶）。\n- **即時定量 PCR**：約 **10⁻⁵–10⁻⁶**，最靈敏。例如監測 *BCR::ABL1* 的轉錄本。\n\nNGS 和數位 PCR 也可以達到 10⁻⁶ 的敏感度。\n\n**選項分析**\n- A、B、D. 敏感度較低。\n- C. 即時定量 PCR ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1659,8 +1659,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**雙色雙融合 FISH**：*BCR* 用綠色探針標記，*ABL1* 用紅色探針標記。正常的細胞核中，紅色和綠色訊號各自**分開**。發生 t(9;22) 轉位後，*BCR* 和 *ABL1* 被**接在一起**，紅色和綠色訊號重疊，呈現**黃色**的融合訊號。\n\n**選項分析**\n- A. 綠色：代表正常的 *BCR*。\n- B. 紅色：代表正常的 *ABL1*。\n- C. 黃色 ✔\n- D. 螢光減弱或消失：不代表轉位。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1695,8 +1695,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**核酸污染**（例如 PCR 產物的氣溶膠、殘留的擴增產物）會讓原本陰性的檢體被擴增出訊號，造成**偽陽性增加**，品質指標上會看到**陽性率異常上升**，陰性對照也可能出現訊號。\n\n預防方法：\n- **單向工作流程**，分區操作：試劑準備區 → 檢體處理區 → 擴增區 → 分析區。\n- 使用 **UNG（dUTP）** 防污染系統。\n- 使用濾芯吸管尖。\n\n**選項分析**\n- A、B、D. 方向錯誤。\n- C. 陽性率增高 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1731,8 +1731,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：引子的設計原則：\n- 長度 18–25 nt，**GC 含量 40–60%**（可接受的範圍約 30–70%）。\n- 兩條引子的 Tm 值相近。\n- 避免**引子二聚體**和髮夾結構。\n- 3′ 端最好是 G 或 C（GC clamp），但**不要有連續 3–4 個以上的 G 或 C**，否則容易錯誤黏合，產生非特異性產物。\n- 即時 PCR 的產物長度最好不要太長，大約 **<150–200 bp**，最多不超過 400 bp。\n\n**選項分析**\n- A、B、D. 正確。\n- C. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1767,8 +1767,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：RNA 很容易被 RNase 分解：\n- 操作時要戴手套、口罩，使用**不含 RNase** 的耗材。\n- 萃取出的 RNA 溶在不含 RNase 的水或緩衝液中，保存在 **−70°C 以下**。\n- 檢體如果**無法立即處理**，應該**冷凍**，或加入 **RNA 保護劑**（例如 RNAlater、PAXgene 管）。**冷藏在 2–8°C 不能維持 RNA 的穩定**。\n\n**選項分析**\n- A、B、C. 正確（本題的標準答案）。\n- D. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1803,8 +1803,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- **SSCP**：把單股 DNA 在**非變性**的聚丙烯醯胺膠上電泳；序列不同，摺疊的構形就不同，泳動速度也不同。\n- **異源雙股移動分析（HMA）**：野生型和突變型的 DNA 混合黏合後，錯配會讓 DNA 彎曲，在**非變性**膠上跑得比較慢。\n- **雙去氧指紋分析（ddF）**：結合 Sanger 單一 ddNTP 反應和 SSCP。主要仍用非變性膠分析，但一般教科書把它歸類在**變性**定序膠，所以本題的標準答案是 ①③。\n\n**選項分析**\n- B. ①＋③ ✔\n- A、C、D. 組合錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1839,8 +1839,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**次世代定序**的原理：\n- **焦磷酸定序**：Roche 454。\n- **半導體（H⁺）偵測**：Ion Torrent。\n- **可逆式終止子**合成定序：Illumina。\n- 接合定序：SOLiD。\n\n**Sanger 定序**用 ddNTP 終止反應，再做毛細管電泳，屬於**第一代定序**。\n\n**選項分析**\n- A、B、C. 都應用在次世代定序。\n- D. Sanger 定序 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1875,8 +1875,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**FISH** 的探針長達數十到數百 kb，只能偵測**大片段**的變化，例如**基因擴增、缺失、轉位**，**無法**偵測單一鹼基的變異。Sanger 定序、NGS、ddF 都可以偵測 SNV。\n\n**選項分析**\n- A. FISH ✔\n- B、C、D. 都可以偵測單一核苷酸變異。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1911,8 +1911,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：PCR 的**特異性**主要取決於**引子的序列**（是否只和目標序列互補）和**黏合溫度**。變性溫度和延伸溫度主要影響**效率**；循環數太多會增加非特異性產物，但不是決定特異性的主因。\n\n**選項分析**\n- A、B、D. 主要影響效率，不是特異性的主要因素。\n- C. 引子序列 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1947,8 +1947,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**寡核苷酸陣列**（DNA 晶片）的原理：把多種菌種專一的探針固定在晶片上，讓檢體中被擴增並標記的目標序列（例如 16S rRNA 基因）和探針**雜交**，就可以**同時鑑定多種細菌**，也可以**直接用臨床檢體**檢測。判讀時只需要知道**探針所對應的已知序列**，**不需要完整的菌種序列**。\n\n**選項分析**\n- A、B、D. 正確。\n- C. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1983,8 +1983,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Rifampin 抗藥性**大約 **90% 同時伴隨 INH 抗藥**，所以常被當作 **MDR-TB**（同時對 INH 和 RIF 抗藥）的替代指標。Rifampin 的抗藥性約 95% 來自 ***rpoB*** 基因 81 bp 熱區（RRDR）的突變，可以用 **GeneXpert MTB/RIF** 快速偵測。\n\n**選項分析**\n- A. Pyrazinamide：不是 MDR-TB 的指標。\n- B. Rifampin ✔\n- C. Streptomycin：不是 MDR-TB 的指標。\n- D. Ethambutol：不是 MDR-TB 的指標。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2019,8 +2019,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：分子診斷的**偽陽性**多半來自**污染**，包括採檢時的環境或正常菌叢污染，以及實驗室的核酸污染。改善方法：\n- **嚴謹的無菌採檢**。\n- 分區、單向的工作流程。\n- 使用 UNG 防污染。\n- 設置陰性對照。\n\n其他選項的問題：\n- 先培養增菌再檢驗會增加污染菌，也失去分子檢測快速的優點。\n- 定序可以確認產物的身分，但如果產物本身來自污染，定序也無法排除。\n\n**選項分析**\n- A. 嚴謹的採樣操作 ✔\n- B、C、D. 無法有效改善偽陽性。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2055,8 +2055,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**PCR-RFLP**：先用 PCR **擴增特定基因片段**，再用**限制酶切割**擴增產物，最後電泳。突變如果造成限制酶切位**出現或消失**，切出來的片段大小就會不同。這個方法常用於 SNP 分型，例如 *MTHFR* C677T。\n\n**選項分析**\n- A. 正確 ✔\n- B. 錯：這是 **AFLP** 的原理。\n- C、D. 錯：這是 **VNTR、STR** 分析，或 rep-PCR。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2091,8 +2091,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**MALDI-TOF 質譜**是利用細菌的**蛋白質**（主要是核糖體蛋白）質譜指紋，和資料庫比對來鑑定菌種，**不分析核酸**。它快速、便宜，已經成為臨床微生物實驗室鑑定菌種的主流。\n\n**選項分析**\n- A. 飛行質譜 ✔\n- B、C、D. 都是核酸方法。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2127,8 +2127,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：真菌分子鑑定的**通用條碼**是 **ITS 區域**（ITS1-5.8S-ITS2），它的變異度高，可以分辨到**種**。18S 和 5.8S rRNA 基因太保守，鑑別力不足。**16S rRNA 基因**是用來鑑定**細菌**的。\n\n**選項分析**\n- A. 16S rDNA：用於細菌。\n- B. 18S rDNA：太保守。\n- C. 5.8S rDNA：太保守。\n- D. ITS ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2163,8 +2163,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**AmpErase（UNG，尿嘧啶-N-醣苷酶）** 防污染系統：\n- PCR 反應中用 **dUTP 取代 dTTP**，所以擴增產物都含有 U。\n- 下一次反應開始前，UNG 會**分解含 U 的舊擴增產物**（也就是污染源），但不會破壞檢體中正常的 DNA（含 T）。\n- UNG **對熱不穩定**，在第一次高溫變性時就會失去活性，不會破壞新產生的產物。\n\nUNG 的目的是**防止污染**，**不會增加擴增效率**。\n\n**選項分析**\n- A、B、D. 正確。\n- C. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2199,8 +2199,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：改善 PCR **非特異性產物**的方法：\n- 重新設計引子。\n- 調整條件：提高黏合溫度、調整 Mg²⁺ 濃度、減少循環數。\n- 使用 **hot-start** 聚合酶，避免室溫下引子錯誤黏合或形成引子二聚體。\n- Touchdown PCR。\n\n具有 **3′→5′ 外切酶活性**的聚合酶（例如 *Pfu*）是用來**校正**、提高**正確性**（降低錯誤率）的，不是解決非特異性擴增的主要方法。另外，它也可能分解引子的 3′ 端。\n\n**選項分析**\n- A、B、D. 都可以改善非特異性產物。\n- C. 最不適合 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2240,8 +2240,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：從電泳圖來判讀：\n- **第一輪**使用泛腸病毒引子 PAN1/PAN2，產物約 347 bp；同時加入內部控制引子 ICF/ICR，產物 196 bp。\n- **第二輪**使用腸病毒特異引子 EVSP1/EVSP2，產物 260 bp。兩輪反應合起來就是**巢式 RT-PCR**，所以 A 正確。\n- **C1** 在第一輪只有 347 bp 的帶，第二輪也有陽性帶，是**陽性對照**，所以 C 正確。\n- **C2** 和檢體 S1–S5 都出現 196 bp 的內部控制帶，所以 D 正確。\n- 泛腸病毒引子要能偵測**所有**腸病毒，必須設計在**高度保守**的區域（例如 5′ UTR），而不是低保守區。\n\n**選項分析**\n- A、C、D. 正確。\n- B. 最不適當 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2297,8 +2297,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**亨丁頓舞蹈症**：*HTT* 基因的 **CAG** 重複序列擴增（≥40 次就會完全外顯），轉譯出 **polyglutamine**（**麩醯胺酸**）鏈，形成有毒的蛋白質聚集。這個疾病屬於體染色體顯性遺傳，並有**預期現象**（父系遺傳時重複次數更容易增加）。\n\n**選項分析**\n- A. 丙胺酸：不是。\n- B. 半胱胺酸：不是。\n- C. 脯胺酸：不是。\n- D. 麩醯胺酸 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2333,8 +2333,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**部分 D 型**是 RhD 蛋白的部分抗原決定位置發生變化（通常是**細胞外**區域的胺基酸改變），這類病人可能產生抗 D 抗體。依照本題的標準答案，最常見的變異是 **G355S**（DNB 型，常見於歐洲人）。\n\n**選項分析**\n- A. G355S ✔\n- B、C、D. 不是本題的標準答案。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2369,8 +2369,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**遺傳性血色素沉著症**：*HFE* 基因的 **C282Y**（Cys282Tyr）同合子最常見，在北歐血統中占 80–90%。這個突變讓 HFE 蛋白無法和 β2-微球蛋白結合，hepcidin 減少，**腸道鐵吸收增加**。另一個常見的變異是 H63D。\n\n**選項分析**\n- A、B、C. 不是最常見的變異。\n- D. Cys282Tyr ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2405,8 +2405,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**A 型血友病**（第八因子基因 *F8*）的致病機轉：\n- **intron 22 倒位**：約占**重度**病人的 45%。\n- intron 1 倒位。\n- 點突變（最常見的一大類）、小片段插入或缺失、大片段缺失。\n\n這些分子機轉在**各個種族中大致相同**，亞洲人和白種人並沒有不同。\n\n**選項分析**\n- A、B、C. 正確。\n- D. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2441,8 +2441,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：*CYP2C9* 的變異型：\n- **\\*2**：R144C（Arg144Cys）。\n- **\\*3**：I359L（Ile359Leu），酵素活性**最低**。\n\n酵素活性：\\*1 > \\*2 > \\*3。Warfarin 被代謝得越慢，所需的劑量就越低，所以 **\\*3/\\*3 需要的劑量最低**。臨床上通常合併 *VKORC1* 的基因型來估算劑量。\n\n**選項分析**\n- A. 錯：\\*2 是第 144 個胺基酸 Arg 突變成 Cys。\n- B. 錯：\\*3 是第 359 個胺基酸 Ile 突變成 Leu。\n- C. 錯：\\*2 同合子需要的劑量不是最高。\n- D. 正確 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2477,8 +2477,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Tamoxifen** 是**前驅藥物**：\n- 它是選擇性雌激素受體調節劑，屬於**內分泌（荷爾蒙）治療**，可以競爭性地抑制雌激素和 ER 結合。\n- 在體內經 **CYP2D6**（主要）和 CYP3A4 代謝成活性**更強**的 **endoxifen**，對 ER 的親和力比原藥高約 100 倍。所以代謝後**療效反而更好**，不是更差。\n- **CYP2D6 慢代謝者**（例如 \\*4、\\*10；亞洲人常見 \\*10）產生的 endoxifen 較少，療效可能比較差。\n\n**選項分析**\n- A、C、D. 正確。\n- B. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2513,8 +2513,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**SSP-PCR**：每一組引子的 3′ 端只和特定的等位基因序列完全配對，才能擴增出產物；結果是看「有沒有擴增」。所以要提高解析度（區分更多等位基因），就要**增加更多種專一引子組合**。SSP 法**不使用探針**，使用探針的是 SSO 法。\n\n**選項分析**\n- A. 增加引子種類 ✔\n- B. 增加引子濃度：不會提高解析度。\n- C. 增加 DNA 濃度：不會提高解析度。\n- D. 增加探針數目：SSP 法不使用探針。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2549,8 +2549,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**SSO（序列特異性寡核苷酸探針）** 法：\n1. 先用 **PCR 擴增** HLA 基因（例如 exon 2、3）並加以標記。\n2. 和固定在試紙條或微珠上的多種探針雜交（反向點雜交，例如 Luminex）。\n\n所以這個方法**一定要先做 PCR**。SSO 法只能辨識和已知探針相符的序列，**無法發現新的等位基因**。它需要的檢體量很少，探針設計得越好，鑑別度就越高。\n\n**選項分析**\n- A. 錯 ✔\n- B、C、D. 正確。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2585,8 +2585,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：Jeffreys 在 1985 年發現：**小衛星（minisatellite，VNTR）DNA** 含有**共同核心序列** **GGGCAGGAXG**（X 為任一鹼基），和大腸桿菌的 chi 序列相似。用這段核心序列做探針，可以同時偵測多個 VNTR 位點，得到 **DNA 指紋**。\n\n註：選項 A、B 的原始資料轉檔後只剩「G」，內容遺失，但不影響判斷答案。\n\n**選項分析**\n- A、B. 原始資料內容遺失。\n- C. TATA：是啟動子的序列。\n- D. GGGCAGGAXG ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2621,8 +2621,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**同父異母的姊妹**共有同一個父親。男性只有**一條 X 染色體**，而且一定會完整傳給女兒，所以同父的姊妹**父系來源的 X 染色體完全相同**。比對 **X-STR**，就能有效判斷兩人是否同父。\n- 同父異母的姊妹沒有相同的 Y 染色體（女性沒有 Y）。\n- 體染色體的 STR 只能給出「半同胞」的機率，鑑別力較差。\n\n**選項分析**\n- A、B. 體染色體 STR 的鑑別力較差。\n- C. X 染色體 ✔\n- D. Y 染色體：女性沒有 Y 染色體。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2657,8 +2657,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：*EGFR* 的**敏感性突變**：\n- **exon 19 缺失**，例如 **delE746_A750**。\n- **exon 21 L858R**。\n\n這兩類約占 *EGFR* 突變的 85–90%，對第一和第二代 TKI（gefitinib、erlotinib、afatinib）反應很好。\n\n**抗藥性突變**：\n- **T790M**（exon 20）：對第一代 TKI 抗藥，可以改用 osimertinib。\n- D761Y：較少見的抗藥突變。\n\n**選項分析**\n- A. T790M：抗藥性突變。\n- B. L747S：較少見的抗藥性突變。\n- C. delE746_A750 ✔\n- D. D761Y：抗藥性突變。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2693,8 +2693,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**循環腫瘤 DNA（ctDNA）** 檢體的處理：\n- 使用 **EDTA** 管，並在 2–6 小時內分離血漿；或使用專用的**游離 DNA 保存管**（例如 Streck）。\n- **肝素會抑制 PCR**，不適合使用。\n- 優先使用**血漿**，不要用血清，因為血清在凝固過程中白血球會釋出基因體 DNA，稀釋腫瘤訊號。\n- 循環 DNA 是**短片段**（約 160–170 bp），要用**小片段**的萃取技術。\n- **全血**放久了，白血球會破裂，污染檢體，所以不適合長期保存。\n\n**選項分析**\n- A. 錯：肝素會抑制 PCR。\n- B. 錯：循環核酸是短片段。\n- C. 正確 ✔\n- D. 錯：全血不適合長期保存。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2729,8 +2729,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：常見的腫瘤標記：\n- **卵巢癌**：**CA 125**（以及 HE4）。\n- **乳癌**：CA 15-3。\n- 肝癌：AFP。\n- 胰臟癌、膽管癌：CA 19-9。\n- 大腸癌：CEA。\n\n**選項分析**\n- A、C、D. 配對正確。\n- B. 錯 ✔：CA 15-3 是乳癌的標記。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2765,8 +2765,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：偵測**基因擴增**（拷貝數增加）的方法：**FISH**（例如 HER2 的 ISH）、**定量 PCR**、**NGS**（拷貝數分析）、陣列 CGH、MLPA。**Sanger 定序**只能讀出**序列**，看不出拷貝數的多少，所以不適合用來偵測擴增。\n\n**選項分析**\n- A、B、C. 都可以偵測基因擴增。\n- D. Sanger 定序 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2801,8 +2801,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：HGVS 命名法中，「**c.**」代表**編碼 DNA** 的位置，從 ATG 的 A 開始算第 1 個核苷酸。**c.34G>A** 表示**第 34 個核苷酸**由 G 變成 A。第 34 個核苷酸位於第 12 個密碼子（34–36）的第一個鹼基，所以這個突變在蛋白質層次是 **p.G12S**（Gly12Ser），不是 Gly 變成 Ala（G12A 是 c.35G>C）。\n\n**選項分析**\n- A. 錯：「c.」是核苷酸的位置，不是胺基酸的位置。\n- B. 正確 ✔\n- C. 錯：c.34G>A 造成的是 G12S，不是 G12A。\n- D. 錯：位置錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2837,8 +2837,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**比較基因體雜交（CGH 或 aCGH）**：把腫瘤 DNA 和正常 DNA 用不同的螢光標記，再和染色體或陣列雜交，可以偵測整個基因體的**拷貝數變化**，包括**擴增和缺失**。缺失往往伴隨**異合子性喪失（LOH）**。\n\nCGH 的限制：\n- 不能偵測**平衡轉位**和倒位。\n- 不能偵測**點突變**（例如無意義突變、沉默突變）。\n- 不能偵測拷貝數不變的 LOH，例如單親二倍體（要用 SNP array 才能偵測）。\n\n**選項分析**\n- A. 錯：點突變偵測不到。\n- B. 錯：平衡轉位偵測不到。\n- C. 正確 ✔\n- D. 錯：點突變偵測不到。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2873,8 +2873,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**高危險型 HPV**（16、18 型等）幾乎是所有**子宮頸癌**的致病因素。它的 **E6** 蛋白會分解 **p53**，**E7** 蛋白會使 **Rb** 失去作用。HPV 也和肛門癌、口咽癌、陰莖癌有關。題目問的是「關係最密切」，答案是子宮頸癌。\n\n**選項分析**\n- A. 乳癌：關係不密切。\n- B. 子宮頸癌 ✔\n- C. 口腔癌：有關，但不是最密切。\n- D. 肝癌：主要和 B、C 型肝炎病毒有關。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
