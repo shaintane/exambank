@@ -60,8 +60,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：Lead II 的波形快速而**混亂不規則**，振幅和形狀不斷變化，**看不到清楚的 P 波、QRS 波和 T 波**，振幅還呈現漸大、漸小的扭轉變化。這是**多形性心室頻脈或心室顫動**。病人已經暈倒，屬於**無脈性的致命心律不整**，必須**立刻電擊去顫並進行心肺復甦術**。\n\n**選項分析**\n- A. 錯：心房顫動仍然有清楚的窄 QRS 波，只是 R-R 間隔不規則。\n- B. 正確 ✔\n- C. 錯：頸動脈按摩用於陣發性上心室頻脈（PSVT）。\n- D. 錯：不會因為休息而恢復。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -96,8 +96,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：用 **Lead I 和 aVF** 判斷心軸：\n- **I 正、aVF 正**：心軸在 **0° 到 +90°**，屬於**正常**（廣義的正常範圍是 −30° 到 +90°）。\n- I 正、aVF 負：心軸偏左，要再看 Lead II 判斷是否為生理性左偏。\n- I 負、aVF 正：心軸右偏。\n- I 負、aVF 負：極度偏移（無人區）。\n\n**選項分析**\n- A. ✔\n- B. 心軸偏左。\n- C. 心軸右偏。\n- D. 極度偏移。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -132,8 +132,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- **右心房擴大（P pulmonale）**：在 II、III、aVF 導程，**P 波高尖**，**波幅 ≥2.5 mm**，寬度正常（<0.12 秒）。\n- **左心房擴大（P mitrale）**：P 波**變寬**（≥0.12 秒），呈 M 形；V1 的 P 波**負向部分變深、變寬**。\n\n**選項分析**\n- A. 正確 ✔：II、aVF 的 P 波 4 mm，寬度正常。\n- B. 錯：屬於正常的 P 波。\n- C. 錯：V1 負向成分變深，是左心房擴大的表現。\n- D. 錯：屬於正常的 P 波。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -173,8 +173,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：這張心電圖的特徵：\n- **V1 呈 rsR'（M 形）**。\n- **I、V5、V6 有寬而頓的 S 波**。\n- QRS 波變寬。\n\n這是典型的**右束支傳導阻斷（RBBB）**。左束支阻斷則是 V1 呈寬而深的 QS 或 rS，V6 呈寬而有切跡的 R 波。\n\n**選項分析**\n- A. 左束支傳導阻斷：V1 和 V6 的型態不符。\n- B. 右束支傳導阻斷 ✔\n- C. 完全房室傳導阻斷：P 波和 QRS 波會完全分離。\n- D. 急性心包膜炎：會出現廣泛性的 ST 上升和 PR 下降。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -209,8 +209,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：和心臟跳動直接有關的細胞：\n- **節律細胞**：竇房結和房室結，負責自動產生衝動。\n- **電氣傳導細胞**：希氏束和浦金氏纖維，負責傳導衝動。\n- **心肌細胞**：負責收縮。\n\n**結締組織細胞**（纖維母細胞）提供支撐，**不參與**電氣活動和收縮。\n\n**選項分析**\n- A、B、D. 都和心臟跳動直接有關。\n- C. 結締組織細胞 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -245,8 +245,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：12 導程心電圖的組成：\n- **雙極肢體導程**：I、II、III，共 3 個。\n- **單極加壓肢體導程**：aVR、aVL、aVF，共 3 個。\n- **單極胸導程**：V1–V6，共 6 個。\n\n所以單極導程一共是 3 + 6 = **9 個**。\n\n**選項分析**\n- B. 9 ✔\n- A、C、D. 數目錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -281,8 +281,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**運動心電圖的禁忌症**：\n- 急性心肌梗塞（2 天內）、**不穩定型心絞痛**，例如胸痛合併冒冷汗。\n- **未控制的心律不整**，例如**心室頻脈**。\n- **高度或完全房室傳導阻斷**。\n- 嚴重的主動脈瓣狹窄、急性心肌炎或心包膜炎、主動脈剝離。\n- 靜止時血壓明顯過高，約 **>200/110 mmHg** 屬於相對禁忌。\n\n血壓 146/92 mmHg 只是輕度偏高，可以進行檢查。\n\n**選項分析**\n- A、C、D. 都是禁忌症。\n- B. 適合 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -317,8 +317,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：電解質對心電圖的影響：\n- **高血鉀**：T 波**高尖對稱**，接著 P 波變平、QRS 變寬，最後出現正弦波。\n- **低血鉀**：T 波變平、出現 **U 波**、ST 段下降。\n- **高血鈣**：**QT 縮短**。\n- 低血鈣：QT 延長。\n\n**低血鈉**對心電圖沒有特徵性的影響，**不會**造成 ST 上升。\n\n**選項分析**\n- A、B、C. 正確。\n- D. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -353,8 +353,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：心臟的傳導順序：\n1. **竇房結**（④，節律點）。\n2. 心房，再到**房室結**（①，傳導延遲，形成 PR 間隔）。\n3. **希氏束**（②）。\n4. 左右束支。\n5. **浦金氏纖維**（③）。\n6. 心室肌。\n\n**選項分析**\n- B. ④①②③ ✔\n- A、C、D. 順序錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -389,8 +389,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：雙極肢體導程（Einthoven 三角）：\n- **Lead I**：右臂（−）到**左臂**（＋）。\n- **Lead II**：**右臂**（−）到**左腿**（＋）。\n- **Lead III**：左臂（−）到左腿（＋）。\n\n右腿是接地電極。\n\n**選項分析**\n- A. 左腿和左臂：是 Lead III。\n- B. 左腿和右臂 ✔\n- C. 右腿和右臂：右腿是接地電極。\n- D. 左臂和右臂：是 Lead I。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -425,8 +425,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：心電圖的標準設定：\n- **振幅**：**10 mm = 1 mV**，也就是一小格（1 mm）等於 0.1 mV。\n- **紙速**：25 mm/s，所以一小格等於 0.04 秒，一大格等於 0.2 秒。\n\n**選項分析**\n- B. 1 mV ✔\n- A、C、D. 數值錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -461,8 +461,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：腦波的發育變化：\n- 嬰幼兒以**慢波**（δ、θ）為主。\n- 隨著年齡增加，**頻率逐漸增加**：後頭部的優勢節律從 3–4 Hz 慢慢變快，到約 15 歲時接近成人的 α 波（8–13 Hz）。\n- **規則性增加**，**振幅則逐漸降低**，因為兒童的腦波振幅比較高。\n\n**選項分析**\n- A. 正確 ✔\n- B. 錯：振幅會逐漸降低。\n- C. 錯：規則性會增加。\n- D. 錯：β 波不是隨年齡逐漸增加。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -497,8 +497,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**3 Hz 棘慢複合波**：\n- 是**失神性小發作**的特徵性腦波，屬於**異常腦波**。\n- 最有效的誘發方法是**過度換氣**，不是閃光刺激。\n- 閃光刺激主要用來誘發光敏感性的反應，例如肌陣攣性癲癇的多棘波。\n\n**選項分析**\n- A、B、D. 正確。\n- C. 最不適當 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -533,8 +533,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：異常腦波：\n- **癲癇**：出現棘波、尖波、棘慢波。\n- **腦死**：電性靜止，呈**平直波**。\n- **意識障礙**、代謝性腦病變：出現**瀰漫性慢波**，或三相波。\n- **腦機能低下**時，腦波會**慢波化**，不是快波化。**快波化**常見於 benzodiazepine 或巴比妥類藥物的影響。\n\n**選項分析**\n- A、B、D. 正確。\n- C. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -569,8 +569,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：一般腦波檢查的設定：\n- 標準靈敏度：**50 μV/5 mm**，也就是每 mm 10 μV。\n- 紙速：**3 cm/s**（30 mm/s）。\n- 腦波的極性規定是**向上表示負電位**，和心電圖相反。\n\n**選項分析**\n- A. 錯：紙速是 3 cm/s，不是 2.5 cm/s。\n- B. 正確 ✔\n- C. 錯：向上是負波，和心電圖相反。\n- D. 錯：沒有這種說法。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -605,8 +605,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：正常成人各狀態的主要腦波：\n- **安靜閉眼清醒**：**α 波**（8–13 Hz），以後頭部為主。\n- **半睡眠（第一期）**：α 波消失，出現 **θ 波**和頭頂尖波（vertex wave）。\n- **熟睡（第三期，N3）**：**δ 波**。\n- **快速動眼期（REM）**：**低振幅、混合頻率**的去同步化腦波，接近清醒時的型態，有鋸齒波。依照題意，對應的是 **β 波**這類快波。\n\n**選項分析**\n- A. 錯：熟睡時是 δ 波。\n- B. 錯：半睡眠時是 θ 波。\n- C. 較正確 ✔\n- D. 錯：安靜閉眼清醒時是 α 波。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -641,8 +641,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**多項睡眠檢查（PSG）** 的組成：\n- **腦波、眼電圖、下頦肌電圖**：用來判定睡眠分期。眼電圖可以看到第一期睡眠的慢速眼球運動和 REM 期的快速眼球運動；REM 期的下頦肌電圖會降到最低。\n- **呼吸氣流、胸腹呼吸動作**：用來判定呼吸中止和淺呼吸。\n- **血氧濃度**要用**脈搏血氧儀**測量，呼吸記錄本身**無法判定血氧濃度**。\n- 睡眠體位：協助判斷姿勢和事件的關係，以及是否清醒。\n\n**選項分析**\n- A. 錯 ✔\n- B、C、D. 正確。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -677,8 +677,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：腦波的導出法：\n- **雙極導出法**：記錄**兩個活性電極之間**的電位差，對局部異常的定位很好。\n- **基準導出法（單極導出法）**：每個**探測電極**和**基準電極**（最常用**耳垂**）組成一個導出。\n\n兩種方法都可以記錄到大腦皮質的異常腦波。\n\n**選項分析**\n- A、B、C. 正確。\n- D. 較不適當 ✔：這描述的是基準導出法，不是雙極導出法。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -713,8 +713,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**α 波阻斷（α blocking）**：在安靜閉眼時，後頭部會出現 α 波。當受試者**睜眼**、**緊張**、聽到聲音或進行**心算**時，α 波就會被抑制，改由低振幅的快波取代。\n\n**選項分析**\n- A. α 波 ✔\n- B、C、D. 都不是典型會被這些刺激抑制的腦波。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -749,8 +749,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**鹼過量（BE）** 的定義：在 **37°C、PCO₂ 40 mmHg** 的條件下，把血液**滴定回 pH 7.4** 所需的**酸或鹼的量**。它反映的是**代謝性**的酸鹼狀態，由血氣分析儀**計算**得到，不是直接測定的。\n- **BE 正值**：鹼過多，代表**代謝性鹼中毒**。\n- **BE 負值**（鹼不足）：代表**代謝性酸中毒**。\n\n**選項分析**\n- A. 正確 ✔\n- B. 錯：是計算值，不是直接測定值。\n- C. 錯：正值代表代謝性鹼中毒，不需要補鹼。\n- D. 錯：負值常見於代謝性酸中毒。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -785,8 +785,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- **溶解在血漿中的氧量** = 0.003 × PaO₂（mL/dL），只取決於**氧分壓**，和**血紅素無關**。\n- 貧血時，血紅素下降，影響的是**和血紅素結合的氧**，也就是**總攜氧量**（CaO₂ = 1.34 × Hb × SaO₂ + 0.003 × PaO₂）。\n- 在高海拔地區，大氣壓力下降，吸入的氧分壓也會下降。\n- 體溫上升時，氧解離曲線右移，氧比較容易釋放。\n\n**選項分析**\n- A、C、D. 正確。\n- B. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -821,8 +821,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：血液氣體的判讀步驟：\n1. **pH 7.19**：表示**酸血症**。\n2. **HCO₃⁻ 8.8**（明顯降低）：表示原發問題是**代謝性酸中毒**。\n3. **PCO₂ 20.7**（降低）：是**呼吸性代償**。依照 Winter 公式，預期的 PCO₂ = 1.5 × 8.8 + 8 ± 2 ≈ 19–23，符合代償。\n\n**選項分析**\n- A. 呼吸性酸中毒：PCO₂ 應該上升。\n- B. 代謝性鹼中毒：pH 應該上升。\n- C. 呼吸性鹼中毒：pH 應該上升。\n- D. 代謝性酸中毒 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -857,8 +857,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**過度換氣**會讓 CO₂ 被大量排出，**PaCO₂ 下降**，pH 上升，造成**呼吸性鹼中毒**。病人可能出現手腳發麻、手足抽搐（游離鈣下降）。\n\n**選項分析**\n- A、B、C. 都不是過度換氣的直接結果。\n- D. 呼吸性鹼中毒 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -893,8 +893,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**總肺量（TLC）** = TV + IRV + ERV + RV = 500 + 2,500 + 1,000 + 1,500 = **5,500 mL**。\n\n其他常用的肺容量：\n- 肺活量（VC）= TV + IRV + ERV = 4,000 mL。\n- 功能性肺餘量（FRC）= ERV + RV = 2,500 mL。\n\n**選項分析**\n- A. 5,500 ✔\n- B、C、D. 計算錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -929,8 +929,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**FEV1** 是用力呼氣**第 1 秒**的呼氣量：\n- **阻塞型**疾病：FEV1 明顯下降，FEV1/FVC <0.7，FEV1 也用來判定 COPD 的嚴重度（GOLD 分級）。\n- **侷限型**疾病：FVC 和 FEV1 **都會下降**，但 FEV1/FVC 正常或升高。重度侷限型時，FEV1 也會明顯下降。\n\n**選項分析**\n- A、B、C. 正確。\n- D. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -965,8 +965,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**肺活量**的預測值主要由**身高**（影響最大）、**年齡**、**性別**、種族決定。**體重**的影響較小，只有在極度肥胖時才會讓肺活量下降。\n\n**選項分析**\n- A、B、C. 都是主要的決定因素。\n- D. 體重 ✔：影響最小。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1001,8 +1001,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**氮洗去法**：\n- 受試者吸入 **100% 氧氣**，把肺內的氮氣慢慢洗出來。\n- 收集呼出的氣體，測量其中的氮氣總量，算出 **FRC**（因為肺內原本的氮氣濃度約 79%）。\n- 呼氣中的氮氣濃度會**逐漸下降**，降到 <1.5% 時結束檢查。\n\n氮洗去法是**開放迴路**系統。**氦氣稀釋法**才是**封閉迴路**系統。\n\n**選項分析**\n- A. 錯 ✔\n- B、C、D. 正確。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1037,8 +1037,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**肺餘容積（RV）** 是最大吐氣後仍留在肺內的氣體量，**無法被吐出來**，所以**一般的肺量計無法測得**。要測量 RV 和 FRC，必須用：\n- **體箱計法**\n- **氮洗去法**\n- **氦氣稀釋法**\n\n**選項分析**\n- A、B、D. 都能測得 RV。\n- C. 肺量計法 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1073,8 +1073,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**體箱計法**：\n- 受試者坐在**密閉的箱子**中，對著關閉的口器做喘氣動作。\n- 依照**波以耳定律**（P₁V₁ = P₂V₂），由箱內和口腔的壓力變化算出胸腔氣體容積（TGV），也就是 **FRC**。\n- **不需要任何特殊氣體**。\n- 它能測到所有的胸腔氣體，包括氣體交換不良的區域，所以在阻塞型疾病中比氣體稀釋法更準確。\n\n**選項分析**\n- A、C、D. 正確。\n- B. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1091,10 +1091,10 @@
    "exclude_reason": null,
    "stem": "下列何圖是阻塞型肺功能的表現？",
    "options": {
-    "A": "圖",
-    "B": "圖",
-    "C": "圖",
-    "D": "圖"
+    "A": "圖A",
+    "B": "圖B",
+    "C": "圖C",
+    "D": "圖D"
    },
    "answer": {
     "accepted": [
@@ -1114,8 +1114,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：流量－容積曲線的判讀：\n- **圖A**：吸氣曲線變平坦，FEF50/FIF50 = 2.5，代表**可變性胸腔外阻塞**，例如聲帶麻痺。\n- **圖B**：**正常**的曲線。\n- **圖C**：呼氣尖峰流速低，呼氣曲線呈**凹陷（勺子狀）**，FEF50/FIF50 = 0.3，這是典型的**阻塞型**肺功能，例如 COPD、氣喘。\n- **圖D**：容積明顯變小，但形狀保留、相對陡峭，屬於**侷限型**。\n\n**選項分析**\n- A. 圖A：可變性胸腔外阻塞。\n- B. 圖B：正常。\n- C. 圖C ✔\n- D. 圖D：侷限型。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1123,7 +1123,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "options",
+     "from": "圖",
+     "to": "圖A–圖D",
+     "reason": "轉檔掉字：圖號字母遺失"
+    }
+   ]
   },
   {
    "id": "MT-2024-1-PATHO-032",
@@ -1150,8 +1157,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**FEV1/FVC（第一秒呼氣率）** 是判斷**阻塞性換氣障礙**最主要的指標：比值 <0.7（或低於正常下限）就是阻塞型。單看 FVC 無法區分阻塞型和侷限型；TLC 用來確診侷限型；DLCO 評估的是**擴散**功能，不是換氣功能。\n\n**選項分析**\n- A. FVC：無法區分障礙類型。\n- B. FEV1/FVC ✔\n- C. TLC：用來確診侷限型。\n- D. DLCO：評估擴散功能。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1186,8 +1193,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：用**連續方程式**計算主動脈瓣面積：\n\nAVA = LVOT 截面積 × LVOT VTI ÷ 主動脈瓣 VTI\n\n需要的數據：\n- **LVOT 直徑**，用來算截面積。\n- 用都卜勒測量**左心室出口（LVOT）** 的血流速度。\n- 用都卜勒測量**主動脈瓣**的血流速度。\n\n**不需要**測量二尖瓣的血流速度。\n\n**選項分析**\n- A、C、D. 都是需要的數據。\n- B. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1222,8 +1229,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：超音波儀器的組成：\n- **發射端**：**脈波器（pulser）** 驅動探頭發射。\n- **接收端**：**放大器**、補償（TGC）、**類比數位轉換器（ADC）**。\n- **後端**：**訊號處理器**、影像處理、顯示器。\n\n訊號處理器屬於後端的處理系統，較不屬於前端產生和接收音波訊號的部分。\n\n**選項分析**\n- A、B、C. 屬於前端的部分。\n- D. 訊號處理器 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1258,8 +1265,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- **負荷因子（duty factor）** = 脈衝時間 ÷ 脈衝重複週期。\n- **脈衝重複週期（PRP）** = 1 ÷ PRF = 1 ÷ 2,000 Hz = 0.0005 秒 = **500 μs**。\n- **脈衝時間** = 0.1% × 500 μs = **0.5 μs**。\n\n**選項分析**\n- C. 0.5 μs ✔\n- A、B、D. 計算錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1294,8 +1301,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**解析度**是指能**分辨兩個相鄰反射體**的能力：\n- **縱向（軸向）解析度**：沿著音束方向，等於空間脈衝長度的一半。頻率越高，解析度越好。\n- **橫向解析度**：垂直於音束方向，和音束寬度有關，可以靠聚焦改善。\n\n**選項分析**\n- A. 解析度 ✔\n- B. 陣列：指探頭晶片的排列方式。\n- C. 聚焦：是改善橫向解析度的方法。\n- D. 顯示模式：指 A、B、M 模式等。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1330,8 +1337,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：傳導速度 = 頻率 × 波長：\n\nc = f × λ = 2×10⁶ Hz × 0.8×10⁻³ m = **1,600 m/s**\n\n這和軟組織中的平均音速（1,540 m/s）相近。\n\n**選項分析**\n- C. 1,600 ✔\n- A、B、D. 計算錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1366,8 +1373,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**聲阻抗** Z = **介質密度（ρ）× 音波在介質中的傳導速度（c）**。兩種介質之間的聲阻抗差異越大，反射就越強。例如軟組織和空氣、軟組織和骨骼之間的反射很強，所以檢查時要塗耦合劑，排除空氣。\n\n**選項分析**\n- C. 介質密度和音波傳導速度 ✔\n- A、B、D. 都和聲阻抗的定義無關。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1402,8 +1409,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**心臟超音波**適合評估心臟的**結構**和**血流動力學**，例如瓣膜疾病（二尖瓣脫垂）、心包膜積水、心肌病變（肥厚型心肌病變）、心室功能。**WPW 症候群**是**電氣傳導**的異常（有副傳導路徑），要靠**心電圖**診斷：PR 間隔縮短、δ 波、QRS 波變寬。\n\n**選項分析**\n- A、B、D. 都適合用心臟超音波診斷。\n- C. WPW 症候群 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1438,8 +1445,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- 波長 λ = 1.54 mm/μs ÷ 7 MHz ≈ **0.22 mm**。\n- 空間脈衝長度（SPL）= 每個脈衝的週期數 × λ = 2 × 0.22 = 0.44 mm。\n- **縱向解析度** = SPL ÷ 2 = **0.22 mm**。\n\n**選項分析**\n- B. 0.22 ✔\n- A、C、D. 計算錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1474,8 +1481,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：中性球的顆粒：\n- **初級（嗜天青）顆粒**：屬於溶酶體性質，含有 MPO、**酸性水解酶**、elastase、defensin、cathepsin、溶菌酶。\n- **次級（特異性）顆粒**：含有 lactoferrin、溶菌酶、**膠原酶**、**組織胺酶**、鹼性磷酸酶、B12 結合蛋白。\n- **三級顆粒**：含有**明膠酶**。\n\n所以**酸性水解酶**最不可能存在於特異性顆粒中。\n\n**選項分析**\n- A、B、D. 都可能存在於特異性或次級顆粒中。\n- C. 酸性水解酶 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1510,8 +1517,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：急性發炎時，血管通透性增加，液體和蛋白質漏到組織中，形成**滲出液**。**淋巴管會增生、增加流量**，負責**移除囤積的水腫液**、白血球和碎屑。發炎嚴重時，可能出現淋巴管炎和淋巴結炎。淋巴管不會萎縮；運送淋巴球到病灶主要是經由血管，淋巴管則把細胞帶往淋巴結。\n\n**選項分析**\n- A. 錯：通透性增加的是血管。\n- B. 錯：淋巴管不會萎縮，反而會增生。\n- C. 錯：淋巴球主要經由血管到達病灶。\n- D. 最正確 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1546,8 +1553,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- **可逆性**細胞損傷：細胞腫脹、**內質網擴張**、核糖體脫落、**粒線體腫脹**、**微絨毛消失**、細胞膜出現小泡、脂肪變性。\n- **不可逆**（壞死）：細胞核**濃縮**、**碎裂**（karyorrhexis）、**溶解**，粒線體出現無定形緻密體，細胞膜破裂。\n\n**選項分析**\n- A、B、C. 都是可逆性的變化。\n- D. 細胞核碎裂 ✔：代表不可逆的損傷。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1582,8 +1589,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**脂肪壞死**（例如急性胰臟炎）時，脂酶分解脂肪，釋放出脂肪酸。脂肪酸和**鈣離子**結合，形成**鈣皂（皂化作用）**，在切片上呈白色粉筆樣的沉積。這也是**營養不良性鈣化**的一種，可能造成低血鈣。\n\n**選項分析**\n- A. 鈣 ✔\n- B、C、D. 不是主要和脂肪酸結合沉積的礦物質。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1618,8 +1625,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***HER2*（ERBB2）** 是位在 17q12 的致癌基因。它在乳癌（約 15–20%）和胃癌中，主要以**基因擴增**的方式過度表現，可以用 IHC（3+）或 FISH 檢測。HER2 陽性的病人可以使用 trastuzumab 等標靶藥物治療。\n\n**選項分析**\n- A. 點突變：例如 *KRAS*。\n- B. 染色體轉位：例如 *BCR::ABL1*。\n- C. 基因擴增 ✔\n- D. 基因刪除：常見於腫瘤抑制基因。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1654,8 +1661,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**TNM 分期**：\n- **T**：原發**腫瘤的大小**和侵犯範圍（①）。\n- **N**：**淋巴結**轉移（②）。\n- **M**：**遠處轉移**（⑤）。\n\n**腫瘤分化程度**屬於**分級（grading）**，不是分期；腫瘤壞死也不屬於 TNM 分期。\n\n**選項分析**\n- D. ①②⑤ ✔\n- A、B、C. 組合中含有③或④。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1690,8 +1697,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：大腸癌的多步驟癌化（Vogelstein 模型）：\n1. ***APC*** 失去功能，發生在**最早期**，正常黏膜變成小腺瘤。\n2. ***KRAS*** 活化，屬於致癌基因，讓腺瘤變大。\n3. ***TP53*** 失去功能，發生在晚期，腺瘤轉變成癌。\n\n如果 ***TP53* 維持野生型**，致癌基因活化會引發**致癌基因誘發的細胞老化**，讓病灶停留在**腺瘤**階段。端粒酶的活化是較晚期的事件。KRAS 是致癌基因，不是腫瘤抑制基因。\n\n**選項分析**\n- A. 錯：*APC* 突變發生在早期。\n- B. 正確 ✔\n- C. 錯：端粒酶過度表現發生在較晚期。\n- D. 錯：*KRAS* 是致癌基因。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1733,8 +1740,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**嬰兒猝死症候群（SIDS）** 的環境危險因素：\n- **俯臥或側睡**，這是最重要的因素。\n- **睡墊太軟**、床上有柔軟的被褥或玩偶。\n- 包裹過多、**環境溫度過高**。\n- 二手菸。\n- 和父母同床。\n\n**PM2.5** 不是 SIDS 公認的重要危險因素。\n\n**選項分析**\n- A. PM2.5 ✔：最不重要。\n- B、C、D. 都是重要的危險因素。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1769,8 +1776,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**粒線體遺傳疾病**：\n- 粒線體 DNA 突變**由母親遺傳**，因為卵子提供了粒線體。\n- 致病基因位在**粒線體**中。\n- 多半影響**高耗能的組織**：神經和肌肉，例如 MELAS、MERRF、Leber 遺傳性視神經病變。\n- 有**異質性（heteroplasmy）** 和閾值效應，**不遵循孟德爾遺傳定律**。\n\n**選項分析**\n- A、B、C. 正確。\n- D. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1805,8 +1812,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：酒精的代謝：\n- 約 90% 在**肝臟**代謝，少部分經**呼吸**和尿液排出（所以可以做呼氣酒測）。\n- 由酒精去氫酶和 **CYP2E1**（微粒體乙醇氧化系統）代謝成**乙醛**，乙醛是**有毒**的，CYP2E1 還會產生**活性氧**，造成肝臟傷害。\n- 長期飲酒常合併**維生素 B1（thiamine）缺乏**，可能造成 Wernicke-Korsakoff 症候群。\n\n**選項分析**\n- A、B、D. 正確。\n- C. 錯 ✔：經 CYP450 作用後仍會產生有毒的產物。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1841,8 +1848,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：香菸煙霧中主要的**致癌物**：\n- **多環芳香烴（PAH）**，例如 benzo[a]pyrene。\n- **亞硝胺**，例如 NNK。\n- 芳香胺、甲醛、重金屬。\n\n一氧化碳會造成缺氧，但**不是致癌物**。\n\n**選項分析**\n- A. 一氧化碳：不是致癌物。\n- B. 多環芳香烴 ✔\n- C. 硫化氫：不是主要的致癌物。\n- D. 美沙酮：是鴉片類藥物。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1877,8 +1884,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**碘缺乏**時，甲狀腺素的合成不足，TSH 代償性上升，刺激甲狀腺增生，形成**地方性甲狀腺腫**。食鹽加碘就是為了預防這種情況。\n\n**選項分析**\n- A. 碘 ✔\n- B. 硒：參與甲狀腺素的去碘化，但不是甲狀腺腫的主因。\n- C. 鉀：和甲狀腺腫無關。\n- D. 鈣：和甲狀腺腫無關。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1913,8 +1920,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***Angiostrongylus cantonensis*（廣東住血線蟲）** 的中間宿主是**非洲大蝸牛**、福壽螺、蛞蝓。人類生吃或吃到沒煮熟的中間宿主，就可能感染。幼蟲會移行到**中樞神經系統**，造成**嗜伊紅性腦膜炎**，腦脊髓液中的嗜酸性球增加。這種病在臺灣也有病例。\n\n**選項分析**\n- A. 廣東住血線蟲 ✔\n- B. 班氏血絲蟲：引起淋巴絲蟲病（象皮病）。\n- C. 旋毛蟲：寄生在肌肉中。\n- D. 糞線蟲：在腸道和肺部，可能造成過度感染。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1949,8 +1956,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**乾酪樣壞死**是**結核病**肉芽腫的特徵：壞死區呈白黃色、像乳酪；顯微鏡下是無結構的顆粒狀粉紅色物質，周圍圍繞著類上皮細胞、Langhans 多核巨細胞和淋巴球。某些黴菌感染（例如組織漿菌）也可能出現。\n\n**選項分析**\n- A. 念珠菌感染：不典型。\n- B. 葡萄球菌感染：形成液化性壞死（膿瘍）。\n- C. 疱疹病毒感染：不典型。\n- D. 結核桿菌感染 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1985,8 +1992,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**第 I 型（立即型）過敏反應**：抗原和**肥大細胞**上的 **IgE** 結合，讓肥大細胞釋放組織胺、白三烯素等介質。例如**過敏性氣喘**、過敏性鼻炎、蕁麻疹、全身性過敏性休克。\n\n其他類型：\n- **輸血反應**：第 II 型（抗體攻擊細胞）。\n- **血清病**：第 III 型（免疫複合體）。\n- **接觸性皮膚炎**：第 IV 型（T 細胞媒介的遲發型）。\n\n**選項分析**\n- A. 接觸性皮膚炎：第 IV 型。\n- B. 輸血反應：第 II 型。\n- C. 過敏性氣喘 ✔\n- D. 血清病：第 III 型。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2021,8 +2028,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：依照 CDC 的分類，**AIDS 定義性的伺機感染**包括：\n- **肺外隱球菌病**（例如中樞神經感染）。\n- **播散性組織漿菌病**、球孢子菌病。\n- **復發性沙門氏菌敗血症**。\n- 肺囊蟲肺炎（PCP）、CMV 視網膜炎、播散性 MAC、結核病、弓漿蟲腦炎、PML 等。\n\n**腺病毒**感染不在這份名單中。\n\n**選項分析**\n- A、B、C. 都屬於 AIDS 定義性感染。\n- D. 全身性腺病毒感染 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2057,8 +2064,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- **B 淋巴球**在**骨髓**中發育成熟（B 代表 bone marrow，在鳥類則是 Bursa of Fabricius）。\n- **T 淋巴球**在**胸腺**中成熟。\n- 脾臟和淋巴結是**次級淋巴器官**，是成熟淋巴球接觸抗原、被活化的地方。\n\n**選項分析**\n- A. 骨髓 ✔\n- B. 皮膚：不是淋巴球成熟的地方。\n- C. 胸腺：是 T 細胞成熟的地方。\n- D. 脾臟：是次級淋巴器官。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2093,8 +2100,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**庫欣症候群**是**糖皮質素（cortisol）過多**造成的，原因包括：\n- 最常見的是外源性**類固醇**的使用。\n- 腦下垂體腺瘤分泌過多 ACTH（庫欣病）。\n- 腎上腺腫瘤。\n- 異位 ACTH 分泌，例如小細胞肺癌。\n\n典型表現有滿月臉、水牛肩、紫紋、高血糖、高血壓。\n\n**選項分析**\n- A. 醛固酮：過多會造成 Conn 症候群。\n- B. 糖皮質素 ✔\n- C. 雄激素：不是主要起因。\n- D. 兒茶酚胺：過多見於嗜鉻細胞瘤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2109,7 +2116,7 @@
    "number": 59,
    "status": "active",
    "exclude_reason": null,
-   "stem": "與子宮頸癌最相關之人類乳突病毒（HPV）為： ①HPV6 ②HPV11 ③HPV16 ④HPV18",
+   "stem": "與子宮頸癌最相關之人類乳突病毒（HPV）為：①HPV6 ②HPV11 ③HPV16 ④HPV18",
    "options": {
     "A": "①②",
     "B": "①③",
@@ -2129,8 +2136,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- **高危險型 HPV**：**HPV16**（最常見）和 **HPV18**（和腺癌較相關），約占子宮頸癌的 70%。\n- **低危險型 HPV**：HPV6、11，主要造成尖形濕疣（菜花）。\n\n高危險型 HPV 的 E6 蛋白會分解 p53，E7 蛋白會抑制 Rb，進而促進癌化。\n\n**選項分析**\n- D. ③④ ✔\n- A、B、C. 組合中含有低危險型。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2138,7 +2145,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "stem",
+     "from": "②HPV11 ③HPV16 ④HPV18",
+     "to": "②HPV11 ③HPV16 ④HPV18",
+     "reason": "移除亂碼字元"
+    }
+   ]
   },
   {
    "id": "MT-2024-1-PATHO-060",
@@ -2165,8 +2179,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**ANCA 相關血管炎**（小血管炎）：\n- **肉芽腫病併多發性血管炎（GPA，舊稱 Wegener）**：以 **c-ANCA（PR3）** 為主。\n- 顯微性多發性血管炎：以 p-ANCA（MPO）為主。\n- 嗜酸性肉芽腫病併多發性血管炎（EGPA）：以 p-ANCA 為主。\n\n巨細胞動脈炎、Buerger 病（閉塞性血栓性脈管炎）、川崎病都和 ANCA 無關。\n\n**選項分析**\n- A、B、C. 都和 ANCA 無關。\n- D. GPA ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2201,8 +2215,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：乳癌 **HER2 過度表現**最主要的原因是 ***ERBB2* 基因擴增**。檢驗方法是 IHC（3+ 為陽性）和 ISH/FISH（HER2/CEP17 比值 ≥2）。HER2 陽性的病人可以使用 trastuzumab 等抗 HER2 藥物治療。\n\n**選項分析**\n- A. 基因擴增 ✔\n- B、C、D. 都不是 HER2 過度表現的主要原因。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2237,8 +2251,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：肺癌的組織型別依比例排序：**腺癌**（最多，約 40–50%，非吸菸者和女性尤其常見）> **鱗狀細胞癌**（約 20–30%）> **小細胞癌**（約 15%）> **大細胞癌**（不到 10%，而且隨著免疫染色的普及，比例越來越少）。\n\n**選項分析**\n- A、B、C. 都比大細胞癌常見。\n- D. 大細胞癌 ✔：最不常見。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2273,8 +2287,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：鐮刀型貧血是 **β-globin 鏈**第 6 個胺基酸由**麩胺酸變成纈胺酸**，形成 HbS，在缺氧時會聚合，讓紅血球變成鐮刀狀。（題目寫的「globulin」應為 globin。）\n\n**選項分析**\n- A. α 鏈：不是。\n- B. β 鏈 ✔\n- C. γ 鏈：不是。\n- D. δ 鏈：不是。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2309,8 +2323,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**嗜鉻細胞瘤**的「**10% 規則**」（傳統說法）：約 10% 是雙側、10% 是惡性、10% 長在腎上腺外、10% 發生在兒童、10% 是家族性。新的研究顯示家族性的比例更高（約 25–40%），但**大多數仍然是非家族性**的。其他特性：\n- 來自腎上腺**髓質**的嗜鉻細胞。\n- 分泌兒茶酚胺，造成**陣發性或持續性的高血壓**。\n\n**選項分析**\n- A. 錯：多數是單側。\n- B. 錯：常和高血壓有關。\n- C. 錯：長在髓質，不是皮質。\n- D. 正確 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2345,8 +2359,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**葡萄狀肉瘤**是**胚胎型橫紋肌肉瘤**的一種亞型：\n- 好發於 **5 歲以下的幼兒**。\n- 在**黏膜下**長出葡萄串狀的息肉，上皮下方有細胞較密集的形成層（cambium layer）。\n- 常見於女孩的**陰道**，但也可以發生在**膀胱、膽道、鼻咽**等其他中空器官。\n- 和 HPV 無關。\n\n**選項分析**\n- A. 錯：好發於幼兒，不是青春期女性。\n- B. 錯：和 HPV 無關。\n- C. 錯：是橫紋肌肉瘤，不是平滑肌肉瘤。\n- D. 正確 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2381,8 +2395,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**DIC** 的機轉：凝血系統被廣泛活化，在**全身微血管形成血栓**，同時**消耗**大量的凝血因子和血小板，再加上纖維蛋白溶解被活化，結果造成**出血傾向**。常見的病因有敗血症、產科併發症（例如羊水栓塞、胎盤早期剝離）、癌症、創傷。檢驗上會看到**纖維蛋白原下降**、PT 和 APTT 延長、血小板減少、**D-dimer 上升**。\n\n**選項分析**\n- A、B、C. 正確。\n- D. 錯 ✔：纖維蛋白原會下降，不是上升。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2417,8 +2431,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：心肌梗塞後的病理變化時序：\n- **4–12 小時**：開始出現凝固性壞死、波浪狀纖維。\n- 12–24 小時：收縮帶壞死，嗜中性球開始浸潤。\n- **1–3 天**：**凝固性壞死明顯**，細胞核和橫紋消失，**大量嗜中性球**浸潤。這段時間最容易發生心律不整。\n- 3–7 天：巨噬細胞開始清除壞死組織，這段時間最容易發生心肌破裂。\n- 7–10 天：開始出現肉芽組織。\n- 2 個月後：形成緻密的疤痕。\n\n**選項分析**\n- A. 1–4 小時：還看不到明顯的變化。\n- B. 6–12 小時：嗜中性球還不多。\n- C. 1–3 天 ✔\n- D. 大於 4 天：以巨噬細胞為主。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2453,8 +2467,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**非典型肺炎**的病原以**肺炎黴漿菌**最常見，其次是肺炎披衣菌、退伍軍人菌，以及病毒。它的臨床表現較溫和，X 光呈間質浸潤，β-lactam 類藥物無效。肺炎鏈球菌和 *S. aureus* 造成的是典型的大葉性或支氣管肺炎。退伍軍人菌雖然也屬於非典型病原，但比黴漿菌少見。\n\n**選項分析**\n- A. 肺炎鏈球菌：造成典型肺炎。\n- B. *S. aureus*：造成典型肺炎。\n- C. 退伍軍人菌：較少見。\n- D. 肺炎黴漿菌 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2489,8 +2503,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：膽結石的危險因素：\n- **色素結石**（膽紅素鈣）：**慢性溶血**（例如鐮刀型貧血、遺傳性球形紅血球症）、**膽道感染**（例如華支睪吸蟲、細菌）、**迴腸疾病**（例如**克隆氏病**，膽紅素的腸肝循環增加）、肝硬化。\n- **膽固醇結石**：**肥胖**、女性、懷孕、雌激素、快速減重、年齡增加（俗稱 4F）。\n\n**選項分析**\n- A、B、C. 都是色素結石的危險因素。\n- D. 肥胖 ✔：屬於膽固醇結石的危險因素。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2525,8 +2539,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**自體免疫性肝炎**：\n- **第 1 型**：最常見，**好發於女性**，抗核抗體（ANA）和**抗平滑肌抗體（ASMA）** 陽性。\n- 第 2 型：好發於兒童，anti-LKM1 陽性。\n- 病理切片可見**界面性肝炎**，有大量的**漿細胞**浸潤。\n- 用**類固醇**和 azathioprine 等免疫抑制治療，效果良好。\n\n**選項分析**\n- A. 錯 ✔：第 1 型好發於女性。\n- B、C、D. 正確。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2561,8 +2575,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：去髓鞘疾病的機轉：\n- **多發性硬化**：自體免疫。\n- **感染後急性瀰漫性腦脊髓炎（ADEM）**：免疫媒介。\n- **進行性多發性腦白質病變（PML）**：免疫低下時，JC 病毒感染寡樹突細胞，和免疫功能缺陷有關。\n- **中央橋腦髓鞘溶解症**：**低血鈉被矯正得太快**，滲透壓快速變化造成的去髓鞘，屬於**代謝性**，和免疫無關。\n\n**選項分析**\n- A、C、D. 都和免疫有關。\n- B. 中央橋腦髓鞘溶解症 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2597,8 +2611,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**GIST** 來自 Cajal 間質細胞：\n- 約 75–80% 帶有 ***KIT*** 的**功能獲得性突變**（最常見在 exon 11）。\n- 約 5–10% 是 ***PDGFRA*** 突變（不是 PDGFRB）。\n- 免疫染色 **CD117（KIT）** 和 **DOG1** 陽性。\n- 標靶治療藥物是 **imatinib**。\n\n**選項分析**\n- A. *KIT* ✔\n- B. *RAS*：不是 GIST 常見的突變。\n- C. *PDGFRB*：GIST 的是 *PDGFRA*。\n- D. *EGFR*：見於肺腺癌。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2633,8 +2647,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**第 1 型自體免疫胰臟炎**是 **IgG4 相關疾病**的一種：\n- 病理上有**淋巴漿細胞**浸潤、**席紋狀（storiform）纖維化**、**閉塞性靜脈炎**，**IgG4⁺ 漿細胞**增加。\n- 血清 **IgG4 上升**。\n- 對類固醇的反應很好。\n\n**選項分析**\n- A、B、C. 都不是 IgG4 相關疾病的特徵。\n- D. IgG4 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2669,8 +2683,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- 周邊神經病變最常見的原因是**糖尿病**。\n- **軸突型**病變主要讓振幅（訊息強度）下降；**去髓鞘型**病變主要讓傳導速度變慢。\n- **肌肉失養症**（Duchenne、Becker）最常見的原因是 ***dystrophin*** 基因突變。\n- **重症肌無力**：自體抗體攻擊**神經肌肉接合處**的**乙醯膽鹼受體（AChR）**（部分是 MuSK），常合併**胸腺**異常（胸腺增生或胸腺瘤）。它不是攻擊肌肉細胞內的鈣離子通道；攻擊突觸前**電壓依賴性鈣離子通道**的是 Lambert-Eaton 症候群。\n\n**選項分析**\n- A、B、C. 正確。\n- D. 較不正確 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2705,8 +2719,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：腎臟的血管病變：\n- **惡性高血壓**：①**小動脈類纖維素樣壞死**、②**洋蔥皮樣增生性小動脈硬化**，腎臟表面有出血點，呈「跳蚤咬」的外觀。\n- **良性高血壓**：③**玻璃樣小動脈硬化**。\n- **糖尿病**：④**結節性腎絲球硬化**（Kimmelstiel-Wilson 病灶）。\n\n**選項分析**\n- A. 僅①② ✔\n- B、C、D. 組合中含有③或④。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2741,8 +2755,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**結節性硬化症**是 *TSC1* 或 *TSC2* 突變造成的。病人的腎臟最常見的腫瘤是**血管肌肉脂肪瘤（AML）**，常是雙側、多發性的，屬於 PEComa 家族，HMB-45 染色陽性。其他特徵還包括腦部皮質結節、室管膜下巨細胞星形細胞瘤、心臟橫紋肌瘤、臉部血管纖維瘤。\n\n**選項分析**\n- A. 血管肌肉脂肪瘤 ✔\n- B. 腎細胞癌：發生率略高，但不是最常見的。\n- C. 泌尿上皮癌：和結節性硬化症無關。\n- D. 嗜酸性顆粒細胞瘤：不是最常見的。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2777,8 +2791,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**水腎**是**尿路阻塞**造成腎盂、腎盞擴張，長期下來會讓腎實質萎縮。常見的原因：\n- 結石、腫瘤、前列腺肥大、先天性狹窄（例如腎盂輸尿管交界處狹窄）、懷孕。\n- **神經性膀胱**，例如脊髓損傷。\n\n**急性感染後腎絲球腎炎**是腎絲球的免疫複合體疾病，**不會造成阻塞**。\n\n**選項分析**\n- A、B、D. 正確。\n- C. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2813,8 +2827,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**良性前列腺增生（BPH）** 的機轉：睪固酮在前列腺間質中，被 **5α-還原酶**轉成 **二氫睪固酮（DHT）**。DHT 和雄性素受體的親和力更強，會刺激**腺體和間質增生**，主要發生在**移行區**。所以 5α-還原酶抑制劑（例如 finasteride）可以讓前列腺縮小。\n\n**選項分析**\n- A. 雌二醇：不是主要的刺激因子。\n- B. 黃體素：不是主要的刺激因子。\n- C. 二氫睪固酮 ✔\n- D. 醛固酮：和前列腺增生無關。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2849,8 +2863,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**缺血性骨壞死**：\n- 危險因素：**類固醇**、**酒精**、外傷（例如股骨頸骨折）、鐮刀型貧血、潛水病、SLE。\n- **軟骨下（皮質下）** 的骨壞死容易造成塌陷和疼痛，**症狀比較嚴重**；髓腔內的骨梗塞症狀則較輕。\n- 覆蓋在上面的**關節軟骨**靠關節液提供營養，**通常可以存活**。\n- 好發於股骨頭。\n\n**選項分析**\n- A. 正確 ✔\n- B. 錯：和酒精濫用有關。\n- C. 錯：軟骨下的病例症狀較嚴重。\n- D. 錯：覆蓋的軟骨通常存活。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2885,8 +2899,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**僵直性脊椎炎**：\n- 屬於血清陰性的脊椎關節病變，類風濕因子陰性。\n- 和 **HLA-B27** 高度相關。\n- 好發於**年輕男性**（20–30 歲）。\n- 侵犯薦腸關節和脊椎，嚴重時會形成「竹節狀脊椎」。\n\n**類風濕性關節炎**好發於中年女性；**假性痛風**（焦磷酸鈣沉積）好發於老年人。\n\n**選項分析**\n- A. 類風濕性關節炎：好發於中年女性。\n- B. 幼年型類風濕性關節炎：好發於兒童。\n- C. 僵直性脊椎炎 ✔\n- D. 假性痛風：好發於老年人。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },

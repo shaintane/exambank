@@ -127,7 +127,7 @@
    "number": 4,
    "status": "active",
    "exclude_reason": null,
-   "stem": "若Ⅰ導程與aVF 導程的QRS 波如下圖所示",
+   "stem": "若Ⅰ導程與aVF 導程的QRS 波如下圖所示，則心電軸（QRS axis）位於第幾象限？",
    "options": {
     "A": "Ⅰ",
     "B": "Ⅱ",
@@ -161,7 +161,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "stem",
+     "from": "導程與aVF 導程的QRS 波如下圖所示",
+     "to": "心電軸（QRS axis）位於第幾象限？",
+     "reason": "原資料截斷，依選項推定補全，待核對原文"
+    }
+   ]
   },
   {
    "id": "MT-2026-1-PATHO-005",
@@ -317,7 +324,7 @@
    "number": 9,
    "status": "active",
    "exclude_reason": null,
-   "stem": "一位45 歲男性之常規心電圖呈現下列現波波幅＝39 mm、PR＝0.13 秒。此心電圖",
+   "stem": "一位45 歲男性之常規心電圖呈現下列現象：SV1＋RV5 波幅＝39 mm、PR＝0.13 秒。此心電圖最可能的判讀為何？",
    "options": {
     "A": "WPW 症候群",
     "B": "左心室肥大",
@@ -346,7 +353,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "stem",
+     "from": "39 mm、PR＝0.13 秒。此心電圖",
+     "to": "0.13 秒。此心電圖最可能的判讀為何？",
+     "reason": "原資料截斷，依答案（左心室肥大）推定補全，待核對原文"
+    }
+   ]
   },
   {
    "id": "MT-2026-1-PATHO-010",
