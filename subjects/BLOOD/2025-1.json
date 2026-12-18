@@ -34,8 +34,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**EMA 結合試驗**：螢光染劑 eosin-5'-maleimide 主要和 **band 3** 的 Lys430 共價結合，再用流式細胞儀測量螢光強度。HS 的病人因為膜蛋白缺陷，band 3（以及相關的 Rh 蛋白、CD47）減少，所以**螢光強度降低**。這個試驗的敏感度和特異性都很高。\n\n**選項分析**\n- D. Band 3 ✔\n- A、B、C. 都不是 EMA 主要結合的對象。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -83,8 +83,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：血管內溶血時的變化順序：\n1. 游離血紅素先和 **haptoglobin** 結合，haptoglobin **下降**。\n2. 超過 haptoglobin 的結合能力時，血紅素經腎絲球過濾，出現**血紅素尿**，這是選項中**最先出現**的現象。\n3. 腎小管上皮細胞吸收血紅素，脫落後在 **3–4 天後**出現**含鐵血黃素尿**。\n4. 間接膽紅素會**上升**，不會下降。\n\n**選項分析**\n- A. 錯：haptoglobin 會下降。\n- B. 含鐵血黃素尿：較晚出現。\n- C. 錯：膽紅素會上升。\n- D. 血紅素尿 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -119,8 +119,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**再生不良性貧血**的周邊血液：\n- **全血球減少**：嗜中性球絕對數下降、血小板減少。\n- 正球性正色素性貧血，有時輕度大球性。\n- **網狀紅血球減少**。\n\n「網狀紅血球增多」代表骨髓反應良好，見於溶血或出血。\n\n**選項分析**\n- A、C、D. 正確。\n- B. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -155,8 +155,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**慢性病貧血**（發炎性貧血）的鐵學檢驗：\n- 血清鐵**降低**。\n- TIBC **降低**。\n- 運鐵蛋白飽和度**降低**。\n- **Ferritin 正常或上升**，因為鐵貯存在巨噬細胞中，ferritin 本身也是急性期反應物。\n\nFerritin 是區分慢性病貧血和缺鐵性貧血（ferritin 降低）的關鍵。\n\n**選項分析**\n- A、C、D. 正確。\n- B. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -191,8 +191,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：globin 基因的位置：\n- **α 基因群**（ζ、α2、α1）：在**第 16 號染色體**。\n- **β 基因群**（ε、Gγ、Aγ、δ、β）：在**第 11 號染色體**。\n\n**ζ 鏈**屬於 α 基因群，所以在第 16 號染色體。HbF 是 α2γ2，HbA2 是 α2δ2。出生後，γ 鏈逐漸減少，β 鏈逐漸增加。\n\n**選項分析**\n- A. 錯 ✔：ζ 基因在第 16 號染色體。\n- B、C、D. 正確。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -227,8 +227,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：鐵的吸收：\n- 主要在**十二指腸**和空腸上段吸收。\n- 食物中的三價鐵先被 **Dcytb** 還原成**二價鐵（Fe²⁺）**，再經由 **DMT-1** 進入腸細胞。\n- 健康人每天需要的鐵，約 20–25 mg 來自**巨噬細胞回收**衰老紅血球的鐵，飲食只補充 1–2 mg。\n- 缺鐵時，**IRP** 會結合在 **DMT-1 和運鐵蛋白受體 mRNA 的 3' 非轉譯區**，讓 mRNA 更穩定、表現增加。IRP 結合在 ferritin mRNA 的 **5' 非轉譯區**時，則會抑制轉譯。\n\n**選項分析**\n- A. 錯：血清鐵主要來自巨噬細胞回收。\n- B. 錯：主要在十二指腸吸收。\n- C. 正確 ✔\n- D. 錯：IRP 結合在 DMT-1 mRNA 的 3' 非轉譯區，不是 5'。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -243,7 +243,7 @@
    "number": 7,
    "status": "active",
    "exclude_reason": null,
-   "stem": "5×10^9/L ②Döhle bodies ③hypersegmented neutrophils ④白血球分類 ”shift to the left \" ⑤toxic granulation ⑥Pelger-Huët anomaly",
+   "stem": "下列那些屬於嗜中性球的形態（質）異常？①circulating neutrophils＞7.5×10^9/L ②Döhle bodies ③hypersegmented neutrophils ④白血球分類 ”shift to the left \" ⑤toxic granulation ⑥Pelger-Huët anomaly",
    "options": {
     "A": "①②③",
     "B": "①⑤⑥",
@@ -263,8 +263,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：本題題幹開頭在原資料中遺失，依照答案推定為「嗜中性球的**形態（質）異常**」（見待核對說明）。\n- **形態異常**：②**Döhle 小體**、③**分葉過多**（巨球性貧血）、⑤**毒性顆粒**、⑥**Pelger-Huët 異常**。\n- **數量變化**：①中性球數增加、④左移。\n\n**選項分析**\n- D. ②③⑤⑥ ✔\n- A、B、C. 組合中含有數量變化的項目。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -272,7 +272,14 @@
     "chapter": null,
     "topic": null
    },
-   "fixes": []
+   "fixes": [
+    {
+     "field": "stem",
+     "from": "5×10^9/L ②Döhle bodi",
+     "to": "下列那些屬於嗜中性球的形態（質）異常？①",
+     "reason": "原資料題幹開頭截斷，依選項與答案（②③⑤⑥）推定重建，待核對考選部原文"
+    }
+   ]
   },
   {
    "id": "MT-2025-1-BLOOD-008",
@@ -299,8 +306,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**鐵粒母細胞性貧血**：\n- 骨髓鐵染色可以看到**環狀鐵粒母細胞**：鐵沉積在核周圍的**粒線體**中，圍繞細胞核至少三分之一。\n- 依照 WHO 標準，環狀鐵粒母細胞 **≥15%** 的紅血球母細胞（如果有 *SF3B1* 突變，≥5% 即可）。\n- 後天的 MDS-RS（舊稱 RARS）比遺傳型**常見**。\n- 遺傳型多為小球性低色素貧血，後天型則常是正球或大球性，周邊血液可能呈現雙型性（dimorphic）。\n\n**選項分析**\n- A. 正確 ✔\n- B. 錯：MDS-RS 比遺傳型常見。\n- C. 錯：鐵堆積在粒線體，不是溶小體。\n- D. 錯：不一定是正球性正色素性貧血。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -335,8 +342,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Cooley 貧血**就是**重型 β 海洋性貧血**：\n- β 基因突變（多為點突變）造成 **β 鏈缺乏**。\n- 相對**過多的 α 鏈**沉積在紅血球母細胞中，造成無效造血和溶血。\n- 病人**需要定期輸血**，並搭配排鐵治療。\n\n**選項分析**\n- A、C、D. 正確。\n- B. 錯 ✔：沉積的是 α 鏈，不是 β 鏈。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -371,8 +378,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**惡性貧血**的機轉：自體免疫攻擊胃壁細胞，產生抗胃壁細胞抗體和抗內在因子抗體，導致內在因子缺乏，**B12（鈷胺素）無法吸收**。葉酸是由腸道吸收的，和「骨髓吸收葉酸」無關。\n\n**選項分析**\n- A、B、C. 都和惡性貧血的機轉有關。\n- D. 骨髓無法吸收葉酸 ✔：最無關。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -407,8 +414,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：紅血球的**己糖單磷酸旁路（HMP，又稱 pentose phosphate pathway）**，由 **G6PD** 催化產生 **NADPH**。NADPH 用來還原穀胱甘肽，保護紅血球不受氧化傷害。\n\n**選項分析**\n- A. NADH：由糖解途徑產生，用於還原變性血紅素。\n- B. NADPH ✔\n- C. ATP：由糖解途徑產生。\n- D. 2,3-DPG：由 Rapoport-Luebering 旁路產生。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -443,8 +450,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**G6PD 缺乏症**的病人無法產生足夠的 NADPH，接觸**氧化壓力**時，例如蠶豆、樟腦丸、sulfa 類或 primaquine 等藥物、感染，就會發生**急性血管內溶血**。\n\n**選項分析**\n- A. 再生不良性貧血：和氧化壓力無直接關係。\n- B. 惡性貧血：和氧化壓力無直接關係。\n- C. G6PD 缺乏症 ✔\n- D. 遺傳性球形紅血球症：和氧化壓力無直接關係。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -479,8 +486,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**去氧尿苷抑制試驗（dU suppression test）**：正常的骨髓細胞先加入 dU，再加入 ³H-胸苷時，³H-胸苷的嵌入會被**抑制**。如果缺乏 **B12 或葉酸**，dTMP 的合成受阻，抑制效果就會變差。再分別補充 B12 或葉酸，觀察哪一種能矯正，就可以區分是哪一種缺乏。\n\n**選項分析**\n- A. 再生不良性貧血：不適用。\n- B. B12 缺乏引起的貧血 ✔\n- C. 缺鐵性貧血：不適用。\n- D. 溶血性貧血：不適用。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -515,8 +522,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**巨母紅血球性（大球性）貧血**是**無效造血**：\n- 骨髓**細胞增生**（hypercellular），不是減少。\n- 網狀紅血球**下降**。\n- 中性球**分葉過多**。\n- 骨髓內溶血，所以 **LDH 明顯上升**，間接膽紅素也會上升。\n\n**選項分析**\n- A. 錯 ✔：骨髓細胞多是增加的。\n- B、C、D. 正確。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -551,8 +558,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：血紅素的等電點約為 pH 6.8–7.0。在 **pH 8.6** 的鹼性緩衝液中，pH 高於等電點，血紅素帶**負電荷**，會向**陽極**移動。泳動速度由快到慢約為：HbH > HbA > HbF > HbS > HbA2/C。\n\n**選項分析**\n- B. 負電荷 ✔\n- A、C、D. 帶電情形錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -587,8 +594,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：紅血球膜骨架的連結方式：\n- **橫向（水平）連結**：**spectrin** 的 αβ 二聚體頭對頭連成四聚體，再透過 **actin、protein 4.1** 形成網狀結構。這類缺陷會造成**遺傳性橢圓形紅血球症**、熱變形紅血球症。\n- **垂直連結**：spectrin → ankyrin → **band 3**（protein 4.2）。這類缺陷會造成**遺傳性球形紅血球症**。\n\n**選項分析**\n- A. Glycophorin A：是穿膜醣蛋白。\n- B. α-spectrin ✔\n- C. Band 3：屬於垂直連結。\n- D. Glycophorin B：是穿膜醣蛋白。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -623,8 +630,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**血色素沉著症**的特徵是**運鐵蛋白飽和度上升**（>45%），這是最早出現、最敏感的篩檢指標。血清鐵和 ferritin 也會上升，肝臟的鐵含量增加。\n\n**選項分析**\n- A. 錯：血清鐵上升。\n- B. 運鐵蛋白飽和度上升 ✔\n- C. 錯：ferritin 上升。\n- D. 錯：肝臟鐵指數上升。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -659,8 +666,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**HbH 病**是缺失三個 α 基因（--/-α）：\n- **小球性**低色素貧血，MCV 約 **55–65 fL**，屬於**中度溶血性**貧血。\n- 用 brilliant cresyl blue 做超活體染色，可以看到「**高爾夫球**」狀的 HbH 包涵體。\n- 在**鹼性電泳**中，HbH 是跑得最快的帶，很容易看到，**不需要**做 citrate agar 電泳。\n\n**選項分析**\n- A. 錯：MCV 明顯偏低。\n- B. 正確 ✔\n- C. 錯：鹼性電泳就能區分。\n- D. 錯：屬於溶血性貧血。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -695,8 +702,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：正常成人的 **MCHC** 約 **32–36 g/dL**（%）。低於這個範圍表示**低色素**；明顯高於 36 時，要懷疑**球形紅血球**，或者是冷凝集素、脂血、溶血等檢體干擾。\n\n**選項分析**\n- B. 31–35% ✔\n- A、C、D. 範圍錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -731,8 +738,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**G-CSF、EPO**、GM-CSF、TPO 等造血生長因子都是**醣蛋白**。醣化可以影響它們的穩定性和半衰期，例如長效型 EPO（darbepoetin）就是增加了醣鏈。\n\n**選項分析**\n- A. 磷蛋白：不是。\n- B. 脂蛋白：不是。\n- C. 磷脂質：不是。\n- D. 醣蛋白 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -767,8 +774,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：人類**長期造血幹細胞**的表型：\n- **Lin⁻**：不表現各系列的分化標記。\n- **CD34⁺**\n- **CD90⁺**（Thy-1）\n- **CD38⁻**\n- CD45RA⁻\n\nCD38 陽性代表已經走向分化的前驅細胞。\n\n**選項分析**\n- A. ✔\n- B、C、D. 標記組合錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -803,8 +810,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**MDS** 的特徵：\n- 骨髓多半**細胞增生**，骨髓系的前驅細胞增加。\n- 一個或多個系列有**化生不良**。\n- 周邊血液有血球減少。\n- **芽細胞 <20%**；如果 ≥20%，就診斷為 **AML**。\n\n**選項分析**\n- A、C、D. 是 MDS 的特徵。\n- B. 芽細胞 >20% ✔：最不適當，這已達 AML 的標準。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -839,8 +846,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- **IgM** 是五聚體，分子量**最高**。\n- **IgG** 在血中的含量**最高**，也是**唯一能穿過胎盤**的抗體，經由 FcRn 運送。\n- **IgA** 以分泌型的雙聚體存在於腸胃道、呼吸道分泌物、母乳等黏膜分泌液中，**不能穿過胎盤**。\n\n**選項分析**\n- A、B、D. 正確。\n- C. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -880,8 +887,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- 左圖（Liu's 染色）：芽細胞體積中等，核質比高，細胞質少、呈藍色，**沒有顆粒，也沒有 Auer rod**。\n- 右圖（**PO 染色**）：芽細胞**陰性**，沒有棕黑色顆粒。\n\nMPO 陰性的芽細胞，初步診斷最可能是**急性淋巴芽細胞白血病（ALL）**，之後還需要流式細胞儀確認（要排除 MPO 陰性的 AML，例如 M0、M5、M7）。\n\n**選項分析**\n- A. AML：芽細胞多為 MPO 陽性。\n- B. ALL ✔\n- C. CML：以成熟顆粒球為主。\n- D. CLL：是成熟的小淋巴球。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -946,8 +953,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：箭號所指的是一個**含有紫紅色顆粒、沒有細胞核**的結構，大小和旁邊的紅血球差不多，比周圍的一般血小板大很多，所以是**巨大血小板**。巨大血小板見於 Bernard-Soulier 症候群、*MYH9* 相關疾病、ITP、MPN 等。病人有出血傾向，要再配合血小板數和功能檢查。\n\n**選項分析**\n- A. 裸核：有細胞核的染色質構造。\n- B. 嗜鹼性球：有細胞核，顆粒呈深紫色。\n- C. 巨大血小板 ✔\n- D. 淋巴球：有細胞核。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -982,8 +989,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**AML** 芽細胞的典型免疫表型是骨髓系標記陽性，B 和 T 系列標記陰性：\n- **CD13⁺**、**CD33⁺**、**CD117⁺**、CD34⁺/−、MPO⁺。\n- CD19⁻、CD3⁻。\n\nTdT 陽性多見於 ALL。\n\n**選項分析**\n- A. CD13⁻/CD33⁻/CD19⁺：較像 B-ALL。\n- B. ✔\n- C. CD3⁺/CD19⁺/TdT⁺：不符合 AML。\n- D. CD13⁻/TdT⁺：不符合 AML。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1018,8 +1025,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**白血球紅血球母細胞反應（leukoerythroblastic reaction）** 是周邊血液同時出現**未成熟的顆粒球和有核紅血球**，常見於：\n- 骨髓被**浸潤或纖維化**：原發性骨髓纖維化、癌症骨轉移。\n- 嚴重的**溶血**或**巨母紅血球性貧血**、嚴重感染、大量出血。\n\n**重度再生不良性貧血**的骨髓造血細胞非常少，周邊血液是全血球減少，**不會出現**未成熟細胞。\n\n**選項分析**\n- A. 重度再生不良性貧血 ✔\n- B、C、D. 都可能出現這種反應。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1054,8 +1061,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：AML 常見的突變基因：***NPM1***（約 30%）、***FLT3***（ITD 和 TKD，約 30%）、***DNMT3A***（約 20–25%），以及 *IDH1/2*、*TET2*、*CEBPA*、*RUNX1* 等。***EZH2*** 突變在 AML 中**少見**，比較常見於 MDS、MDS/MPN 和骨髓纖維化。\n\n**選項分析**\n- A、B、D. 都是 AML 常見的突變基因。\n- C. *EZH2* ✔：最不常見。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1090,8 +1097,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Pitting（剔除作用）**：紅血球通過脾臟的紅髓縫隙時，巨噬細胞會把紅血球內的**包涵體**挖除，例如 Howell-Jolly 小體、Heinz 小體、Pappenheimer 小體、瘧原蟲，而紅血球本身仍然可以回到血液中。所以**脾臟切除**後，周邊血液中常會看到這些包涵體。\n\n**選項分析**\n- A. 去除老化或異常的紅血球：是**剔除（culling）** 作用。\n- B. 正確 ✔\n- C. 移除血漿中的顆粒：是巨噬細胞的過濾功能。\n- D. 儲存血球：是脾臟的貯存功能，尤其是血小板。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1126,8 +1133,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：和 **EBV** 有關的疾病：Burkitt 淋巴瘤（尤其是非洲地方型）、**鼻咽癌**、**何杰金氏淋巴瘤**（部分）、移植後淋巴增生疾病、NK/T 細胞淋巴瘤、傳染性單核球增多症。**成人 T 細胞白血病／淋巴瘤（ATLL）** 是由 **HTLV-1** 引起的。\n\n**選項分析**\n- A. ATLL ✔：和 EBV 關聯性最低。\n- B、C、D. 都和 EBV 有關。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1162,8 +1169,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**LAP（白血球鹼性磷酸酶）分數**：\n- **CML**：**降低**。\n- **類白血病反應**：**升高**。\n\nLAP 分數是傳統上區分兩者的經典方法；現在以偵測 **BCR-ABL1** 為確診的依據。\n\n**選項分析**\n- A. LAP ✔\n- B. 未成熟顆粒球比例：兩者都可能增加，無法區分。\n- C. MPO：兩者都是陽性，無法區分。\n- D. 酸性磷酸酶：不用於區分這兩者。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1198,8 +1205,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**NBT 試驗**評估吞噬細胞（中性球）的**呼吸爆發**能力，也就是 **NADPH oxidase** 的活性。活化的中性球產生超氧化物，把黃色的 NBT 還原成**藍黑色的 formazan**。**慢性肉芽腫病（CGD）** 的病人為陰性。目前多改用 DHR 流式細胞儀檢測。題目中的「吞噬作用」指的是吞噬細胞的殺菌功能。\n\n**選項分析**\n- A. 補體調理作用：不是 NBT 評估的功能。\n- B. 中性球的吞噬殺菌功能 ✔\n- C. B 細胞製造抗體：不是 NBT 評估的功能。\n- D. T 細胞毒殺作用：不是 NBT 評估的功能。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1234,8 +1241,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Sézary 症候群**是皮膚 **T 細胞**淋巴瘤（和蕈狀肉芽腫同類）的白血病期。周邊血液中可以看到細胞核呈**腦迴狀**的 Sézary 細胞，表型為 CD4⁺、CD7⁻、CD26⁻。CLL/SLL 和毛細胞白血病都是 B 細胞腫瘤。\n\n**選項分析**\n- A、B、D. 都是 B 細胞腫瘤。\n- C. Sézary 症候群 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1270,8 +1277,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**CD138（syndecan-1）** 是**漿細胞**最特異的標記，可以用來辨識和計數骨髓中的漿細胞。骨髓瘤細胞還常見 **CD38 強陽性**、**CD56 陽性**、CD19 和 CD45 陰性，加上輕鏈限制（κ 或 λ 單株性）。\n\n**選項分析**\n- A. CD56：是異常漿細胞的輔助標記。\n- B. CD138 ✔\n- C. CD64：是單核球的標記。\n- D. CD117：是幹細胞和骨髓系的標記。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1306,8 +1313,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**真性紅血球增多症（PV）** 是 *JAK2* 突變讓紅血球系列自主增生，紅血球增加後會**負回饋抑制**腎臟分泌 EPO，所以血清 **EPO 通常偏低**。這點可以用來和**次發性**紅血球增多症（EPO 升高，例如缺氧或腫瘤）區分。PV 常合併白血球和血小板升高，以及脾腫大。\n\n**選項分析**\n- A、C、D. 都是 PV 常見的檢驗結果。\n- B. EPO 升高 ✔：最不常見。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1347,8 +1354,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：箭號所指的細胞**體積大**，細胞質**豐富、淡藍色**，邊緣的嗜鹼性較深，而且**被周圍的紅血球擠壓變形**；細胞核不規則，染色質比芽細胞粗。這是典型的**反應性（非典型）淋巴球**，常見於病毒感染，例如 EBV。\n\n**選項分析**\n- A. Metamyelocyte：細胞核呈腎形，細胞質有中性顆粒。\n- B. 芽細胞：染色質細緻，有核仁，細胞質少。\n- C. 單核球：細胞質呈灰藍色，有空泡。\n- D. 反應性淋巴球 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1390,8 +1397,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**反應性中性球增多症**（例如細菌感染）的特徵：\n- ① 中性球絕對數 **>7.5×10⁹/L**。\n- ② **Döhle 小體**。\n- ④ **核左移**：帶狀核和未成熟顆粒球增加。\n- ⑤ **毒性顆粒**。\n\n③ 分葉過多見於巨母紅血球性貧血；⑥ Pelger-Huët 異常是遺傳性的（後天的偽 Pelger 細胞見於 MDS），都不是反應性變化。\n\n**選項分析**\n- C. ①②④⑤ ✔\n- A、B、D. 組合中含有③或⑥。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1431,8 +1438,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：抹片中白血球**大量增加**，可以看到**各個成熟階段的顆粒球**，包括 myelocyte、metamyelocyte、band 和分葉核中性球，以 myelocyte 和分葉核兩個高峰為主，芽細胞很少，還有嗜鹼性球，背景中的血小板也很多。這是**慢性骨髓性白血病（CML）** 的典型血液像。\n\n**選項分析**\n- A. AML：以芽細胞為主。\n- B. ALL：以淋巴芽細胞為主。\n- C. CML ✔\n- D. CLL：以成熟的小淋巴球為主。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1492,8 +1499,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：兒童 ALL 的預後因子：\n- **預後較好**：1–10 歲、女孩、初診時白血球 <50×10⁹/L、**沒有中樞神經侵犯**、高度多倍體、*ETV6-RUNX1*、治療後很快緩解、MRD 陰性。\n- **預後較差**：**<1 歲**（常有 *KMT2A* 重排）、>10 歲、男孩、**Ph⁺**（*BCR-ABL1*）、低二倍體、**T-ALL**（相對於 B-ALL）。\n\n**選項分析**\n- A. 錯：男孩和 <1 歲的嬰兒預後較差。\n- B. 正確 ✔\n- C. 錯：Ph⁺ 預後較差。\n- D. 錯：T-ALL 預後較差。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1549,8 +1556,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**中性球減少症**：\n- 嚴重的中性球減少症，絕對數 <0.5×10⁹/L，甚至可能 <0.2×10⁹/L。\n- 先天性的原因，例如 ***ELANE***（嗜中性球彈性蛋白酶）突變，會造成週期性或嚴重先天性中性球減少症。\n- 病毒感染，例如肝炎病毒，也可能造成中性球減少。\n\n**類白血病反應**則是中性球**明顯增加**，不會造成中性球減少。\n\n**選項分析**\n- A、B、C. 正確。\n- D. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1585,8 +1592,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**雙酯酶染色**：\n- **非特異性酯酶（NSE，α-naphthyl acetate/butyrate esterase）**：單核球陽性，可以被 NaF 抑制。\n- **氯乙酸酯酶（CAE，特異性酯酶）**：顆粒球陽性。\n\n用法：\n- **M4**（骨髓單核球性白血病）：兩種細胞**都有**，NSE 和 CAE 陽性的細胞都 ≥20%。\n- **M5**（單核球性白血病）：以 **NSE 陽性**為主，CAE 陽性的細胞很少。\n\n**選項分析**\n- A. ✔\n- B. 鹼性和酸性磷酸酶：不用於區分 M4 和 M5。\n- C. PAS 和 MPO：不用於區分 M4 和 M5。\n- D. Sudan Black B 和 MPO：不用於區分 M4 和 M5。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1621,8 +1628,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：INR 的計算公式：\n\nINR = (病人 PT ÷ MNPT)^ISI = (25 ÷ 12.5)² = 2² = **4**\n\n**選項分析**\n- D. 4 ✔\n- A、B、C. 計算錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1657,8 +1664,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：混合試驗的判讀：\n- 病人的血漿和正常血漿 1:1 混合，在 37°C 孵育 1–2 小時後再測 APTT。\n- **凝血因子缺乏**：正常血漿補充了缺少的因子，APTT **可以矯正**。\n- **有抑制物**：抑制物連正常血漿中的因子也一起抑制，APTT **無法矯正**。FVIII 抑制物這類**時間依賴性**的抑制物，孵育後延長會更明顯。\n\n**選項分析**\n- A. 無法矯正 ✔\n- B. 可以矯正：是因子缺乏的結果。\n- C、D. 判讀錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1700,8 +1707,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**肝素抗性**是指需要**比平常更高劑量**的肝素，才能讓 APTT 或 anti-Xa 達到目標範圍。原因包括：\n- **Antithrombin 缺乏**：肝素需要經由 AT 才能作用。\n- 肝素被急性期蛋白或 **PF4**（血小板活化時釋放）**結合中和**。\n- FVIII 或纖維蛋白原升高，讓 APTT 縮短。\n- 肝素被快速清除。\n\n**選項分析**\n- A. 最適當 ✔\n- B. 錯：是需要高劑量，不是低劑量。\n- C. 錯：是 AT 太低，不是太高。\n- D. 錯：自體抗體不是肝素抗性的主要原因。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1736,8 +1743,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：血漿中凝血相關因子的濃度大約是：\n- 纖維蛋白原：2–4 g/L，最高。\n- **凝血酶原（FII）**：約 **100 μg/mL**。\n- Protein S：約 25 μg/mL。\n- FX：約 10 μg/mL。\n- FVIII：約 0.1–0.2 μg/mL，最低之一。\n\n**選項分析**\n- A. 凝血酶原 ✔\n- B、C、D. 濃度較低。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1772,8 +1779,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**HIT**（第 II 型）的特性：\n- 抗體針對的是 **PF4 和肝素的複合體**，不是 PF3。這種 IgG 會活化血小板，所以會造成血小板減少，同時**血栓風險很高**，是一種「血小板低卻會血栓」的矛盾狀況。\n- 處理方式是立即**停用所有肝素**，改用非肝素類的抗凝血劑，例如 argatroban、fondaparinux、DOAC。\n- 急性期**不能使用 warfarin**，因為可能造成靜脈肢體壞疽。\n- **LMWH** 引起 HIT 的機率**明顯比 UFH 低**。\n\n**選項分析**\n- A. 最適當 ✔\n- B. 錯：急性期不能用 warfarin 替代。\n- C. 錯：LMWH 引起 HIT 的機率明顯較低。\n- D. 錯：是 PF4，不是 PF3。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1808,8 +1815,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Bethesda 試驗**用來**定量 FVIII 抑制物**：\n- 把病人血漿和**正常混合血漿**以 1:1 混合，在 **37°C** 孵育 **2 小時**後，測殘餘的 FVIII 活性。\n- **1 BU** 的定義是能讓混合液中 **50%** 的 FVIII 失去活性的抑制物量。\n- **Nijmegen 修正法**：把正常混合血漿用 **imidazole 緩衝液（pH 7.4）** 緩衝，對照組改用 FVIII 缺乏血漿，以提高低效價抑制物的準確度。\n\n**選項分析**\n- A. 最適當 ✔\n- B. 錯：是用緩衝過的正常血漿和病人血漿混合，不是緩衝液直接和病人血漿混合。\n- C. 錯：1 BU 是中和 50%，不是完全中和。\n- D. 錯：要在 37°C 反應，不是室溫。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1844,8 +1851,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：巨核細胞的細胞骨架和血小板生成：\n- **Spectrin-actin** 網絡對**分界膜系統（DMS）** 的形成和維持是不可缺少的。\n- **微管（β1-tubulin）** 推動**前血小板**延伸拉長；F-actin 則參與分支。\n- 一個巨核細胞大約可以產生 **1,000–5,000 顆**血小板。\n\n**選項分析**\n- A. 錯：胞器的分布主要由微管調控，不是 vimentin。\n- B. 最適當 ✔\n- C. 錯：拉長前血小板主要靠微管。\n- D. 錯：數量高估了。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1880,8 +1887,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：血小板有粒線體，能量主要來自**葡萄糖**，經由糖解作用和氧化磷酸化產生 ATP；血小板內貯存的**肝醣**也可以分解成葡萄糖使用。保存血小板時需要透氣袋，讓血小板維持有氧代謝，以避免乳酸堆積使 pH 下降。\n\n**選項分析**\n- A. 葡萄糖 ✔\n- B. 半乳糖：不是主要的能量來源。\n- C. 乳酸：是代謝產物。\n- D. 肝醣：可以分解成葡萄糖使用，但葡萄糖才是最主要的能量來源。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1921,8 +1928,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**TPO** 主要由肝臟**恆定製造**，它的濃度取決於被**血小板和巨核細胞**上的 Mpl 受體**吸收清除**的量：\n- **再生不良性貧血**：巨核細胞和血小板都很少，TPO 被清除得少，所以**明顯升高**（②）。\n- **原發性血小板增多症（ET）**：血小板和巨核細胞多，TPO 被大量清除，所以**正常或偏低**（③）。\n- **正常對照組**：介於兩者之間（①）。\n\n**選項分析**\n- A. ✔\n- B、C、D. 排列錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1962,8 +1969,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：初級止血的三個步驟：\n- **(A) 滾動**：在高剪力的血流中，血小板上的 **GPIb-IX-V** 和吸附在內皮下膠原蛋白上的 **VWF** 結合，讓血小板減速、滾動。\n- **(B) 黏附**：**GPVI** 和 GPIa/IIa 直接和**膠原蛋白**結合，讓血小板牢牢黏附並活化。\n- **(C) 凝集**：活化後的 **GPIIb/IIIa** 經由**纖維蛋白原**或 VWF 連結血小板。\n\n**選項分析**\n- A. GPIb/IX/V 和 VWF ✔\n- B. GPIIb/IIIa 和纖維蛋白原：是凝集步驟。\n- C. GPIIb/IIIa 和膠原蛋白：配對錯誤。\n- D. GPIb/IX/V 和膠原蛋白：配對錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -1998,8 +2005,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：後天性 **TTP** 的機轉是體內有抗 **ADAMTS13** 的自體抗體，ADAMTS13 無法切割**超大型 VWF 多聚體**，導致超大型 VWF **堆積**，在微血管中形成血小板血栓。臨床表現為微血管病變性溶血性貧血、血小板減少，抹片中有大量**破碎紅血球**，DAT 陰性。\n\n**選項分析**\n- A. 錯 ✔：抗體針對的是 ADAMTS13，而且超大型 VWF 是堆積，不是不足。\n- B、C、D. 正確。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2041,8 +2048,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Scott 症候群**是 ***TMEM16F*（ANO6）** 突變引起的。血小板活化時，無法把細胞膜內層的**磷脂醯絲胺酸（PS）** 翻到外層（scramblase 缺陷），凝血因子複合體無法在血小板表面組裝，凝血酶的生成就會減少，造成出血。\n\n**選項分析**\n- A. Scott 症候群 ✔\n- B. May-Hegglin 異常：*MYH9* 突變，血小板巨大。\n- C. Wiskott-Aldrich 症候群：血小板小而少，合併免疫缺陷和濕疹。\n- D. Bernard-Soulier 症候群：缺乏 GPIb。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2077,8 +2084,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**維生素 K 依賴因子**包括 II、VII、IX、X、protein C、protein S、protein Z。其中 **protein S** 是 **APC 的輔因子**，本身**沒有絲胺酸蛋白酶活性**；其他的維生素 K 依賴因子（例如凝血酶、FX）都是絲胺酸蛋白酶。FVIII 是輔因子，但它**不依賴維生素 K**。\n\n**選項分析**\n- A. FVIII：不依賴維生素 K。\n- B. 凝血酶：是絲胺酸蛋白酶。\n- C. Protein S ✔\n- D. FX：是絲胺酸蛋白酶。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2113,8 +2120,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**凝血酶**的功能：\n- 把纖維蛋白原轉成纖維蛋白。\n- **活化血小板**（經由 PAR-1、PAR-4）。\n- 活化 **FV、FVIII、FXI、FXIII**。\n- 和 **thrombomodulin** 結合後，**活化 protein C**，產生抗凝血作用。\n- 活化 TAFI。\n\n**Protein S** 是輔因子，**不需要被活化**。\n\n**選項分析**\n- A. 活化 protein S ✔：不是凝血酶的功能。\n- B、C、D. 都是凝血酶的功能。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2149,8 +2156,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- **流式細胞儀**加上抗體染色，**可以**評估血小板的活化和分泌，例如 **P-selectin（CD62P）** 的表現、PAC-1（活化的 GPIIb/IIIa）、CD63。\n- 出血時間和手術中出血的相關性不高。\n- 光學凝集法（LTA）可以評估血小板的凝集和分泌功能。\n- **PFA-100** 的結果會受 VWF 的濃度和功能影響，也受血球比容和血小板數影響。\n\n**選項分析**\n- A. 錯 ✔\n- B、C、D. 正確。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2185,8 +2192,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**凝血酶時間（TT）** 是直接加入凝血酶，評估纖維蛋白原轉成纖維蛋白的過程。造成 TT 延長的原因：\n- **纖維蛋白原低下**或功能異常。\n- **肝素**、直接凝血酶抑制劑（例如 dabigatran）。\n- **FDP** 干擾纖維蛋白的聚合。\n- 副蛋白血症。\n\n**Warfarin** 影響的是 II、VII、IX、X 這些因子的生成，**TT 不受影響**。\n\n**選項分析**\n- A. Warfarin ✔：最不可能讓 TT 延長。\n- B、C、D. 都會讓 TT 延長。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2226,8 +2233,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**外在 tenase 複合物**由兩部分組成：\n- **輔因子**：**組織因子（TF）**，是一種穿膜蛋白（①）。\n- **酵素**：**FVIIa**（②）。\n\n它在鈣離子和磷脂質的參與下，活化 FX 和 FIX。內在 tenase 則是 FVIIIa（輔因子）加上 FIXa（酵素）。\n\n**選項分析**\n- A. TF、FVII ✔\n- B. FVII、FVIII：組合錯誤。\n- C. FVIII、FIX：是內在 tenase。\n- D. 凝血酶、FIX：組合錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2267,8 +2274,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：\n- 圖 A：病人缺乏**高分子量**的 VWF 多聚體。\n- 圖 B：正常人在 ristocetin ≥1.0 mg/mL 時才明顯凝集，病人卻在**低濃度**（0.4–0.5 mg/mL）就明顯凝集，也就是 **RIPA 增強**。\n\n這是 **Type 2B VWD** 的特徵：VWF 是**功能增強**（gain-of-function）的突變，對 GPIb 的親和力增加，會自發地和血小板結合，然後一起被清除。所以高分子量多聚體會減少，病人也常合併血小板減少。\n\n**選項分析**\n- A. Type 2B ✔\n- B. Type 1：多聚體的分布正常，只是量減少。\n- C. Type 2A：缺乏高分子量多聚體，但 RIPA 是降低的。\n- D. Type 3：幾乎完全沒有 VWF。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2303,8 +2310,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Ristocetin 誘導血小板凝集（RIPA）** 的原理：ristocetin 讓 **VWF** 和血小板上的 **GPIb-IX-V** 結合，引起凝集（agglutination）。這種反應不需要血小板活化，在凝集儀上用光學法測量。所以：\n- **Bernard-Soulier 症候群**（缺乏 GPIb）：反應**下降**，加入正常血漿也無法矯正。\n- VWD：反應下降，但 Type 2B 例外，是增強的。\n- 這個反應和 GPIIb/IIIa 無關，所以 Glanzmann 症候群的 ristocetin 反應正常。\n\n**選項分析**\n- A. 錯：使用凝集儀，不是 PFA-100。\n- B. 正確 ✔\n- C. 錯：和 VWF 的濃度有關。\n- D. 錯：和 GPIb 有關，不是 GPIIb/IIIa。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2339,8 +2346,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**膽道阻塞**時，膽汁無法進入腸道，脂溶性的**維生素 K 吸收不良**，導致維生素 K 依賴因子（**凝血酶原**、**FVII**、IX、X、**protein C**、protein S）的活性下降。其中 FVII 的半衰期最短，最先下降。**VWF** 由內皮細胞製造，**不依賴維生素 K**，肝病時常常反而**上升**。\n\n**選項分析**\n- A、B、D. 都依賴維生素 K，會受影響。\n- C. VWF ✔：較不受影響。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2375,8 +2382,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***ABO* 基因**的結構：\n- 位在 **9q34.1–q34.2**。\n- 有 **7 個外顯子**，不是 8 個。\n- **外顯子 6 和 7** 編碼大部分（約 77.5%）的胺基酸，A 和 B 轉移酶的關鍵差異也在這裡。\n- 啟動子位在 −117 到 +31 的區域。\n\n**選項分析**\n- A、C、D. 正確。\n- B. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2411,8 +2418,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：病人是 A 型，但反向定型時 **A1 細胞出現 1+ 的反應**，最常見的原因是 **A2 亞型**的人產生了 **anti-A1**。\n- **A2** 紅血球上的 A 抗原數**較少**，約 22–29 萬個。\n- **A1** 紅血球上約有 80–120 萬個 A 抗原。\n- A2 的人血清中 A 轉移酶的活性較弱。\n- 分泌型的 A2 唾液中含有 A 和 H 物質；A2 的 H 抗原比 A1 多。\n\n所以「每顆紅血球有百萬個 A 抗原」是 A1 的特性，對這位病人來說最不可能。\n\n**選項分析**\n- A、C、D. 都可能。\n- B. 最不可能 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2447,8 +2454,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：***FUT1*（H 基因）** 編碼 α1,2-**岩藻醣**轉移酶，把 **L-岩藻醣**接到**第二型前驅物**末端的半乳醣上，形成 **H 抗原**。H 抗原再被 A 或 B 轉移酶加上 GalNAc（A）或 Gal（B）。\n\n**選項分析**\n- A. 葡萄糖：不是 H 基因產物轉移的醣類。\n- B. 岩藻醣 ✔\n- C. 半乳糖：是 B 轉移酶轉移的醣類。\n- D. 甘露醣：不是 H 基因產物轉移的醣類。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2483,8 +2490,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Lewis 血型**：\n- *LE*（*FUT3*）基因產物是 **α1,3/4-岩藻醣轉移酶**，把岩藻醣（不是半乳醣）加到第一型前驅物上，形成 Leᵃ。\n- 它**也能作用在第二型前驅物**上，形成 Leˣ、Leʸ。\n- **Leᶜ** 是**沒有 LE 基因**時存在的第一型前驅物。\n- Lewis 抗原**不是紅血球自己製造的**，而是從**血漿中吸附**上去的。所以懷孕時 Lewis 抗原可能暫時減弱，新生兒的 Lewis 抗原也很弱。\n\n**選項分析**\n- A. 錯：轉移的是岩藻醣，不是半乳醣。\n- B. 錯：Leᶜ 不是 LE 基因的產物。\n- C. 正確 ✔\n- D. 錯：可以作用到第二型前驅物。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2519,8 +2526,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**AHG 試驗**：\n- 用來偵測**不會直接造成凝集**的 IgG（不完全抗體）或補體，它們被致敏在紅血球上。\n- 加入 AHG 試劑之前，**必須洗滌紅血球**，去除殘留的游離球蛋白。否則游離球蛋白會**中和 AHG 試劑**，造成**偽陰性**。\n- 加入抗球蛋白試劑，是為了讓已經結合在紅血球上的抗體**交互連結**，產生凝集。\n\n**選項分析**\n- A. 錯：主要偵測 IgG 不完全抗體，不是 IgM。\n- B. 正確 ✔\n- C. 錯：加入抗球蛋白是為了產生凝集，不是避免偽陽性。\n- D. 錯：DAT 就是用來偵測紅血球表面是否已吸附抗體。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2555,8 +2562,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：依照臺灣捐血中心的標準，**減除白血球的紅血球濃厚液**，每袋（250 mL 全血製成）的殘餘白血球應 **<5×10⁶**。各血品的品管標準，以臺灣血液基金會最新公告的規範為準。\n\n**選項分析**\n- A. 5×10⁶ ✔\n- B、C、D. 數值錯誤。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2591,8 +2598,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**B3 亞型**的特徵：紅血球和 **anti-B、anti-A,B** 反應時，出現**混合凝集（mixed-field）**，也就是少數紅血球凝集、大多數不凝集。其他特徵：\n- 分泌型的人，唾液中有**正常量**的 B 物質。\n- 血清中 B 轉移酶的活性**很弱或測不到**。\n- 紅血球上的 H 抗原**增加**。\n\n**選項分析**\n- A. 錯：B 轉移酶的活性不一定是陰性，常為弱。\n- B. 正確 ✔\n- C. 錯：H 抗原會增加，不是極少。\n- D. 錯：唾液中的 B 物質含量正常。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2632,8 +2639,8 @@
     }
    ],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：病人血清只在 **AHG 期**和第 **1、2、3** 號細胞反應（2+），和第 4–9 號細胞都不反應，自體對照陰性。比對各抗原：\n- **C 抗原**：只有第 1（r'r）、2（R1ʷR1）、3（R1R1）號細胞是陽性，其他都是陰性，**完全吻合**。\n- Cʷ：只有第 2 號細胞陽性，不符。\n- Luᵃ：只有第 2 號細胞陽性，不符。\n- Fyᵇ：第 1、2、3 號細胞陽性，但第 4、6 號細胞也是陽性卻不反應，不符。\n\n所以是 **anti-C**。\n\n**選項分析**\n- A. Anti-C ✔\n- B、C、D. 反應模式不符。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2693,8 +2700,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：血液成分的保存條件：\n- **全血**：用 CPDA-1 保存，1–6°C，保存期限 **35 天**。\n- **血小板**：在 **20–24°C** 下持續**搖盪**，保存期限 **5 天**（使用病原減除技術可延長到 7 天）。題目寫的「10°C 保存 1 週」錯誤。\n- **白血球濃厚液**：室溫保存，**24 小時內**輸用。\n- **新鮮冷凍血漿**：−18°C 以下保存 **1 年**。\n\n**選項分析**\n- A、C、D. 正確。\n- B. 錯 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2729,8 +2736,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：減除白血球的方法：\n- **倒轉離心法**：白血球去除率約 70–80%，但同時會**損失部分紅血球**（約 10–20%）。\n- **洗滌法**：去除率比倒轉離心法高。\n- **過濾法**：去除率最好（>99.9%，每袋 <5×10⁶）。\n- **開放系統**製備的血品只能保存 **24 小時**。\n\n**選項分析**\n- A. 錯 ✔：倒轉離心法會損失紅血球。\n- B、C、D. 正確。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2765,8 +2772,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：酵素（**ficin**、papain）會**破壞**的抗原：**M、N、S（部分）、Fyᵃ、Fyᵇ**、Xgᵃ。酵素會**增強**的抗原：Rh、Kidd、Lewis、I、P1。\n- **Anti-Fyᵃ** 是溫型 IgG 抗體，**有臨床意義**，可以造成溶血性輸血反應和新生兒溶血病，而且**不會和酵素處理過的紅血球反應**。\n- Anti-M 通常是冷型、臨床意義不大。\n\n**選項分析**\n- A. Anti-D：酵素處理後反應增強。\n- B. Anti-Fyᵃ ✔\n- C. Anti-M：通常是冷型，臨床意義較小。\n- D. Anti-Jkᵃ：酵素處理後反應增強。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2801,8 +2808,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**Kidd 糖蛋白**是紅血球上的**尿素運輸蛋白**（HUT11/SLC14A1）。正常紅血球放入 **2 M 尿素**中，尿素很快進入細胞，造成滲透壓失衡而**溶解**。**Jk(a−b−)** 的紅血球缺乏這個運輸蛋白，尿素進入很慢，所以**不會溶解**。這是篩檢 Jk(a−b−)（玻里尼西亞人和部分亞洲人較多）的方法。\n\n**選項分析**\n- A. Le(a−b−)：不用尿素篩檢。\n- B. Fy(a−b−)：不用尿素篩檢。\n- C. Jk(a−b−) ✔\n- D. Lu(a−b−)：不用尿素篩檢。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2837,8 +2844,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**冷凍沉澱品**含有 **FVIII、VWF、纖維蛋白原**、FXIII 和纖維連接蛋白，可以用來治療：\n- ① **A 型血友病**（FVIII 缺乏）\n- ③ **VWD**\n- ④ **無纖維蛋白原血症**或低纖維蛋白原血症\n\n冷凍沉澱品**不含 FIX**，所以不能治療 **B 型血友病**。目前臨床上多優先使用病原減除的濃縮製劑。\n\n**選項分析**\n- B. ①③④ ✔\n- A、C、D. 組合中含有 B 型血友病。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2873,8 +2880,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：臨床上**最常見**的輸血反應是**發熱性非溶血性輸血反應（FNHTR）** 和輕微的過敏反應（蕁麻疹）。FNHTR 是由血品中白血球釋放的細胞激素，或病人體內的抗白血球抗體引起的；使用**減除白血球**的血品可以減少發生。\n\n**選項分析**\n- A. 細菌感染：較少見。\n- B. 急性溶血性輸血反應：較少見，但最嚴重。\n- C. FNHTR ✔\n- D. 輸血後肝炎：因為篩檢進步，已經很少見。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2909,8 +2916,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：**唾液血球凝集抑制試驗**的原理：唾液先和 anti-A、anti-B 試劑反應，如果唾液中有某種血型物質，就會**中和**對應的抗體。最後加入指示細胞：\n- 加入 A 細胞**有凝集**：表示 anti-A **沒有被中和**，唾液中**沒有 A 物質**。\n- 加入 B 細胞**沒有凝集**：表示 anti-B **已經被中和**，唾液中**有 B 物質**。\n\n所以這個唾液只有 B 抗原，是**分泌型的 B 型**。\n\n**選項分析**\n- A. 僅表現 A 抗原：判讀相反。\n- B. 僅表現 B 抗原 ✔\n- C. 同時表現 A 和 B：A 細胞應該不凝集。\n- D. 都不表現：B 細胞應該凝集。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -2966,8 +2973,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：血色素測定的參考方法是 **cyanmethemoglobin（HiCN）法**：用 Drabkin 試劑（含鐵氰化鉀和氰化鉀），把各種血色素（硫化血紅素除外）轉成穩定的 **cyanmethemoglobin**，在 **540 nm** 測量吸光度。現在的自動血球計數儀多改用不含氰化物的 **SLS-Hb 法**。\n\n**選項分析**\n- A. Cyanmethemoglobin ✔\n- B. Oxyhemoglobin：不是測量的轉換形式。\n- C. Sulfhemoglobin：無法被這個方法轉換。\n- D. Carboxyhemoglobin：不是測量的轉換形式。",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
@@ -3002,8 +3009,8 @@
    },
    "media": [],
    "explanation": {
-    "text": "",
-    "status": "none",
+    "text": "**重點**：流式細胞儀的光散射訊號：\n- **正向散射（FSC）**：反映細胞**大小**。\n- **側向散射（SSC）**：反映細胞**內部的複雜度和顆粒度**。\n\n在 FSC/SSC 圖上：\n- 淋巴球小、沒有顆粒：FSC 和 SSC 都低。\n- 單核球：FSC 高，SSC 中等。\n- 顆粒球：SSC 高。\n- **嗜酸性球**的顆粒多而大，**SSC 最高**，比單核球高。\n\n**選項分析**\n- A. 錯：FSC 反映的是大小。\n- B. 錯：SSC 反映的是複雜度。\n- C. 錯：淋巴球的 FSC 比顆粒球低。\n- D. 正確 ✔",
+    "status": "draft",
     "reviewed_by": null,
     "reviewed_at": null
    },
